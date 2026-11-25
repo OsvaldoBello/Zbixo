@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/jogos/LOTERIAS/select-date?category=FEDERAL",
+  "pathname": "/jogos/LOTERIAS/select-date?category=FEDERAL",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "SELECIONAR DATA\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nLOTERIAS\n\n18\n\nQUARTA\n\n22\n\nDOMINGO",
+  "html_length": 16188,
+  "requested_route": "/jogos/FEDERAL/select-date",
+  "captured_at": "2026-11-17T13:33:43.157928+00:00"
+}

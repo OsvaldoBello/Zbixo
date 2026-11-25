@@ -1,0 +1,207 @@
+{
+  "captured_at": "2026-11-17T13:33:54.786823+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/casino/games",
+  "path": "/api/v1/app/casino/games",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "page": 1,
+    "games": [
+      {
+        "name": "Mega Pescaria",
+        "category": "Pescaria",
+        "gameCode": "TD_74",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_74.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "Pescaria Feliz",
+        "category": "Pescaria",
+        "gameCode": "TD_82",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_82.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "Boa Sorte M",
+        "category": "Caça-níqueis",
+        "gameCode": "CQ9_133",
+        "imageUrl": "https://trendytreasures.art/game/CQ9/Slots/CQ9_133.png",
+        "vendorCode": "CQ9",
+        "vendorName": "CQ9"
+      },
+      {
+        "name": "Rei do Oceano Jackpot",
+        "category": "Pescaria",
+        "gameCode": "TD_289",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_289.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "Coelhinho da Sorte",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_1543462",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_1543462.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Tigrinho",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_126",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_126.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Magnata dos Dinossauros",
+        "category": "Pescaria",
+        "gameCode": "TD_42",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_42.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "Pescaria Explosiva",
+        "category": "Pescaria",
+        "gameCode": "TD_20",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_20.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "Fortuna do Dragão",
+        "category": "Pescaria",
+        "gameCode": "TD_60",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_60.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "Touro da Sorte",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_98",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_98.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Dragãozinho da Sorte",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_1695365",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_1695365.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Pescaria das Estrelas",
+        "category": "Pescaria",
+        "gameCode": "TD_119",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_119.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "Lenda Explosiva",
+        "category": "Pescaria",
+        "gameCode": "TD_71",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_71.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "Magnata dos Dinossauros II",
+        "category": "Pescaria",
+        "gameCode": "TD_212",
+        "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_212.png",
+        "vendorCode": "TD",
+        "vendorName": "Tada"
+      },
+      {
+        "name": "A Fortuna do Sr. Tesouro",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_1799745",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_1799745.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Vitórias da Pinhata",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_1492288",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_1492288.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Aviãozinho",
+        "category": "Minijogos",
+        "gameCode": "SPB_aviator",
+        "imageUrl": "https://trendytreasures.art/game/SPB/MINI/SPB_aviator.png",
+        "vendorCode": "SPB",
+        "vendorName": "Spribe"
+      },
+      {
+        "name": "Ratinho da Sorte",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_68",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_68.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Cobrinha da Sorte",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_1879752",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_1879752.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Fortuna de Midas",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_1402846",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_1402846.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Pescaria do Cai Shen",
+        "category": "Pescaria",
+        "gameCode": "JDB_7_7003",
+        "imageUrl": "https://trendytreasures.art/game/JDB/FISH/JDB_7_7003.png",
+        "vendorCode": "JDB",
+        "vendorName": "JDB"
+      },
+      {
+        "name": "Mania do Dinheiro",
+        "category": "Caça-níqueis",
+        "gameCode": "PGS_1682240",
+        "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_1682240.png",
+        "vendorCode": "PGS",
+        "vendorName": "PG Soft"
+      },
+      {
+        "name": "Joias Astecas Deluxe",
+        "category": "Caça-níqueis",
+        "gameCode": "PP_vs9aztecgemsdx",
+        "imageUrl": "https://trendytreasures.art/game/PP/Slots/PP_vs9aztecgemsdx.png",
+        "vendorCode": "PP",
+        "vendorName": "Pragmatic Play"
+      },
+      {
+        "name": "Pergaminho Mágico",
+        "category": "Caça-níqueis",
+        "gameCode": "CPG_2_1700051",
+        "imageUrl": "https://trendytreasures.art/game/CPG/Slots/CPG_2_1700051.png",
+        "vendorCode": "CPG",
+        "vendorName": "CP Games"
+      }
+    ],
+    "hasMore": true
+  }
+}

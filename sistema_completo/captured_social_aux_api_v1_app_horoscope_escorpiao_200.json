@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.493195+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/escorpiao",
+  "path": "/api/v1/app/horoscope/escorpiao",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12655,
+    "sign": "escorpiao",
+    "description": "Foi o que você ouviu ou o que você interpretou? A quadratura de Mercúrio com Plutão pede cuidado nas conversas em família, porque supor intenções pode virar cobrança. Dá pra ser firme sem exigir concordância, tá? Antes de responder, pergunte e deixe claro qual responsabilidade você pode assumir.",
+    "grupo": "19",
+    "dezena": "75",
+    "centena": "475",
+    "milhar": "2475",
+    "bicho": "Pavão",
+    "createdAt": "2026-11-17 00:00:59",
+    "updatedAt": "2026-11-17 00:00:59"
+  }
+}

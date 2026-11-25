@@ -1,0 +1,608 @@
+{
+  "captured_at": "2026-11-17T13:33:54.351824+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/resultados/LOTERIAS/2026-11-17",
+  "path": "/api/v1/app/resultados/LOTERIAS/2026-11-17",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": [
+    {
+      "idCategory": 2,
+      "title": "RIO/FEDERAL",
+      "alert": "",
+      "order": 2,
+      "disabled": 0,
+      "createdAt": "2023-12-24 20:19:45",
+      "lotteries": [
+        {
+          "idLottery": 80,
+          "idCategory": 2,
+          "code": "PT09",
+          "title": "LT PT RIO 09HS",
+          "crazy": 0,
+          "betLockTime": "09:15:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"friday\",\"saturday\",\"thursday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 81,
+          "idCategory": 2,
+          "code": "MQ09",
+          "title": "LT MALUCA/RIO 09HS",
+          "crazy": 1,
+          "betLockTime": "09:15:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"friday\",\"saturday\",\"thursday\"]",
+          "disabled": 0,
+          "createdAt": "2024-01-09 13:38:10"
+        }
+      ]
+    },
+    {
+      "idCategory": 4,
+      "title": "NACIONAL",
+      "alert": "",
+      "order": 4,
+      "disabled": 0,
+      "createdAt": "2023-12-24 20:19:45",
+      "lotteries": [
+        {
+          "idLottery": 2,
+          "idCategory": 4,
+          "code": "NAC02",
+          "title": "LT NACIONAL 02HS",
+          "crazy": 0,
+          "betLockTime": "01:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 128,
+          "idCategory": 4,
+          "code": "NAC02M",
+          "title": "LT MALUCA/NACIONAL 02HS",
+          "crazy": 1,
+          "betLockTime": "01:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 3,
+          "idCategory": 4,
+          "code": "NAC08",
+          "title": "LT NACIONAL 08HS",
+          "crazy": 0,
+          "betLockTime": "07:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 129,
+          "idCategory": 4,
+          "code": "NAC08M",
+          "title": "LT MALUCA/NACIONAL 08HS",
+          "crazy": 1,
+          "betLockTime": "07:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 13,
+          "idCategory": 4,
+          "code": "NAC10",
+          "title": "LT NACIONAL 10HS",
+          "crazy": 0,
+          "betLockTime": "09:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 130,
+          "idCategory": 4,
+          "code": "NAC10M",
+          "title": "LT MALUCA/NACIONAL 10HS",
+          "crazy": 1,
+          "betLockTime": "09:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        }
+      ]
+    },
+    {
+      "idCategory": 5,
+      "title": "LOOK/GOIAS",
+      "alert": "",
+      "order": 5,
+      "disabled": 0,
+      "createdAt": "2023-12-24 20:19:45",
+      "lotteries": [
+        {
+          "idLottery": 6,
+          "idCategory": 5,
+          "code": "GO07",
+          "title": "LT LOOK 07HS",
+          "crazy": 0,
+          "betLockTime": "07:19:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 121,
+          "idCategory": 5,
+          "code": "GOM07",
+          "title": "LT MALUCA LOOK 07HS",
+          "crazy": 1,
+          "betLockTime": "07:19:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 5,
+          "idCategory": 5,
+          "code": "GO09",
+          "title": "LT LOOK 09HS",
+          "crazy": 0,
+          "betLockTime": "09:19:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 120,
+          "idCategory": 5,
+          "code": "GOM09",
+          "title": "LT MALUCA LOOK 09HS",
+          "crazy": 1,
+          "betLockTime": "09:19:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        }
+      ]
+    },
+    {
+      "idCategory": 6,
+      "title": "LOTEP",
+      "alert": "",
+      "order": 11,
+      "disabled": 0,
+      "createdAt": "2023-12-24 20:19:45",
+      "lotteries": [
+        {
+          "idLottery": 7,
+          "idCategory": 6,
+          "code": "LTEP09",
+          "title": "LT LOTEP 09HS",
+          "crazy": 0,
+          "betLockTime": "09:30:00",
+          "executionAt": "[\"tuesday\",\"saturday\",\"wednesday\",\"monday\",\"thursday\",\"friday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 156,
+          "idCategory": 6,
+          "code": "LTEP09M",
+          "title": "LT MALUCA/LOTEP 09HS",
+          "crazy": 1,
+          "betLockTime": "09:30:01",
+          "executionAt": "[\"tuesday\",\"saturday\",\"wednesday\",\"monday\",\"thursday\",\"friday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        }
+      ]
+    },
+    {
+      "idCategory": 10,
+      "title": "SÃO-PAULO",
+      "alert": "",
+      "order": 15,
+      "disabled": 0,
+      "createdAt": "2023-12-24 20:19:45",
+      "lotteries": [
+        {
+          "idLottery": 152,
+          "idCategory": 10,
+          "code": "PTSP08",
+          "title": "PT SP 08HS",
+          "crazy": 0,
+          "betLockTime": "08:00:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"friday\",\"saturday\",\"sunday\",\"thursday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 155,
+          "idCategory": 10,
+          "code": "PTSP08M",
+          "title": "PT MALUCA/SP 08HS",
+          "crazy": 1,
+          "betLockTime": "08:00:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"friday\",\"saturday\",\"sunday\",\"thursday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 14,
+          "idCategory": 10,
+          "code": "PTSP10",
+          "title": "PT SP 10HS",
+          "crazy": 0,
+          "betLockTime": "10:00:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"friday\",\"saturday\",\"sunday\",\"thursday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        }
+      ]
+    },
+    {
+      "idCategory": 22,
+      "title": "BOASORTE/GOIAS",
+      "alert": " ",
+      "order": 11,
+      "disabled": 0,
+      "createdAt": "2024-02-01 23:21:17",
+      "lotteries": [
+        {
+          "idLottery": 4,
+          "idCategory": 22,
+          "code": "BS09",
+          "title": "LT BOASORTE 09HS",
+          "crazy": 0,
+          "betLockTime": "09:10:00",
+          "executionAt": "[\"saturday\",\"sunday\",\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        },
+        {
+          "idLottery": 208,
+          "idCategory": 22,
+          "code": "BS09M",
+          "title": "LT MALUCA/BOASORTE 09HS",
+          "crazy": 1,
+          "betLockTime": "09:10:01",
+          "executionAt": "[\"saturday\",\"sunday\",\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45"
+        }
+      ]
+    },
+    {
+      "idCategory": 26,
+      "title": "TRIVO",
+      "alert": "",
+      "order": 19,
+      "disabled": 0,
+      "createdAt": "2026-08-17 00:05:18",
+      "lotteries": [
+        {
+          "idLottery": 281,
+          "idCategory": 26,
+          "code": "TRV01",
+          "title": "LT TRIVO 01HS",
+          "crazy": 0,
+          "betLockTime": "01:26:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2026-08-17 00:15:28"
+        },
+        {
+          "idLottery": 291,
+          "idCategory": 26,
+          "code": "TRV01M",
+          "title": "LT MALUCA/TRIVO 01HS",
+          "crazy": 1,
+          "betLockTime": "01:26:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2026-08-17 00:22:58"
+        },
+        {
+          "idLottery": 282,
+          "idCategory": 26,
+          "code": "TRV05",
+          "title": "LT TRIVO 05HS",
+          "crazy": 0,
+          "betLockTime": "05:26:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2026-08-17 00:15:28"
+        },
+        {
+          "idLottery": 292,
+          "idCategory": 26,
+          "code": "TRV05M",
+          "title": "LT MALUCA/TRIVO 05HS",
+          "crazy": 1,
+          "betLockTime": "05:26:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2026-08-17 00:22:58"
+        },
+        {
+          "idLottery": 283,
+          "idCategory": 26,
+          "code": "TRV07",
+          "title": "LT TRIVO 07HS",
+          "crazy": 0,
+          "betLockTime": "07:26:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2026-08-17 00:15:28"
+        },
+        {
+          "idLottery": 293,
+          "idCategory": 26,
+          "code": "TRV07M",
+          "title": "LT MALUCA/TRIVO 07HS",
+          "crazy": 1,
+          "betLockTime": "07:26:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2026-08-17 00:22:58"
+        },
+        {
+          "idLottery": 284,
+          "idCategory": 26,
+          "code": "TRV09",
+          "title": "LT TRIVO 09HS",
+          "crazy": 0,
+          "betLockTime": "09:26:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2026-08-17 00:15:28"
+        },
+        {
+          "idLottery": 294,
+          "idCategory": 26,
+          "code": "TRV09M",
+          "title": "LT MALUCA/TRIVO 09HS",
+          "crazy": 1,
+          "betLockTime": "09:26:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"saturday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2026-08-17 00:22:58"
+        }
+      ]
+    },
+    {
+      "idCategory": 27,
+      "title": "BARÃO",
+      "alert": " ",
+      "order": 1,
+      "disabled": 0,
+      "createdAt": "2026-10-16 18:29:30",
+      "lotteries": [
+        {
+          "idLottery": 307,
+          "idCategory": 27,
+          "code": "BAR01",
+          "title": "LT BARÃO 01HS",
+          "crazy": 0,
+          "betLockTime": "00:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 308,
+          "idCategory": 27,
+          "code": "BAR01M",
+          "title": "LT MALUCA/BARÃO 01HS",
+          "crazy": 1,
+          "betLockTime": "00:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 309,
+          "idCategory": 27,
+          "code": "BAR02",
+          "title": "LT BARÃO 02HS",
+          "crazy": 0,
+          "betLockTime": "01:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 332,
+          "idCategory": 27,
+          "code": "BAR02M",
+          "title": "LT MALUCA/BARÃO 02HS",
+          "crazy": 1,
+          "betLockTime": "01:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 310,
+          "idCategory": 27,
+          "code": "BAR03",
+          "title": "LT BARÃO 03HS",
+          "crazy": 0,
+          "betLockTime": "02:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 333,
+          "idCategory": 27,
+          "code": "BAR03M",
+          "title": "LT MALUCA/BARÃO 03HS",
+          "crazy": 1,
+          "betLockTime": "02:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 311,
+          "idCategory": 27,
+          "code": "BAR04",
+          "title": "LT BARÃO 04HS",
+          "crazy": 0,
+          "betLockTime": "03:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 334,
+          "idCategory": 27,
+          "code": "BAR04M",
+          "title": "LT MALUCA/BARÃO 04HS",
+          "crazy": 1,
+          "betLockTime": "03:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 312,
+          "idCategory": 27,
+          "code": "BAR05",
+          "title": "LT BARÃO 05HS",
+          "crazy": 0,
+          "betLockTime": "04:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 335,
+          "idCategory": 27,
+          "code": "BAR05M",
+          "title": "LT MALUCA/BARÃO 05HS",
+          "crazy": 1,
+          "betLockTime": "04:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 313,
+          "idCategory": 27,
+          "code": "BAR06",
+          "title": "LT BARÃO 06HS",
+          "crazy": 0,
+          "betLockTime": "05:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 336,
+          "idCategory": 27,
+          "code": "BAR06M",
+          "title": "LT MALUCA/BARÃO 06HS",
+          "crazy": 1,
+          "betLockTime": "05:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 314,
+          "idCategory": 27,
+          "code": "BAR07",
+          "title": "LT BARÃO 07HS",
+          "crazy": 0,
+          "betLockTime": "06:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 337,
+          "idCategory": 27,
+          "code": "BAR07M",
+          "title": "LT MALUCA/BARÃO 07HS",
+          "crazy": 1,
+          "betLockTime": "06:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 315,
+          "idCategory": 27,
+          "code": "BAR08",
+          "title": "LT BARÃO 08HS",
+          "crazy": 0,
+          "betLockTime": "07:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 338,
+          "idCategory": 27,
+          "code": "BAR08M",
+          "title": "LT MALUCA/BARÃO 08HS",
+          "crazy": 1,
+          "betLockTime": "07:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 316,
+          "idCategory": 27,
+          "code": "BAR09",
+          "title": "LT BARÃO 09HS",
+          "crazy": 0,
+          "betLockTime": "08:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 339,
+          "idCategory": 27,
+          "code": "BAR09M",
+          "title": "LT MALUCA/BARÃO 09HS",
+          "crazy": 1,
+          "betLockTime": "08:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 317,
+          "idCategory": 27,
+          "code": "BAR10",
+          "title": "LT BARÃO 10HS",
+          "crazy": 0,
+          "betLockTime": "09:55:00",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        },
+        {
+          "idLottery": 340,
+          "idCategory": 27,
+          "code": "BAR10M",
+          "title": "LT MALUCA/BARÃO 10HS",
+          "crazy": 1,
+          "betLockTime": "09:55:01",
+          "executionAt": "[\"monday\",\"tuesday\",\"wednesday\",\"thursday\",\"saturday\",\"sunday\",\"friday\"]",
+          "disabled": 0,
+          "createdAt": "2026-10-16 16:00:00"
+        }
+      ]
+    }
+  ]
+}

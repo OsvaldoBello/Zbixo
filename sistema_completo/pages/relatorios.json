@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/relatorios",
+  "pathname": "/relatorios",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "RELATÓRIOS\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nSALDO\n\nPULES\n\nFAZENDINHA\n\nROLETINHA\n\nRASPADINHA\n\nCASSINO\n\nAÇÕES\n\nMOVIMENTO LOTERIAS\n\nCOTAÇÕES",
+  "html_length": 24591,
+  "requested_route": "/relatorios",
+  "captured_at": "2026-11-17T13:33:17.345173+00:00"
+}

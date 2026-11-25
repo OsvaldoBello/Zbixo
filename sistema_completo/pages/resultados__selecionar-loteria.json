@@ -1,0 +1,19 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/resultados/selecionar-loteria",
+  "pathname": "/resultados/selecionar-loteria",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "AVANÇAR",
+    "Close"
+  ],
+  "inputs": [],
+  "text_sample": "SELECIONE A LOTERIA\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nAVANÇAR\nE_ROUTE_NOT_FOUND: Route not found GET /api/v1/app/resultados/LOTERIAS/",
+  "html_length": 17503,
+  "requested_route": "/resultados/selecionar-loteria",
+  "captured_at": "2026-11-17T13:32:43.702802+00:00"
+}

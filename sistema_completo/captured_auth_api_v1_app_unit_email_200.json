@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-11-17T13:34:09.806528+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/unit/email",
+  "path": "/api/v1/app/unit/email",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "confirmado": false,
+    "emailConfirmado": null,
+    "confirmadoEm": null,
+    "emailPendente": null,
+    "pendenteExpiraEm": null,
+    "reenvioPermitidoEm": null,
+    "exigidoParaSaque": false,
+    "emailCadastro": null
+  }
+}

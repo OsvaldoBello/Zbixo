@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-11-17T13:33:54.593421+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/recharge/minimum",
+  "path": "/api/v1/app/recharge/minimum",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "minimum": 1
+  }
+}

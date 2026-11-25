@@ -1,0 +1,27 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/jogos",
+  "pathname": "/jogos",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "LOTERIAS",
+    "FEDERAL",
+    "QUININHA",
+    "SENINHA",
+    "LOTINHA",
+    "SONHOS",
+    "HORÓSCOPO",
+    "CALCULADORA",
+    "ATRASADOS",
+    "TABELA DE BICHOS"
+  ],
+  "inputs": [],
+  "text_sample": "TIPO DE JOGO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nREPETIR PULE",
+  "html_length": 17743,
+  "requested_route": "/jogos",
+  "captured_at": "2026-11-17T13:32:15.389329+00:00"
+}

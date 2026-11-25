@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.353187+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/leao",
+  "path": "/api/v1/app/horoscope/leao",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12651,
+    "sign": "leao",
+    "description": "Querer seu espaço não significa deixar de cuidar de quem convive com você. Com o Sol em quadratura a Marte e Júpiter, cuidado pra não transformar autonomia em imposição. O que dá pra combinar sem atropelar ninguém? Fale do que precisa e escute o outro, porque dividir a casa também pede dividir as decisões.",
+    "grupo": "20",
+    "dezena": "78",
+    "centena": "478",
+    "milhar": "8478",
+    "bicho": "Peru",
+    "createdAt": "2026-11-17 00:00:29",
+    "updatedAt": "2026-11-17 00:00:29"
+  }
+}

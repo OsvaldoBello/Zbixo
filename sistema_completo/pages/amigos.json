@@ -1,0 +1,30 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/amigos",
+  "pathname": "/amigos",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": null,
+      "name": null,
+      "placeholder": "Link do promotor"
+    },
+    {
+      "tag": "input",
+      "type": null,
+      "name": null,
+      "placeholder": "Link do promotor"
+    }
+  ],
+  "text_sample": "MEGABIXO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nRede de Amigos (%)\n\nAqui você indica e ganha também!\nIndique um amigo e ganhe 2% do valor apostado por ele pra sempre!\n\nConvidar:\n\nVocê ainda não indicou amigos!\n\nQuanto mais amigos você indicar, maiores serão os seus ganhos!\n\nLembre-se, para cada amigo indicado, você ganha2% sobre as pules deles.\n\nQue tal começar agora? Compartilhe seu link de indicação e veja seus ganhos crescerem!\n\nClique para copiar:",
+  "html_length": 19310,
+  "requested_route": "/amigos",
+  "captured_at": "2026-11-17T13:33:05.093455+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "captured_at": "2026-11-17T13:33:54.676836+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/raffles",
+  "path": "/api/v1/app/raffles",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "content": [
+      {
+        "raffleId": "6a47b89285e6095b8929866d",
+        "baseId": "8",
+        "title": "A sorte é para quem acredita!!",
+        "description": "A sorte é para quem acredita!!\r\nNúmero de cotas: 100mil \r\nValor da cota: R$ 0,25\r\nPremiação: R$ 10.000,00 \r\nSorteio 01/08 federal",
+        "imageUrl": "https://s3.sa-east-1.amazonaws.com/zoo-uploads/raffles/9d8a5d55-0467-4c81-8835-7b6127950571.jpeg",
+        "type": "CEM_MIL",
+        "status": "CLOSED",
+        "price": 0.25,
+        "result": [],
+        "isEnabled": true,
+        "executionDate": "03/07/2026 13:26:42",
+        "openingDate": "03/07/2026 13:26:42",
+        "createdAt": "03/07/2026 10:26:42",
+        "updatedAt": "02/08/2026 13:34:19"
+      }
+    ],
+    "page": {
+      "size": 50,
+      "number": 1,
+      "totalElements": 1,
+      "totalPages": 1
+    }
+  }
+}

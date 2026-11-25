@@ -1,0 +1,15 @@
+{
+  "captured_at": "2026-11-17T13:32:21.394646+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/farms/",
+  "path": "/api/v1/app/farms/",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 404,
+  "response": {
+    "message": "E_ROUTE_NOT_FOUND: Route not found GET /api/v1/app/farms/",
+    "name": "HttpException",
+    "code": "E_ROUTE_NOT_FOUND",
+    "status": 404
+  }
+}

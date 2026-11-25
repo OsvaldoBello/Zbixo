@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-11-17T13:33:54.735637+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/friends",
+  "path": "/api/v1/app/friends",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": []
+}

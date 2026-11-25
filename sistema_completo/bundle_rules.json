@@ -1,0 +1,1013 @@
+{
+  "extracted_at": "2026-11-18T12:09:16.952Z",
+  "como_jogar": [
+    {
+      "title": "CENTENA:",
+      "joga_se": "com 01 centena.",
+      "ganha": "Acertando a centena do Milhar que representa os 03 últimos dígitos da direita do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "CENTENA INV (INVERTIDA):",
+      "joga_se": "uma centena com limites entre 3 a 8 dígitos (combinada).",
+      "ganha": "Acertando a centena invertida conforme a posição selecionada pagando proporcional a quantidade de combinações."
+    },
+    {
+      "title": "CENTENA 3X:",
+      "joga_se": "com 01 centena.",
+      "ganha": "Acertando a centena no 1° prêmio - ou no 1° prêmio invertido - ou no 1/5 normal."
+    },
+    {
+      "title": "CENTENA ESQUERDA:",
+      "joga_se": "com 01 centena.",
+      "ganha": "Acertando a centena que representa os 03 primeiros dígitos da ESQUERDA do milhar, conforme a posição selecionada."
+    },
+    {
+      "title": "CENTENA INV ESQ (INVERTIDA ESQUERDA):",
+      "joga_se": "uma centena com 3 dígitos ou até 8 dígitos (combinada).",
+      "ganha": "Acertando a centena invertida que representa os 03 primeiros dígitos da ESQUERDA do milhar, conforme a posição selecionada pagando proporcional a quantidade de combinações."
+    },
+    {
+      "title": "MILHAR:",
+      "joga_se": "com um milhar.",
+      "ganha": "Acertando 01 milhar conforme a posição selecionada."
+    },
+    {
+      "title": "MILHAR INV:",
+      "joga_se": "um milhar com 4 dígitos ou até 10 dígitos (combinada).",
+      "ganha": "Acertando o milhar invertido conforme a posição selecionada, pagando proporcional a quantidade de combinações."
+    },
+    {
+      "title": "MILHAR E CT (ATALHO):",
+      "joga_se": "o Milhar e o aplicativo insere a centena automaticamente com a metade do valor apostada.",
+      "ganha": "Acertando 01 milhar ou 01 centena do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "UNIDADE:",
+      "joga_se": "com uma unidade.",
+      "ganha": "Acertando a unidade que representa o 1º dígito da direita do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "DEZENA:",
+      "joga_se": "com uma dezena.",
+      "ganha": "Acertando a dezena que representa os 02 dígitos da direita do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "DEZENA ESQ (ESQUERDA):",
+      "joga_se": "com uma dezena.",
+      "ganha": "Acertando a dezena que representa os 02 primeiros dígitos da ESQUERDA do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "DEZENA MEIO (MEIO):",
+      "joga_se": "com uma dezena.",
+      "ganha": "Acertando a dezena que representa os 02 dígitos do MEIO do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "DUQUE DE DEZENA:",
+      "joga_se": "com 02 dezenas ou até 10 dezenas (combinado).",
+      "ganha": "Acertando as duas dezenas dentro das posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "DUQUE DE DEZENA ESQUERDA:",
+      "joga_se": "com 02 dezenas ou até 10 dezenas (combinado).",
+      "ganha": "Acertando duas dezenas da ESQUERDA do Milhar, dentro das posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "DUQUE DEZENA DE MEIO:",
+      "joga_se": "com 02 dezenas ou até 10 dezenas (combinado).",
+      "ganha": "Acertando duas dezenas do MEIO do Milhar, dentro das posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "TERNO DZ SECO:",
+      "joga_se": "com 03 dezenas.",
+      "ganha": "Acertando 03 dezenas do 1/3 prêmio em qualquer ordem."
+    },
+    {
+      "title": "TERNO DZ SECO ESQ (ESQUERDA):",
+      "joga_se": "com 03 dezenas.",
+      "ganha": "Acertando 03 dezenas da ESQUERDA do milhar do 1/3 prêmio em qualquer ordem."
+    },
+    {
+      "title": "TERNO DZ:",
+      "joga_se": "com 03 dezenas ou até 10 dezenas (combinada).",
+      "ganha": "Acertando três dezenas do 1/5 prêmio. O prêmio é pago proporcionalmente ao número de combinações selecionadas."
+    },
+    {
+      "title": "GRUPO:",
+      "joga_se": "Com 01 grupo do 01 ao 25.",
+      "ganha": "acertando o grupo representado pela dezena dos 02 dígitos da direita do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "GRUPO ESQ (ESQUERDA):",
+      "joga_se": "Com 01 grupo do 01 ao 25.",
+      "ganha": "acertando o grupo representado pela dezena dos 02 primeiros dígitos da ESQUERDA do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "GRUPO DE MEIO (MEIO):",
+      "joga_se": "Com 01 grupo do 01 ao 25.",
+      "ganha": "acertando o grupo representado pela dezena dos 02 dígitos do MEIO do milhar conforme a posição selecionada."
+    },
+    {
+      "title": "DUQUE DE GRUPO:",
+      "joga_se": "Com 02 Grupos ou até 10 grupos (combinado).",
+      "ganha": "Acertando 02 grupos dentro das posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "DUQUE DE GRUPO ESQ (ESQUERDA):",
+      "joga_se": "Com 02 Grupos ou até 10 grupos (combinado).",
+      "ganha": "Acertando 02 grupos da ESQUERDA dentro das posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "DUQUE DE GRUPO MEIO (MEIO):",
+      "joga_se": "Com 02 Grupos ou até 10 grupos (combinado).",
+      "ganha": "Acertando 02 grupos do MEIO dentro das posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "TERNO GP:",
+      "joga_se": "Com 03 Grupos ou até 06 grupos (combinado).",
+      "ganha": "Acertando 03 grupos dentro das posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "TERNO GP ESQ (ESQUERDA):",
+      "joga_se": "com 03 Grupos ou até 06 grupos (combinado).",
+      "ganha": "Acertando 03 grupos de ESQUERDA dentro das posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "TERNO GP MEIO (MEIO):",
+      "joga_se": "com 03 Grupos ou até 06 grupos (combinado).",
+      "ganha": "Acertando 03 grupos do MEIO baseado nas posições selecionadas. O prêmio é pago proporcionalmente ao número de combinações e posições selecionadas."
+    },
+    {
+      "title": "QUADRA DE GRUPO:",
+      "joga_se": "com 04 grupos.",
+      "ganha": "Acertando os 04 grupos do 1/5 prêmio."
+    },
+    {
+      "title": "QUADRA GP ESQ (ESQUERDA):",
+      "joga_se": "com 04 grupos.",
+      "ganha": "Acertando os 04 grupos da ESQUERDA do 1/5 prêmio."
+    },
+    {
+      "title": "QUADRA GP MEIO (MEIO):",
+      "joga_se": "com 04 grupos.",
+      "ganha": "Acertando os 04 grupos do MEIO do 1/5 prêmio."
+    },
+    {
+      "title": "QUINA GP:",
+      "joga_se": "com 08 grupos.",
+      "ganha": "Acertando 05 grupos do 1/5 prêmio."
+    },
+    {
+      "title": "QUINA GP ESQ (ESQUERDA):",
+      "joga_se": "com 08 grupos.",
+      "ganha": "Acertando 05 grupos da ESQUERDA do 1/5 prêmio."
+    },
+    {
+      "title": "QUINA GP MEIO (MEIO):",
+      "joga_se": "com 08 grupos.",
+      "ganha": "Acertando 05 grupos do MEIO do 1/5 prêmio."
+    },
+    {
+      "title": "SENA GP:",
+      "joga_se": "com 10 grupos.",
+      "ganha": "Acertando 06 grupos do 1/6 prêmio."
+    },
+    {
+      "title": "SENA GP ESQ (ESQUERDA):",
+      "joga_se": "com 10 grupos.",
+      "ganha": "Acertando 06 grupos da ESQUERDA do 1/6 prêmio."
+    },
+    {
+      "title": "SENA GP MEIO (MEIO):",
+      "joga_se": "com 10 grupos.",
+      "ganha": "Acertando 06 grupos do MEIO do 1/6 prêmio."
+    },
+    {
+      "title": "PALPITÃO:",
+      "joga_se": "com 20 dezenas 00 a 99.",
+      "ganha": "Acertando Terno (03 dezenas), Quadra (04 dezenas) ou Quina (05 dezenas) do 1/5 prêmio. O prêmio é pago na proporção de 01%, 10% e 100%, respectivamente. Números repetidos contam apenas uma vez, pois não é possível jogar mais de uma vez o mesmo número - portanto, não há repetição."
+    },
+    {
+      "title": "SENINHA:",
+      "joga_se": "a partir de 14 dezenas.",
+      "ganha": "Acertando 06 dezenas."
+    },
+    {
+      "title": "QUININHA:",
+      "joga_se": "a partir de 13 dezenas.",
+      "ganha": "Acertando 05 dezenas."
+    },
+    {
+      "title": "LOTINHA:",
+      "joga_se": "a partir de 16 dezenas.",
+      "ganha": "Acertando 15 dezenas."
+    },
+    {
+      "title": "PASSE VAI:",
+      "joga_se": "com 02 grupos.",
+      "ganha": "Acertando os grupos na ordem apostada, sendo o primeiro grupo obrigatóriamente no primeiro prêmio e o outro em qualquer dos outros prêmios."
+    },
+    {
+      "title": "PASSE VAI E VEM:",
+      "joga_se": "com 02 grupos.",
+      "ganha": "acertando, em qualquer ordem, ambos os grupos, sendo um no primeiro prêmio e o outro em qualquer das demais posições."
+    }
+  ],
+  "tabela_inversao": [
+    {
+      "title": "Duque de Grupo/Dezena",
+      "tableData": [
+        [
+          "Palpites",
+          "Combinações"
+        ],
+        [
+          "2",
+          "1"
+        ],
+        [
+          "3",
+          "3"
+        ],
+        [
+          "4",
+          "6"
+        ],
+        [
+          "5",
+          "10"
+        ],
+        [
+          "6",
+          "15"
+        ],
+        [
+          "7",
+          "21"
+        ],
+        [
+          "8",
+          "28"
+        ],
+        [
+          "9",
+          "36"
+        ],
+        [
+          "10",
+          "45"
+        ]
+      ]
+    },
+    {
+      "title": "Terno de Grupo/Dezena",
+      "tableData": [
+        [
+          "Palpites",
+          "Combinações"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "4",
+          "4"
+        ],
+        [
+          "5",
+          "10"
+        ],
+        [
+          "6",
+          "20"
+        ],
+        [
+          "7",
+          "35"
+        ],
+        [
+          "8",
+          "56"
+        ],
+        [
+          "9",
+          "84"
+        ],
+        [
+          "10",
+          "120"
+        ]
+      ]
+    },
+    {
+      "title": "Quadra de Grupos",
+      "tableData": [
+        [
+          "Palpites",
+          "Combinações"
+        ],
+        [
+          "4",
+          "1"
+        ],
+        [
+          "5",
+          "5"
+        ],
+        [
+          "6",
+          "15"
+        ],
+        [
+          "7",
+          "35"
+        ],
+        [
+          "8",
+          "70"
+        ],
+        [
+          "9",
+          "126"
+        ],
+        [
+          "10",
+          "210"
+        ]
+      ]
+    },
+    {
+      "title": "Quina de Grupo",
+      "tableData": [
+        [
+          "Palpites",
+          "Combinações"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "6",
+          "6"
+        ],
+        [
+          "7",
+          "21"
+        ],
+        [
+          "8",
+          "56"
+        ],
+        [
+          "9",
+          "126"
+        ],
+        [
+          "10",
+          "252"
+        ]
+      ]
+    },
+    {
+      "colBold": true,
+      "title": "Centena Invertida",
+      "tableData": [
+        [
+          "(Algarismos) Exemplo",
+          "Inversões"
+        ],
+        [
+          "(3) 123",
+          "6"
+        ],
+        [
+          "(3) 112",
+          "3"
+        ],
+        [
+          "(4) 1234",
+          "24"
+        ],
+        [
+          "(4) 1123",
+          "12"
+        ],
+        [
+          "(4) 1122",
+          "6"
+        ],
+        [
+          "(4) 1112",
+          "4"
+        ],
+        [
+          "(5) 12345",
+          "60"
+        ],
+        [
+          "(5) 11234",
+          "33"
+        ],
+        [
+          "(5) 11223",
+          "18"
+        ],
+        [
+          "(5) 11123",
+          "13"
+        ],
+        [
+          "(5) 11122",
+          "7"
+        ],
+        [
+          "(5) 11112",
+          "5"
+        ],
+        [
+          "(6) 123456",
+          "120"
+        ],
+        [
+          "(6) 112345",
+          "72"
+        ],
+        [
+          "(6) 112234",
+          "42"
+        ],
+        [
+          "(6) 112233",
+          "24"
+        ],
+        [
+          "(6) 111234",
+          "34"
+        ],
+        [
+          "(6) 111223",
+          "19"
+        ],
+        [
+          "(6) 111222",
+          "8"
+        ],
+        [
+          "(7) 1234567",
+          "210"
+        ],
+        [
+          "(7) 1123456",
+          "135"
+        ],
+        [
+          "(7) 1122345",
+          "84"
+        ],
+        [
+          "(7) 1122334",
+          "51"
+        ],
+        [
+          "(7) 1112345",
+          "73"
+        ],
+        [
+          "(7) 1112234",
+          "43"
+        ],
+        [
+          "(7) 1112233\t",
+          "25"
+        ],
+        [
+          "(7) 1112223",
+          "20"
+        ],
+        [
+          "(8) 12345678",
+          "336"
+        ],
+        [
+          "(8) 11234567",
+          "228"
+        ],
+        [
+          "(8) 11223456",
+          "150"
+        ],
+        [
+          "(8) 11223345",
+          "96"
+        ],
+        [
+          "(8) 11223344",
+          "60"
+        ],
+        [
+          "(8) 11123456",
+          "136"
+        ],
+        [
+          "(8) 11122345",
+          "85"
+        ],
+        [
+          "(8) 11122334",
+          "52"
+        ],
+        [
+          "(8) 11122234",
+          "44"
+        ],
+        [
+          "(8) 11122233\t",
+          "26"
+        ],
+        [
+          "(9) 123456789",
+          "504"
+        ],
+        [
+          "(9) 112345678",
+          "357"
+        ],
+        [
+          "(9) 112234567",
+          "246"
+        ],
+        [
+          "(9) 112233456",
+          "165"
+        ],
+        [
+          "(9) 112233445",
+          "108"
+        ],
+        [
+          "(9) 111234567",
+          "229"
+        ],
+        [
+          "(9) 111223456",
+          "151"
+        ],
+        [
+          "(9) 111223345",
+          "97"
+        ],
+        [
+          "(9) 111223344",
+          "61"
+        ],
+        [
+          "(9) 111222345",
+          "86"
+        ],
+        [
+          "(9) 111222334",
+          "53"
+        ],
+        [
+          "(9) 111222333",
+          "27"
+        ],
+        [
+          "(10) 1234567890",
+          "720"
+        ],
+        [
+          "(10) 1123456789",
+          "528"
+        ],
+        [
+          "(10) 1122334567",
+          "378"
+        ],
+        [
+          "(10) 1122334567",
+          "264"
+        ],
+        [
+          "(10) 1122334456",
+          "180"
+        ],
+        [
+          "(10) 1122334455",
+          "120"
+        ],
+        [
+          "(10) 1112345678",
+          "358"
+        ],
+        [
+          "(10) 1112234567",
+          "247\t"
+        ],
+        [
+          "(10) 1112233456",
+          "166"
+        ],
+        [
+          "(10) 1112233445",
+          "109"
+        ],
+        [
+          "(10) 1112223456",
+          "152"
+        ],
+        [
+          "(10) 1112223345",
+          "98"
+        ],
+        [
+          "(10) 1112223344",
+          "62"
+        ],
+        [
+          "(10) 1112223334",
+          "54"
+        ]
+      ]
+    },
+    {
+      "colBold": true,
+      "title": "Milhar Invertida",
+      "tableData": [
+        [
+          "(Algarismos) Exemplo",
+          "Inversões"
+        ],
+        [
+          "(4) 1234",
+          "24"
+        ],
+        [
+          "(4) 1123",
+          "12"
+        ],
+        [
+          "(4) 1122",
+          "6"
+        ],
+        [
+          "(4) 1112",
+          "4"
+        ],
+        [
+          "(5) 12345",
+          "120"
+        ],
+        [
+          "(5) 11234",
+          "60"
+        ],
+        [
+          "(5) 11223",
+          "30"
+        ],
+        [
+          "(5) 11123",
+          "20"
+        ],
+        [
+          "(5) 11122",
+          "10"
+        ],
+        [
+          "(5) 11112",
+          "5"
+        ],
+        [
+          "(6) 123456",
+          "360"
+        ],
+        [
+          "(6) 112345",
+          "192"
+        ],
+        [
+          "(6) 112234",
+          "102"
+        ],
+        [
+          "(6) 112233",
+          "54"
+        ],
+        [
+          "(6) 111234",
+          "72"
+        ],
+        [
+          "(6) 111223",
+          "38"
+        ],
+        [
+          "(6) 111222",
+          "14"
+        ],
+        [
+          "(6) 111123",
+          "21"
+        ],
+        [
+          "(6) 111122",
+          "11"
+        ],
+        [
+          "(7) 1234567",
+          "840"
+        ],
+        [
+          "(7) 1123456",
+          "480"
+        ],
+        [
+          "(7) 1122345",
+          "270"
+        ],
+        [
+          "(7) 1122334",
+          "150"
+        ],
+        [
+          "(7) 1112345",
+          "208"
+        ],
+        [
+          "(7) 1112234",
+          "114"
+        ],
+        [
+          "(7) 1112233",
+          "62"
+        ],
+        [
+          "(7) 1112223",
+          "46"
+        ],
+        [
+          "(7) 1111234",
+          "73"
+        ],
+        [
+          "(7) 1111223",
+          "39"
+        ],
+        [
+          "(7) 1111222",
+          "15"
+        ],
+        [
+          "(8) 12345678",
+          "1680"
+        ],
+        [
+          "(8) 11234567",
+          "1020"
+        ],
+        [
+          "(8) 11223456",
+          "606"
+        ],
+        [
+          "(8) 11223345",
+          "354"
+        ],
+        [
+          "(8) 11223344",
+          "204"
+        ],
+        [
+          "(8) 11123456",
+          "500"
+        ],
+        [
+          "(8) 11122345",
+          "286"
+        ],
+        [
+          "(8) 11122334",
+          "162"
+        ],
+        [
+          "(8) 11122234",
+          "126"
+        ],
+        [
+          "(8) 11122233",
+          "70"
+        ],
+        [
+          "(8) 11112345",
+          "209"
+        ],
+        [
+          "(8) 11112234",
+          "115"
+        ],
+        [
+          "(8) 11112233",
+          "63"
+        ],
+        [
+          "(8) 11112223",
+          "47"
+        ],
+        [
+          "(8) 11112222",
+          "16"
+        ],
+        [
+          "(9) 123456789",
+          "3024"
+        ],
+        [
+          "(9) 112345678",
+          "1932"
+        ],
+        [
+          "(9) 112234567",
+          "1206"
+        ],
+        [
+          "(9) 112233456",
+          "738"
+        ],
+        [
+          "(9) 112233445",
+          "444"
+        ],
+        [
+          "(9) 111234567",
+          "1044"
+        ],
+        [
+          "(9) 111223456",
+          "626"
+        ],
+        [
+          "(9) 111223345",
+          "370"
+        ],
+        [
+          "(9) 111223344",
+          "216"
+        ],
+        [
+          "(9) 111222345",
+          "302"
+        ],
+        [
+          "(9) 111222334",
+          "174"
+        ],
+        [
+          "(9) 111222333",
+          "78"
+        ],
+        [
+          "(9) 111123456",
+          "501"
+        ],
+        [
+          "(9) 111122345",
+          "287"
+        ],
+        [
+          "(9) 111122334",
+          "163"
+        ],
+        [
+          "(9) 111122234",
+          "127"
+        ],
+        [
+          "(9) 111122233",
+          "71"
+        ],
+        [
+          "(9) 111122223",
+          "48"
+        ],
+        [
+          "(10) 1234567890",
+          "5040"
+        ],
+        [
+          "(10) 1123456789",
+          "3360"
+        ],
+        [
+          "(10) 1122345678",
+          "2190"
+        ],
+        [
+          "(10) 1122334567",
+          "1398"
+        ],
+        [
+          "(10) 1122334456",
+          "876"
+        ],
+        [
+          "(10) 1122334455",
+          "540"
+        ],
+        [
+          "(10) 1112345678",
+          "1960"
+        ],
+        [
+          "(10) 1112234567",
+          "1230"
+        ],
+        [
+          "(10) 1112233456",
+          "758"
+        ],
+        [
+          "(10) 1112233445",
+          "460"
+        ],
+        [
+          "(10) 1112223456",
+          "646"
+        ],
+        [
+          "(10) 1112223345",
+          "386"
+        ],
+        [
+          "(10) 1112223344",
+          "228"
+        ],
+        [
+          "(10) 1112223334",
+          "186"
+        ],
+        [
+          "(10) 1111234567",
+          "1045"
+        ],
+        [
+          "(10) 1111223456",
+          "627"
+        ],
+        [
+          "(10) 1111223345",
+          "371"
+        ],
+        [
+          "(10) 1111223344",
+          "217"
+        ],
+        [
+          "(10) 1111222345",
+          "303"
+        ],
+        [
+          "(10) 1111222334",
+          "175"
+        ],
+        [
+          "(10) 1111222333",
+          "128"
+        ],
+        [
+          "(10) 1111222233",
+          "72"
+        ]
+      ]
+    }
+  ],
+  "validation_notes": {
+    "min_bet_per_guess_brl": 0.01,
+    "max_palpites_per_bet": 24,
+    "rounding_mode_todos": "floor_to_2_decimals",
+    "repeated_digits_limit_centena_inv": 3,
+    "repeated_digits_limit_milhar_inv": 4,
+    "fazendinha_types": [
+      "GRUPO",
+      "DEZENA",
+      "CENTENA",
+      "MILHAR"
+    ],
+    "split_modalities": {
+      "MILHAR E CT": [
+        "CENTENA",
+        "MILHAR"
+      ],
+      "CENTENA 3X": [
+        "CENTENA@1",
+        "CENTENA INV@1",
+        "CENTENA@1/5"
+      ],
+      "1 E 1/5 PRÊMIO": [
+        "1 PRÊMIO",
+        "1/5 PRÊMIO"
+      ]
+    }
+  }
+}

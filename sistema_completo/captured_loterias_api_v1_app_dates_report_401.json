@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-11-17T12:47:11.732475+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/dates/report",
+  "path": "/api/v1/app/dates/report",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 401,
+  "response": ""
+}

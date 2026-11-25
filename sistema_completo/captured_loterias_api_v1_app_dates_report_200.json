@@ -1,0 +1,39 @@
+{
+  "captured_at": "2026-11-17T13:33:53.385405+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/dates/report",
+  "path": "/api/v1/app/dates/report",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": [
+    {
+      "raw": "2026-11-17",
+      "formated": "17/11/2026"
+    },
+    {
+      "raw": "2026-11-16",
+      "formated": "16/11/2026"
+    },
+    {
+      "raw": "2026-11-15",
+      "formated": "15/11/2026"
+    },
+    {
+      "raw": "2026-11-14",
+      "formated": "14/11/2026"
+    },
+    {
+      "raw": "2026-11-13",
+      "formated": "13/11/2026"
+    },
+    {
+      "raw": "2026-11-12",
+      "formated": "12/11/2026"
+    },
+    {
+      "raw": "2026-11-11",
+      "formated": "11/11/2026"
+    }
+  ]
+}

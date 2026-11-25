@@ -1,0 +1,28 @@
+{
+  "captured_at": "2026-11-17T13:34:09.791682+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/random-prize",
+  "path": "/api/v1/app/random-prize",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "winner": "Unidade: 656840",
+    "prize": 2400,
+    "created_at": "17/11/2026 10:08",
+    "data": {
+      "idPuleLottery": 357917446,
+      "award": 2400,
+      "amount": 3,
+      "idPule": 264438315,
+      "idUnit": 656840,
+      "loteria": "NAC10",
+      "loteriaTitle": "LT NACIONAL 10HS",
+      "modalidade": "MILHAR",
+      "numero": "1404",
+      "colocacao": "1/10 PRÊMIO",
+      "created_at_date": "17/11/2026",
+      "created_at_time": "10:08"
+    }
+  }
+}

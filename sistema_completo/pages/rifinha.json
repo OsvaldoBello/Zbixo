@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/rifinha",
+  "pathname": "/rifinha",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "MEGABIXO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nAÇÕES FINALIZADAS\n\nA sorte é para quem acredita!!",
+  "html_length": 16371,
+  "requested_route": "/rifinha",
+  "captured_at": "2026-11-17T13:32:23.640890+00:00"
+}

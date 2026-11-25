@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-11-17T13:34:09.788720+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/base/domain/app.mega-bixo.com",
+  "path": "/api/v1/app/base/domain/app.mega-bixo.com",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 404,
+  "response": {
+    "message": "Base não encontrada."
+  }
+}

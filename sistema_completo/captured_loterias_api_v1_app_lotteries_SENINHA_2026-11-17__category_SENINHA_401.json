@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-11-17T12:47:11.932514+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/lotteries/SENINHA/2026-11-17?category=SENINHA",
+  "path": "/api/v1/app/lotteries/SENINHA/2026-11-17",
+  "query_params": {
+    "category": "SENINHA"
+  },
+  "request_post_data": null,
+  "status": 401,
+  "response": ""
+}

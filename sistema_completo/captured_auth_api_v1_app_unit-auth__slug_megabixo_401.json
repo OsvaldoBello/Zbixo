@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-11-17T12:47:11.259752+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/unit-auth?slug=megabixo",
+  "path": "/api/v1/app/unit-auth",
+  "query_params": {
+    "slug": "megabixo"
+  },
+  "request_post_data": null,
+  "status": 401,
+  "response": ""
+}

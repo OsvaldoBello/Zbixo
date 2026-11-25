@@ -1,0 +1,1477 @@
+{
+  "generated_at": "2026-11-18T12:09:16.967Z",
+  "bundle_file": "bundle.f4d9dd6f1eed588b91cc.js",
+  "api_base_url": "https://api.patrotech.net/api/v1/app",
+  "total_endpoints": 72,
+  "contracts_by_route": {
+    "POST /balance/change": {
+      "method": "POST",
+      "path": "/balance/change",
+      "category": "wallet_pix",
+      "request_keys": [
+        "jb",
+        "cassino"
+      ],
+      "response_keys": [
+        "ok",
+        "balances",
+        "jb",
+        "cassino"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "[\"R$ \",ds(E())]})})]})})]})}),(0,Bi.jsx)(BN,{children:(0,Bi.jsx)(Ji,{colorScheme:\"teal\",bg:n.backgroundColor,mr:3,onClick:async()=>{t({type:\"TOGGLE_LOADING\",payload:!0});try{await IS.post(\"/balance/change\",{jb:v,cassino:y});const e=await zN(t,r);t({type:\"SET_USER_DATA\",payload:e?.data})}catch(e){r({position:\"top\",description:e?.response?.data?.message||e?.message,status:\"error\",duration:7e3,isClosable:!0}),t({type:\"TOGGLE_LOADING\",payload:!1})}g(),t({type:\"TOGGLE_EYE\",payload:!0"
+      ]
+    },
+    "GET /base/domain/{param}": {
+      "method": "GET",
+      "path": "/base/domain/{param}",
+      "category": "tenant_config",
+      "request_keys": [],
+      "response_keys": [
+        "allow_cassino",
+        "backgroundColor",
+        "backgroundColorHome",
+        "banner",
+        "bonus_roulette",
+        "cashout_tax",
+        "domain",
+        "enable_cashout_tax",
+        "enable_cassino",
+        "enable_cassino_bonus",
+        "enable_double_gift",
+        "enable_farm",
+        "enable_farm_bonus",
+        "enable_gift_bonus",
+        "enable_gift_ten",
+        "enable_jb_bonus",
+        "enable_raffle",
+        "enable_raffle_bonus",
+        "enable_regularizacao_app",
+        "enable_roulette",
+        "enable_showball",
+        "enable_showball_bonus",
+        "enable_sportsbook",
+        "fontColor",
+        "fontColorHome",
+        "guarantee_seal",
+        "highlightColor",
+        "idBase",
+        "integration_xsa",
+        "limit_qtd_withdraw_daily",
+        "limit_withdraw_daily",
+        "limit_withdraw_max",
+        "limit_withdraw_min",
+        "link_cassino",
+        "link_cassino2",
+        "link_community",
+        "link_support",
+        "link_whatsapp",
+        "link_youtube",
+        "logo",
+        "logo_cassino",
+        "logo_cassino2",
+        "logo_pule",
+        "minimal_gift",
+        "network_friends",
+        "slug",
+        "title",
+        "disabledModalities",
+        "disabledColocations",
+        "modalities"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "st e=\"undefined\"!=typeof window?window.location.hostname:\"\";if(!e)return[];const t=[e],n=e.split(\".\");for(;n.length>2;)n.shift(),t.push(n.join(\".\"));return t})())try{const t=await $d.get(`/base/domain/${e}`);return void r(t.data)}catch(e){continue}const e=\"megabixo\";e?await $d.get(`/base/slug/${e}`).then((e=>r(e.data)),(()=>n({type:\"TOGGLE_LOADING\",payload:!1}))):n({type:\"TOGGLE_LOADING\",payload:!1})})(),t.isSignedIn&&(async()=>{n({type:\"TOGGLE_LOADING\",payload:!"
+      ]
+    },
+    "GET /base/slug/{param}": {
+      "method": "GET",
+      "path": "/base/slug/{param}",
+      "category": "tenant_config",
+      "request_keys": [],
+      "response_keys": [
+        "allow_cassino",
+        "backgroundColor",
+        "backgroundColorHome",
+        "banner",
+        "bonus_roulette",
+        "cashout_tax",
+        "domain",
+        "enable_cashout_tax",
+        "enable_cassino",
+        "enable_cassino_bonus",
+        "enable_double_gift",
+        "enable_farm",
+        "enable_farm_bonus",
+        "enable_gift_bonus",
+        "enable_gift_ten",
+        "enable_jb_bonus",
+        "enable_raffle",
+        "enable_raffle_bonus",
+        "enable_regularizacao_app",
+        "enable_roulette",
+        "enable_showball",
+        "enable_showball_bonus",
+        "enable_sportsbook",
+        "fontColor",
+        "fontColorHome",
+        "guarantee_seal",
+        "highlightColor",
+        "idBase",
+        "integration_xsa",
+        "limit_qtd_withdraw_daily",
+        "limit_withdraw_daily",
+        "limit_withdraw_max",
+        "limit_withdraw_min",
+        "link_cassino",
+        "link_cassino2",
+        "link_community",
+        "link_support",
+        "link_whatsapp",
+        "link_youtube",
+        "logo",
+        "logo_cassino",
+        "logo_cassino2",
+        "logo_pule",
+        "minimal_gift",
+        "network_friends",
+        "slug",
+        "title",
+        "disabledModalities",
+        "disabledColocations",
+        "modalities"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "t(\".\");for(;n.length>2;)n.shift(),t.push(n.join(\".\"));return t})())try{const t=await $d.get(`/base/domain/${e}`);return void r(t.data)}catch(e){continue}const e=\"megabixo\";e?await $d.get(`/base/slug/${e}`).then((e=>r(e.data)),(()=>n({type:\"TOGGLE_LOADING\",payload:!1}))):n({type:\"TOGGLE_LOADING\",payload:!1})})(),t.isSignedIn&&(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});try{const t=await zN(n,e);n({type:\"SET_USER_DATA\",payload:t.data})}catch(t){xB(t)?(wB(bB("
+      ]
+    },
+    "POST /casino/game-launch": {
+      "method": "POST",
+      "path": "/casino/game-launch",
+      "category": "casino_sports",
+      "request_keys": [
+        "gameCode",
+        "platform",
+        "lobbyUrl"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "oin(\" · \"),B=(0,a.useCallback)((()=>{const t=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);b(\"\"),w(\"loading\"),(async()=>{try{const e=await(async(e,t,n)=>{try{const r=await IS.post(\"/casino/game-launch\",{gameCode:e,platform:t,lobbyUrl:n});return r?.data}catch(e){throw lM(e)}})(u,t?\"H5\":\"web\",`${window.location.origin}/${n.slug}/casino-games`);b(e?.gameUrl),w(\"ready\")}catch(t){if(403===t?.status)return e({status:\"warning\",duration:7e3,position:\"top\",isClosable:!0,description:t?.message||\"Jogo i"
+      ]
+    },
+    "GET /casino/games": {
+      "method": "GET",
+      "path": "/casino/games",
+      "category": "casino_sports",
+      "request_keys": [
+        "params"
+      ],
+      "response_keys": [
+        "page",
+        "games",
+        "hasMore"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "rent;s(r?\"loading-more\":\"loading\");try{const i=await async function(){let{vendorCode:e,search:t,page:n}=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};try{const r=await IS.get(\"/casino/games\",{params:{vendorCode:e,search:t,page:n}});return r?.data}catch(e){throw lM(e)}}({page:t,search:A||void 0});if(a!==e.current)return;o((e=>r?[...e,...i?.games||[]]:i?.games||[])),u(Boolean(i?.hasMore)),n(t),s(\"ready\")}catch(t){if(a!==e.current)return;403===t?.status&&p(t?.message||\"Cassino indisponível"
+      ]
+    },
+    "POST /casino/terminate": {
+      "method": "POST",
+      "path": "/casino/terminate",
+      "category": "casino_sports",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "});w(\"error\"),e({status:\"error\",duration:7e3,position:\"top\",isClosable:!0,description:t?.message})}})()}),[u,e,o,n.slug]);return(0,a.useEffect)((()=>(B(),()=>{(async()=>{try{await IS.post(\"/casino/terminate\")}catch(e){}})()})),[u]),(0,Bi.jsxs)(Ci,{h:\"100dvh\",bg:nM.bg,display:\"flex\",overflow:\"hidden\",flexDirection:\"column\",children:[(0,Bi.jsxs)(Ci,{flexShrink:0,children:[(0,Bi.jsxs)(ji,{bg:nM.bg,px:4,color:\"white\",align:\"center\",height:\"64px\",borderColor:nM.border,"
+      ]
+    },
+    "POST /cassino": {
+      "method": "POST",
+      "path": "/cassino",
+      "category": "other",
+      "request_keys": [
+        "device"
+      ],
+      "response_keys": [
+        "link"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "n})),w=b.some((e=>v>=e&&v<=e+15)),x=y.some((e=>v>=e&&v<=e+85)),B=hB(),C=navigator.userAgent.includes(\"Android\"),E=async()=>{try{o({type:\"TOGGLE_LOADING\",payload:!0});const e=await IS.post(\"/cassino\",{device:C?\"android\":\"ios\"});e.data.link?(o({type:\"SET_CASSINO_LINK\",payload:e.data.link}),window.location.href=e.data.link,setTimeout((()=>{o({type:\"TOGGLE_LOADING\",payload:!1})}),2e3)):(o({type:\"TOGGLE_LOADING\",payload:!1}),B({position:\"top\",title:\"Erro ao gerar link do cassino integra"
+      ]
+    },
+    "GET /collector-data/{param}/base/{param}": {
+      "method": "GET",
+      "path": "/collector-data/{param}/base/{param}",
+      "category": "tenant_config",
+      "request_keys": [],
+      "response_keys": [
+        "whatsapp",
+        "fullName",
+        "fbPixel",
+        "gtmId"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "document.head.appendChild(a)}n({type:\"SET_CONFIGS\",payload:e}),n({type:\"TOGGLE_LOADING\",payload:!1})};l&&\"\"!==s&&(async()=>{try{n({type:\"TOGGLE_LOADING\",payload:!0});const e=await $d.get(\"/collector-data/\"+l+\"/base/\"+s);n({type:\"REGISTER_COLLECTOR_DATA\",payload:e.data})}catch(e){console.log(e)}n({type:\"TOGGLE_LOADING\",payload:!1})})(),(async()=>{await(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});for(const e of(()=>{const e=\"undefined\"!=typeof window?window.location.hostna"
+      ]
+    },
+    "GET /dates/bet": {
+      "method": "GET",
+      "path": "/dates/bet",
+      "category": "lotteries_schedules",
+      "request_keys": [],
+      "response_keys": [
+        "day",
+        "raw",
+        "weekName"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "t(),t=lu(),{state:n,dispatch:r}=(0,a.useContext)(iu),[o,i]=(0,a.useState)([]),s=hB();return(0,a.useEffect)((()=>{(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0});const e=await $d.get(\"/dates/bet\");i(e.data)}catch(e){r({type:\"TOGGLE_LOADING\",payload:!1}),s({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}})(),r({type:\"TOGGLE_LOADING\",payload:!1})}),[]),(0,Bi.jsx)(Bi.Fragment,{children:(0,Bi.jsxs)(Ci,{child"
+      ]
+    },
+    "GET /dates/bet/{param}": {
+      "method": "GET",
+      "path": "/dates/bet/{param}",
+      "category": "lotteries_schedules",
+      "request_keys": [],
+      "response_keys": [
+        "day",
+        "raw",
+        "weekName"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "(iu),[A,l]=(0,a.useState)([]),c=t.jogoId?t.jogoId.toUpperCase():\"\",u=o.get(\"category\")||\"\";(0,a.useEffect)((()=>{(async()=>{try{s({type:\"TOGGLE_LOADING\",payload:!0});const e=await $d.get(\"/dates/bet/\"+u||0);l(e.data)}catch(t){s({type:\"TOGGLE_LOADING\",payload:!1}),e({status:\"error\",duration:7e3,position:\"top\",isClosable:!0,description:t?.response.data.message})}})(),s({type:\"CLEAR_QUICK_LOTTERY\"}),s({type:\"TOGGLE_LOADING\",payload:!1})}),[]);const d=e=>()=>{const "
+      ]
+    },
+    "GET /dates/report": {
+      "method": "GET",
+      "path": "/dates/report",
+      "category": "lotteries_schedules",
+      "request_keys": [],
+      "response_keys": [
+        "raw",
+        "formated"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        ";lu();const{state:n,dispatch:r}=(0,a.useContext)(iu),[o,i]=(0,a.useState)([]),s=hB();return(0,a.useEffect)((()=>{r({type:\"TOGGLE_LOADING\",payload:!0}),(async()=>{try{const e=await kR.get(\"/dates/report\");i(e.data)}catch(e){s({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}})(),r({type:\"TOGGLE_LOADING\",payload:!1})}),[]),(0,Bi.jsx)(mx,{spacing:1,children:o.map((e=>(0,Bi.jsx)(vx,{px:5,py:3,bg:\"white\",onClick:()=>"
+      ]
+    },
+    "POST /farm": {
+      "method": "POST",
+      "path": "/farm",
+      "category": "fazendinha",
+      "request_keys": [
+        "palpites",
+        "idFarm",
+        "executionAt"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "olorScheme:\"green\",ml:3,onClick:async()=>{const e={palpites:t,idFarm:h.farm.idFarm,executionAt:g};if(0!==e.palpites.length){try{f({type:\"TOGGLE_LOADING\",payload:!0});const n=await $d.post(\"/farm\",e);s(n.data),o(!0),f({type:\"SET_FARM\",payload:{...h.farm,palpites:t}});const r=h?.account?.data?.idUnit;window.fbq?.(\"trackCustom\",\"ApostaRealizada\",{tipo:\"Fazendinha\"},{eventID:r})}catch(e){p({position:\"top\",description:e?.response.data.message||\"Ocorreu um err"
+      ]
+    },
+    "GET /farm?{param}": {
+      "method": "GET",
+      "path": "/farm?{param}",
+      "category": "fazendinha",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        ",a.useState)(null),[u,d]=(0,a.useState)(null),[h,f]=(0,a.useState)(!1);(0,a.useEffect)((()=>{(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});const e=`data=${s}`;try{const t=await IS.get(`/farm?${e}`);d(t.data)}catch(e){f(!0),o({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao buscar lista de pules.\",status:\"error\",duration:5e3,isClosable:!0})}n({type:\"TOGGLE_LOADING\",payload:!1})})()}),[s]),(0,a.useEffect)((()=>{h&&e(\"/relatorios/c"
+      ]
+    },
+    "GET /farm/{param}": {
+      "method": "GET",
+      "path": "/farm/{param}",
+      "category": "fazendinha",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "(Ci,{mx:2,my:2,border:\"1px solid #ccc\",borderRadius:12,children:(0,Bi.jsxs)(Ci,{p:5,onClick:()=>{(async e=>{await(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});try{const t=await IS.get(`/farm/${e}`);c(t.data)}catch(e){o({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao buscar pule.\",status:\"error\",duration:5e3,isClosable:!0})}n({type:\"TOGGLE_LOADING\",payload:!1})})()})(e?.idFarmPule)},children:[(0,Bi.jsxs)(ji,{children:[(0,Bi.jsx)"
+      ]
+    },
+    "GET /farms/{param}": {
+      "method": "GET",
+      "path": "/farms/{param}",
+      "category": "fazendinha",
+      "request_keys": [],
+      "response_keys": [
+        "idFarm",
+        "idLottery",
+        "idBase",
+        "price",
+        "award",
+        "title",
+        "type",
+        "executionAt",
+        "disabled",
+        "createdAt",
+        "useds",
+        "lock",
+        "idFormatted",
+        "percent",
+        "isBetLockTimeOver",
+        "isTodayDisable"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "archParams(window.location.search),h=d.get(\"data\")?JSON.parse(d.get(\"data\")||\"\"):\"\",f=hB();(0,a.useEffect)((()=>{(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await $d.get(`/farms/${h}`);o(e.data)}catch(e){f({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}n({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]);const p=r.filter((e=>!i||e.type===i)),m=p.filter((e=>!c||e.title===c)),g=m.filter((e=>!A||e.p"
+      ]
+    },
+    "GET /farms/{param}?idFarm={param}": {
+      "method": "GET",
+      "path": "/farms/{param}?idFarm={param}",
+      "category": "fazendinha",
+      "request_keys": [
+        "idFarm"
+      ],
+      "response_keys": [
+        "idFarm",
+        "idLottery",
+        "idBase",
+        "price",
+        "award",
+        "title",
+        "type",
+        "executionAt",
+        "disabled",
+        "createdAt",
+        "useds",
+        "lock",
+        "idFormatted",
+        "percent",
+        "isBetLockTimeOver",
+        "isTodayDisable"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "eEffect)((()=>{h.farm&&(n(h.farm.palpites),l(h?.farm?.useds||[]))}),[]),(0,a.useEffect)((()=>{const e=setInterval((async()=>{r||await(async()=>{try{const e=h?.farm?.idFarm,t=await kR.get(`/farms/${g}?idFarm=${e}`),n=t?.data[0]?.useds||[];l(n),f({type:\"SET_FARM\",payload:{...h.farm,useds:n}})}catch(e){p({position:\"top\",description:e?.response?.data?.message,status:\"error\",duration:7e3,isClosable:!0})}})()}),3e3);return r&&clearInterval(e),()=>clearInterval(e)}),[r]),(0,a"
+      ]
+    },
+    "GET /friends": {
+      "method": "GET",
+      "path": "/friends",
+      "category": "raffles_social",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "0})}}const l=`https://${window.location.hostname}?p=${r?.account?.data?.slugFriend}`;return(0,a.useEffect)((()=>{(async()=>{try{o({type:\"TOGGLE_LOADING\",payload:!0});const e=await $d.get(\"/friends\");n(e.data),o({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){o({type:\"TOGGLE_LOADING\",payload:!1}),i({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{click:("
+      ]
+    },
+    "GET /horoscope/{param}": {
+      "method": "GET",
+      "path": "/horoscope/{param}",
+      "category": "auxiliary_games",
+      "request_keys": [],
+      "response_keys": [
+        "idHoroscope",
+        "sign",
+        "description",
+        "grupo",
+        "dezena",
+        "centena",
+        "milhar",
+        "bicho",
+        "createdAt",
+        "updatedAt"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "3,borderColor:\"gray.300\",borderStyle:\"solid\",borderRadius:6,cursor:\"pointer\",onClick:()=>(async e=>{const t=A.find((t=>t.name===e));try{n({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/horoscope/${t?.get}`).then((e=>{s(e.data)})),o(e),n({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){o(\"\"),n({type:\"TOGGLE_LOADING\",payload:!1})}})(e.name),children:[(0,Bi.jsx)(xS,{src:e.image,h:12,alt:e.name}),(0,Bi.jsx)(DL,{}),(0,Bi.jsx)(Di,{fontSize:\"sm\",mt:2,fontWeight:\"bold\",chil"
+      ]
+    },
+    "POST /lates/animals": {
+      "method": "POST",
+      "path": "/lates/animals",
+      "category": "auxiliary_games",
+      "request_keys": [
+        "idLottery",
+        "colocation"
+      ],
+      "response_keys": [
+        "days",
+        "last",
+        "animal"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "bold\",colorScheme:\"green\",py:6,onClick:async()=>{const e={idLottery:i,colocation:A};if(\"\"!==e.idLottery&&\"\"!==e.colocation){try{u({type:\"TOGGLE_LOADING\",payload:!0});const t=await IS.post(\"/lates/animals\",e);n(t.data)}catch(e){d({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao buscar atrasados :(\",status:\"error\",duration:5e3,isClosable:!0})}u({type:\"TOGGLE_LOADING\",payload:!1})}else d({position:\"top\",description:\"Preencha todos os campos "
+      ]
+    },
+    "GET /lates/list": {
+      "method": "GET",
+      "path": "/lates/list",
+      "category": "auxiliary_games",
+      "request_keys": [],
+      "response_keys": [
+        "idCategory",
+        "title",
+        "lotteries"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "tate)(\"\"),[A,l]=(0,a.useState)(\"\"),{state:c,dispatch:u}=(0,a.useContext)(iu),d=hB(),h=lu();(0,a.useEffect)((()=>{(async()=>{u({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.get(\"/lates/list\");o(e.data)}catch(e){d({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao buscar as loterias.\",status:\"error\",duration:5e3,isClosable:!0})}u({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]),(0,a.useEffect)((()=>{n([])}),[i,A]);const f=e=>{co"
+      ]
+    },
+    "POST /logo": {
+      "method": "POST",
+      "path": "/logo",
+      "category": "tenant_config",
+      "request_keys": [
+        "logo"
+      ],
+      "response_keys": [
+        "base64"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "amento\"})})]})]})]}):null]})}function FR(){const[e,t]=(0,a.useState)(\"\"),n=lu();return(0,a.useEffect)((()=>{(async()=>{if(n?.logo_pule)try{const e=await(async e=>{try{return(await $d.post(\"/logo\",{logo:e})).data.base64}catch(e){return\"\"}})(n.logo_pule);t(e)}catch(e){console.error(\"Erro ao carregar a logo\",e)}})()}),[n?.logo_pule]),e?(0,Bi.jsx)(BS,{children:(0,Bi.jsx)(xS,{src:e,width:100,my:3,crossOrigin:\"anonymous\"})}):(0,Bi.jsx)(Bi.Fragment,{})}function UR(){c"
+      ]
+    },
+    "GET /lotteries/{param}": {
+      "method": "GET",
+      "path": "/lotteries/{param}",
+      "category": "lotteries_schedules",
+      "request_keys": [],
+      "response_keys": [
+        "idCategory",
+        "title",
+        "alert",
+        "order",
+        "disabled",
+        "createdAt",
+        "lotteries"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        ".A)(t)?\"Hoje\":(n=(0,Jd.A)(t,\"EEEE\",{locale:rP})).charAt(0).toUpperCase()+n.slice(1);var n};(0,a.useEffect)((()=>{(async()=>{t({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.get(`/lotteries/${A}`);d(e.data)}catch(e){s({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro buscar loterias.\",status:\"error\",duration:5e3,isClosable:!0})}t({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]);const m=e=>{let t=0;const n=u.findIndex((t=>t.title===e))"
+      ]
+    },
+    "GET /lotteries/{param}/{param}?category={param}": {
+      "method": "GET",
+      "path": "/lotteries/{param}/{param}?category={param}",
+      "category": "lotteries_schedules",
+      "request_keys": [
+        "category"
+      ],
+      "response_keys": [
+        "idCategory",
+        "title",
+        "alert",
+        "order",
+        "disabled",
+        "createdAt",
+        "lotteries"
+      ],
+      "live_status": 200,
+      "occurrences": 2,
+      "context_snippets": [
+        ")((()=>ED(i,r)),[i,r]),l=xD(r);(0,a.useEffect)((()=>{const e=setInterval((()=>o(new Date)),1e3);return()=>clearInterval(e)}),[]),(0,a.useEffect)((()=>{(async()=>{try{const e=await $d.get(`/lotteries/${wD}/${l}?category=${wD}`);s(e.data||[])}catch(e){s([])}})()}),[l]);const c=(t,n)=>(0,Bi.jsxs)(ji,{direction:\"column\",alignItems:\"center\",children:[(0,Bi.jsx)(Di,{bg:f?\"orange.400\":\"white\",py:\"2px\",minW:\"34px\",color:f?\"white\":e.backgroundColor,fontSize:18,boxShadow:\"0 2px 4px rgba(0,0,",
+        "JSON.stringify(e))}catch{console.warn(\"Falha ao salvar favoritos no localStorage\")}}),[y]),(0,a.useEffect)((()=>{(async()=>{o({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await $d.get(`/lotteries/${B}/${r.pule.vale}?category=${r.pule.categoria||r.pule.jogoId}`);b(e.data)}catch(t){e({position:\"top\",status:\"error\",duration:5e3,isClosable:!0,description:t?.response.data.message||\"Ocorreu um erro buscar loterias.\"})}o({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]);const S=e=>{let t=0;const n=v.findIndex((t=>t.title===e))"
+      ]
+    },
+    "POST /mass-simulator": {
+      "method": "POST",
+      "path": "/mass-simulator",
+      "category": "check_bet_simulator",
+      "request_keys": [
+        "items"
+      ],
+      "response_keys": [
+        "id",
+        "award",
+        "cotation"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "sh({amount:hs(t.valor),name:t.modalidade,colocation:t.colocacao,hungs:t.palpites||[],id:t.id});(async e=>{const n={items:e};try{t({type:\"TOGGLE_LOADING\",payload:!0});const e=await IS.post(\"/mass-simulator\",n);return m(e.data)}catch(e){}t({type:\"TOGGLE_LOADING\",payload:!1})})(n).then((()=>{v(!1)}))}),[e.pule.apostas,t,f]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{title:\"FINALIZAR APOSTA\",back:e.quickLottery?`/jogos/${b}/gerar-pule`:`/jogos/${b}/select-lotterys"
+      ]
+    },
+    "GET /modalities": {
+      "method": "GET",
+      "path": "/modalities",
+      "category": "modalities_cotations",
+      "request_keys": [],
+      "response_keys": [
+        "base",
+        "idModality",
+        "code",
+        "name",
+        "length",
+        "defaultCotation",
+        "division",
+        "disabled",
+        "createdAt",
+        "updatedAt"
+      ],
+      "live_status": 200,
+      "occurrences": 3,
+      "context_snippets": [
+        "}=FB(),f=hB(),[p,m]=(0,a.useState)([]),[g,v]=(0,a.useState)(!0),b=\"LOTERIAS\",y=Ut(),w=lu();(0,a.useEffect)((()=>{(async()=>{t({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await $d.get(\"/modalities\");c(e.data)}catch(e){f({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao buscar modalidades.\",status:\"error\",duration:5e3,isClosable:!0})}t({type:\"TOGGLE_LOADING\",payload:!1}),e.quickLottery||y(`/jogos/${b}/select-lotterys`)})()}),[]);co",
+        "=(0,a.useContext)(iu),f=hB(),p=lu();(0,a.useEffect)((()=>{(async()=>{const e=d?.account?.data?.base?.disabledModalities||[];h({type:\"TOGGLE_LOADING\",payload:!0});try{const t=await IS.get(\"/modalities\"),r=t?.data?.filter((e=>!(e.name.includes(\"SENINHA\")||e.name.includes(\"QUININHA\")||e.name.includes(\"LOTINHA\")||e.code.includes(\"MC\")||e.code.includes(\"MBRINDE\"))));let o=r;e.length>0&&(o=r.filter((t=>!e.some((e=>t.code.replace(/[0-9]/g,\"\")===e))))),n(o)}catch(e"
+      ]
+    },
+    "GET /payment-table": {
+      "method": "GET",
+      "path": "/payment-table",
+      "category": "modalities_cotations",
+      "request_keys": [],
+      "response_keys": [
+        "table",
+        "cotations"
+      ],
+      "live_status": 200,
+      "occurrences": 2,
+      "context_snippets": [
+        "ON.parse(r.get(\"data\")??\"\")),r.get(\"category\")&&(h=r.get(\"category\")??\"\"),f&&(p=JSON.stringify(f));(0,a.useEffect)((()=>{(async()=>{try{d({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(\"/payment-table\").then((e=>{i(e.data)})),d({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){d({type:\"TOGGLE_LOADING\",payload:!1})}})()}),[]);const m=(e=>{switch(e){case\"LOTERIAS\":case\"URUGUAIA\":return(e=>{let t=e;const n=u?.account?.data?.base?.disabledModalities||[];n.length>0&&(",
+        ")(iu),[o,i]=(0,a.useState)(),[s,A]=(0,a.useState)(\"\"),l=lu(),c=Qc(s),[u,d]=(0,a.useState)(0);return(0,a.useEffect)((()=>{(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(\"/payment-table\").then((e=>{i(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){r({type:\"TOGGLE_LOADING\",payload:!1})}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{title:s?`COTAÇÃO: ${s}`:\"COTAÇÕES\",click:()=>{if(!s)return t(\"/relatorios\");A(\"\")}}),!s&&(0,B"
+      ]
+    },
+    "POST /pule": {
+      "method": "POST",
+      "path": "/pule",
+      "category": "bets_pules",
+      "request_keys": [
+        "executionDate",
+        "lotteries",
+        "predictions"
+      ],
+      "response_keys": [
+        "idPule",
+        "codigoPule",
+        "game",
+        "executionDate",
+        "lotteries",
+        "predictions",
+        "canCancel",
+        "totalAmount",
+        "isLucky"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        ".vale,lotteries:e.lotterys.map((e=>({idLottery:e.idLottery,idLotteryHour:e.idLotteryHour}))),predictions:n};await(async()=>{t({type:\"TOGGLE_LOADING\",payload:!0});try{const t=await $d.post(\"/pule\",o);r(\"REGISTRADA\"),i(t.data),f({position:\"top\",description:\"Pule registrada com sucesso. Boa sorte!!!\",status:\"success\",duration:5e3,isClosable:!0}),B(t.data);const n=e?.account?.data?.idUnit;window.fbq?.(\"trackCustom\",\"ApostaRealizada\",{tipo:\"Loterias\"},{eventI"
+      ]
+    },
+    "POST /pule-out": {
+      "method": "POST",
+      "path": "/pule-out",
+      "category": "bets_pules",
+      "request_keys": [
+        "executions",
+        "lottery",
+        "predictions",
+        "isLucky"
+      ],
+      "response_keys": [
+        "idPule",
+        "codigoPule",
+        "game",
+        "executionDate",
+        "lotteries",
+        "predictions",
+        "canCancel",
+        "totalAmount",
+        "isLucky"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        ".lotterys[0].idLottery,idLotteryHour:e.lotterys[0].idLotteryHour},predictions:n,isLucky:!!e?.pule?.isLucky};await(async()=>{t({type:\"TOGGLE_LOADING\",payload:!0});try{const t=await IS.post(\"/pule-out\",o);r(\"REGISTRADA\"),i(t.data),f({position:\"top\",description:\"Pule registrada com sucesso. Boa sorte!!!\",status:\"success\",duration:5e3,isClosable:!0}),b(t.data);const n=e?.account?.data?.idUnit;window.fbq?.(\"trackCustom\",\"ApostaRealizada\",{tipo:\"LoteriasCaixa\"},{e"
+      ]
+    },
+    "GET /pules?{param}": {
+      "method": "GET",
+      "path": "/pules?{param}",
+      "category": "bets_pules",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "ull),[p,m]=(0,a.useState)(!1),[g,v]=(0,a.useState)(!0);(0,a.useEffect)((()=>{(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});const e=s?`idPule=${s}`:`data=${l}`;try{const t=await IS.get(`/pules?${e}`);f(t.data)}catch(e){m(!0),o({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao buscar lista de pules.\",status:\"error\",duration:5e3,isClosable:!0})}n({type:\"TOGGLE_LOADING\",payload:!1})})()}),[l,s]),(0,a.useEffect)((()=>{p&&e(\"/relatorios"
+      ]
+    },
+    "GET /pules/{param}": {
+      "method": "GET",
+      "path": "/pules/{param}",
+      "category": "bets_pules",
+      "request_keys": [],
+      "response_keys": [
+        "idPule",
+        "game",
+        "price_unit"
+      ],
+      "live_status": null,
+      "occurrences": 2,
+      "context_snippets": [
+        ".target.value)})}),(0,Bi.jsx)(Ji,{colorScheme:\"green\",mt:3,color:\"white\",width:\"100%\",bg:t.highlightColor,onClick:async()=>{i({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await kR.get(`/pules/${c}`);if(i({type:\"SET_RETRY_PULE\",payload:{idPule:e.data.idPule,jogoId:e.data.game,price:e.data.price_unit,data:e.data}}),l(),\"LOTERIAS\"!==e.data.game)return d(`/jogos/${e.data.game}/select-lotterys-cef`);d(`/jogos/${e.data.game}/select-date`)}catch(t){e({position:",
+        "mt:4,children:(0,Bi.jsx)(Ji,{colorScheme:\"grey\",variant:\"outline\",width:\"100%\",leftIcon:(0,Bi.jsx)(kn,{}),onClick:async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.get(`/pules/${u.idPule}`);if(n({type:\"SET_RETRY_PULE\",payload:{idPule:e.data.idPule,jogoId:e.data.game,price:e.data.price_unit,data:e.data,vale:\"\"}}),\"LOTERIAS\"!==e.data.game)return C(`/jogos/${e.data.game}/gerar-pule`);C(`/jogos/${e.data.game}/select-date`)}catch(e){o({position:\"top\""
+      ]
+    },
+    "GET /pules/{param}?idPuleLottery={param}": {
+      "method": "GET",
+      "path": "/pules/{param}?idPuleLottery={param}",
+      "category": "bets_pules",
+      "request_keys": [
+        "idPuleLottery"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "1px solid #ccc\",borderRadius:12,children:e.lotteries.map((t=>(0,Bi.jsxs)(Ci,{p:5,onClick:()=>{(async(e,t)=>{await(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});try{const n=await IS.get(`/pules/${e}?idPuleLottery=${t}`);d(n.data)}catch(e){o({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao buscar pule.\",status:\"error\",duration:5e3,isClosable:!0})}n({type:\"TOGGLE_LOADING\",payload:!1})})()})(e.idPule,t.idPuleLottery)},children:[(0,Bi.jsxs)(ji,{children:"
+      ]
+    },
+    "POST /pules/cancel": {
+      "method": "POST",
+      "path": "/pules/cancel",
+      "category": "bets_pules",
+      "request_keys": [
+        "idPule",
+        "idPuleLottery"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "onfirm(\"Deseja realmente cancelar a pule?\")){const e=async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});try{const e={idPule:u.idPule,idPuleLottery:u.lotteries[0].idPuleLottery};await $d.post(\"/pules/cancel\",e),d({...u,canCancel:!1,lotteries:[{...u.lotteries[0],canceled:!0}]}),o({position:\"top\",description:\"Pule cancelada com sucesso.\",status:\"success\",duration:5e3,isClosable:!0})}catch(e){o({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao c"
+      ]
+    },
+    "POST /push/subscription": {
+      "method": "POST",
+      "path": "/push/subscription",
+      "category": "other",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "]=(0,a.useState)(0),{state:A,dispatch:l}=(0,a.useContext)(iu),c=lu(),u=hB(),[d,h]=(0,a.useState)(!1),f=(0,a.useRef)(!1);(0,a.useEffect)((()=>{async function e(e){try{const t=await IS.post(\"/push/subscription\",e);console.log(\"Inscrição enviada ao servidor:\",t.data)}catch(t){console.error(\"Erro ao enviar a inscrição ao servidor:\",e,t)}}f.current||d||!c.public_key||f.current||d||async function(){try{if(!(\"Notification\"in window)||!(\"serviceWorker\"in navigator))return vo"
+      ]
+    },
+    "GET /raffles": {
+      "method": "GET",
+      "path": "/raffles",
+      "category": "raffles_social",
+      "request_keys": [],
+      "response_keys": [
+        "content",
+        "page"
+      ],
+      "live_status": 200,
+      "occurrences": 2,
+      "context_snippets": [
+        "?.filter((e=>\"OPEN\"===e?.status))[0],l=t?.content?.filter((e=>\"CLOSED\"===e?.status));return(0,a.useEffect)((()=>{(async()=>{try{o({type:\"TOGGLE_LOADING\",payload:!0});const e=await $d.get(\"/raffles\");n(e.data),o({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){o({type:\"TOGGLE_LOADING\",payload:!1}),i({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{withBon",
+        "=Ut(),{state:t,dispatch:n}=(0,a.useContext)(iu),[r,o]=(0,a.useState)(),i=(lu(),hB());return(0,a.useEffect)((()=>{(async()=>{try{n({type:\"TOGGLE_LOADING\",payload:!0});const e=await $d.get(\"/raffles\");o(e.data),n({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){n({type:\"TOGGLE_LOADING\",payload:!1}),i({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{title:\""
+      ]
+    },
+    "POST /raffles": {
+      "method": "POST",
+      "path": "/raffles",
+      "category": "raffles_social",
+      "request_keys": [
+        "idRaffle",
+        "quantity"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "tion:\"A quantidade mínima de cotas é 1\",status:\"error\",duration:3e3,isClosable:!0});try{const e={idRaffle:t?.raffle,quantity:d};n({type:\"TOGGLE_LOADING\",payload:!0});const o=await $d.post(\"/raffles\",e);l(o.data),r({title:\"Sucesso\",description:\"Compra realizada com sucesso\",status:\"success\",duration:3e3,isClosable:!0}),v(!0),n({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){n({type:\"TOGGLE_LOADING\",payload:!1}),r({position:\"top\",description:e?.response.data.mes"
+      ]
+    },
+    "GET /raffles/{param}": {
+      "method": "GET",
+      "path": "/raffles/{param}",
+      "category": "raffles_social",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "n:f,onOpen:p,onClose:m}=FB(),[g,v]=(0,a.useState)(!1),b=e=>{h((t=>t+e>200?200:t+e))};return(0,a.useEffect)((()=>{(async()=>{try{n({type:\"TOGGLE_LOADING\",payload:!0});const e=await $d.get(\"/raffles/\"+t?.raffle);s(e.data),n({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){n({type:\"TOGGLE_LOADING\",payload:!1}),r({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{click:("
+      ]
+    },
+    "GET /raffles/{param}/tickets?size={param}&page={param}": {
+      "method": "GET",
+      "path": "/raffles/{param}/tickets?size={param}&page={param}",
+      "category": "raffles_social",
+      "request_keys": [
+        "size",
+        "page"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        " e=!(arguments.length>0&&void 0!==arguments[0])||arguments[0],t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:3;try{e&&n({type:\"TOGGLE_LOADING\",payload:!0});const r=await $d.get(\"/raffles/\"+g+\"/tickets?size=\"+t+\"&page=\"+c);if(0===r?.data?.content?.length)return l(!1),void n({type:\"TOGGLE_LOADING\",payload:!1});o((e=>[...e,...r?.data?.content])),u((e=>e+1)),0===d&&h(r?.data?.page?.totalElements),e&&n({type:\"TOGGLE_LOADING\",payload:!1})}catch(t){e&&n({type:\"TOGGLE_LOADING\",payload"
+      ]
+    },
+    "GET /raffles/tickets/{param}": {
+      "method": "GET",
+      "path": "/raffles/tickets/{param}",
+      "category": "raffles_social",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "),s=lu(),A=Lt(),l=hB(),c=A.idRaffleGame||\"\",u=A.idRaffle||\"\",[d,h]=(0,a.useState)(0);return(0,a.useEffect)((()=>{(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0});const e=await $d.get(`/raffles/tickets/${c}`);i(e.data),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){r({type:\"TOGGLE_LOADING\",payload:!1}),l({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{title:\""
+      ]
+    },
+    "GET /random-prize": {
+      "method": "GET",
+      "path": "/random-prize",
+      "category": "auxiliary_games",
+      "request_keys": [],
+      "response_keys": [
+        "winner",
+        "prize",
+        "created_at",
+        "data"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "u nome é *${r?.account?.data?.fullName}*. Meu identificador é *${r?.account?.data?.identifier}* (${r?.account?.data?.idUnit}).`;(0,a.useEffect)((()=>{(async()=>{try{const e=await IS.get(\"/random-prize\");o({type:\"SET_LAST_PRIZE_DATA\",payload:e.data})}catch(e){console.log(e)}})()}),[]);const{isOpen:F,onOpen:U,onClose:L}=FB(),N=Boolean(e?.enable_cassino),D=Boolean(r?.account?.data?.base?.integration_xsa)&&\"\"!==r?.account?.data?.base?.integration_xsa,T=(0,Bi.jsx"
+      ]
+    },
+    "POST /recharge": {
+      "method": "POST",
+      "path": "/recharge",
+      "category": "wallet_pix",
+      "request_keys": [
+        "amount",
+        "account"
+      ],
+      "response_keys": [
+        "base64",
+        "id",
+        "qrCode",
+        "copiaCola",
+        "amount",
+        "status",
+        "expiresAt"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "idth:\"100%\",color:t.fontColor,fontWeight:\"bold\",colorScheme:\"green\",py:6,onClick:async()=>{const t={amount:hs(o),account:s};try{v({type:\"TOGGLE_LOADING\",payload:!0});const e=await kR.post(\"/recharge\",t);m(e.data);const n=g?.account?.data?.idUnit;window.fbq?.(\"trackCustom\",\"RecargaPIX\",{idUnit:g?.account?.data?.idUnit,value:o,currency:\"BRL\"},{eventID:n})}catch(t){e({position:\"top\",description:t?.response.data.message||\"Ocorreu um erro ao gerar QRCode\",status:"
+      ]
+    },
+    "GET /recharge/minimum": {
+      "method": "GET",
+      "path": "/recharge/minimum",
+      "category": "wallet_pix",
+      "request_keys": [],
+      "response_keys": [
+        "minimum"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "e=>{let t=hs(o)+e;t>3e4&&(t=3e4),i(ds(t))};(0,a.useEffect)((()=>{let e=!0;const t=t=>{e&&y&&i((e=>e||ds(t)))};return v({type:\"TOGGLE_LOADING\",payload:!0}),(async()=>{const e=await kR.get(\"/recharge/minimum\");return Number(e?.data?.minimum)||0})().then((n=>{e&&(n>0&&c(n),t(n>0?n:1))})).catch((()=>t(1))).finally((()=>{e&&d(!0),v({type:\"TOGGLE_LOADING\",payload:!1})})),()=>{e=!1}}),[]);const{getInputProps:x,getCheckboxProps:B}=function(e={}){const{defaultChecked:t,is"
+      ]
+    },
+    "GET /relatorios/cassino?data={param}": {
+      "method": "GET",
+      "path": "/relatorios/cassino?data={param}",
+      "category": "reports",
+      "request_keys": [
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "(0),c=new URLSearchParams(window.location.search),u=c.get(\"data\")?JSON.parse(c.get(\"data\")||\"\"):\"\";(0,a.useEffect)((()=>{(async()=>{try{o({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/cassino?data=${u}`).then((e=>{s(e.data)})),o({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),o({type:\"TOGGLE_LOADING\",payload:!1})}})()}),[]);const d=()=>{let e=0,t=0;return i?.forEach((n=>{2===n?.status||3===n?.status||(e+=n?.winAmount||0,t+=n?.betAmount||0)})),{gan"
+      ]
+    },
+    "GET /relatorios/cassino/totais?data={param}": {
+      "method": "GET",
+      "path": "/relatorios/cassino/totais?data={param}",
+      "category": "reports",
+      "request_keys": [
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "elatorios/showball?data=${g}`).then((e=>{d(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})(),(async()=>{try{await IS.get(`/relatorios/cassino/totais?data=${g}`).then((e=>{c(Array.isArray(e.data)?e.data:[])}))}catch(e){console.log(e)}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{title:\"SALDO\",click:()=>t(`/${h.slug}/relatorios/consultar-saldo`)}),(0,Bi.jsxs)(Ci,{ref:e,px:5,py:5,bg:\"white\",width:0!==f?f:\"au"
+      ]
+    },
+    "GET /relatorios/movimento?data={param}": {
+      "method": "GET",
+      "path": "/relatorios/movimento?data={param}",
+      "category": "reports",
+      "request_keys": [
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "new URLSearchParams(window.location.search),u=c.get(\"data\")?JSON.parse(c.get(\"data\")||\"\"):\"\";return(0,a.useEffect)((()=>{(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/movimento?data=${u}`).then((e=>{i(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{title:\"Movimento\",click:()=>t(\"/relatorios/movimento-loterias\")}),(0,Bi.jsxs)("
+      ]
+    },
+    "GET /relatorios/premiadas?data={param}": {
+      "method": "GET",
+      "path": "/relatorios/premiadas?data={param}",
+      "category": "reports",
+      "request_keys": [
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 2,
+      "context_snippets": [
+        "=>{i(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})(),(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/premiadas?data=${g}`).then((e=>{A(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})(),(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/showball?data=${g}`).then((e=>{d(e.data)})),r({type:",
+        "new URLSearchParams(window.location.search),u=c.get(\"data\")?JSON.parse(c.get(\"data\")||\"\"):\"\";return(0,a.useEffect)((()=>{(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/premiadas?data=${u}`).then((e=>{s(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{title:\"CONSULTAR POR PREMIADAS\",click:()=>t(\"/premiadas\")}),i&&(0,Bi.jsxs)(Ci,"
+      ]
+    },
+    "GET /relatorios/raspadinha?data={param}": {
+      "method": "GET",
+      "path": "/relatorios/raspadinha?data={param}",
+      "category": "reports",
+      "request_keys": [
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "(0),c=new URLSearchParams(window.location.search),u=c.get(\"data\")?JSON.parse(c.get(\"data\")||\"\"):\"\";(0,a.useEffect)((()=>{(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/raspadinha?data=${u}`).then((e=>{i(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})()}),[]);const d=()=>{let e=0,t=0;return o?.map((n=>{e+=n?.price,t+=n?.award})),{apostou:\"R$ \"+ds(e||0),ganhou:\"R$ \"+ds(t||0),resultad"
+      ]
+    },
+    "GET /relatorios/roletinha?data={param}": {
+      "method": "GET",
+      "path": "/relatorios/roletinha?data={param}",
+      "category": "reports",
+      "request_keys": [
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "(0),c=new URLSearchParams(window.location.search),u=c.get(\"data\")?JSON.parse(c.get(\"data\")||\"\"):\"\";(0,a.useEffect)((()=>{(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/roletinha?data=${u}`).then((e=>{i(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})()}),[]);const d=()=>{let e=0,t=0;return o?.map((n=>{e+=n?.price,t+=n?.award})),{apostou:\"R$ \"+ds(e||0),ganhou:\"R$ \"+ds(t||0),resultad"
+      ]
+    },
+    "GET /relatorios/saldo?data={param}": {
+      "method": "GET",
+      "path": "/relatorios/saldo?data={param}",
+      "category": "reports",
+      "request_keys": [
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "se(m.get(\"data\")||\"\"):\"\",v=Boolean(h?.enable_cassino)&&l.length>0,b=Boolean(h?.enable_games);return(0,a.useEffect)((()=>{(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/saldo?data=${g}`).then((e=>{i(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})(),(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/premiadas?data=${g}`).then((e=>{A(e.data)})),r({type"
+      ]
+    },
+    "GET /relatorios/showball?data={param}": {
+      "method": "GET",
+      "path": "/relatorios/showball?data={param}",
+      "category": "reports",
+      "request_keys": [
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "=>{A(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})(),(async()=>{try{r({type:\"TOGGLE_LOADING\",payload:!0}),await IS.get(`/relatorios/showball?data=${g}`).then((e=>{d(e.data)})),r({type:\"TOGGLE_LOADING\",payload:!1})}catch(e){console.log(e),r({type:\"TOGGLE_LOADING\",payload:!1})}})(),(async()=>{try{await IS.get(`/relatorios/cassino/totais?data=${g}`).then((e=>{c(Array.isArray(e.data)?e.data:[])}))}catch(e){consol"
+      ]
+    },
+    "GET /resultados/LOTERIAS/{param}": {
+      "method": "GET",
+      "path": "/resultados/LOTERIAS/{param}",
+      "category": "results",
+      "request_keys": [],
+      "response_keys": [
+        "idCategory",
+        "title",
+        "alert",
+        "order",
+        "disabled",
+        "createdAt",
+        "lotteries"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "w URLSearchParams(window.location.search),l=A.get(\"data\")?JSON.parse(A.get(\"data\")||\"\"):\"\";(0,a.useEffect)((()=>{(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.get(`/resultados/LOTERIAS/${l}`);s(e.data)}catch(e){o({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro buscar loterias.\",status:\"error\",duration:5e3,isClosable:!0})}n({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]);const c=e=>{let t=0;const n=i.findIndex((t=>t.title===e))"
+      ]
+    },
+    "POST /resultados/lotteries?data={param}": {
+      "method": "POST",
+      "path": "/resultados/lotteries?data={param}",
+      "category": "results",
+      "request_keys": [
+        "lotteries",
+        "data"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "w URLSearchParams(window.location.search),c=l.get(\"data\")?JSON.parse(l.get(\"data\")||\"\"):\"\";(0,a.useEffect)((()=>{(async()=>{r({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await $d.post(`/resultados/lotteries?data=${c}`,{lotteries:n.lotterys.map((e=>e.idLotteryHour))});A(e.data)}catch(e){i({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro buscar extrações.\",status:\"error\",duration:5e3,isClosable:!0})}r({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]);const[u,d]=(0,a.useState)(0);return(0,Bi.jsxs)(Ci,{pb:12"
+      ]
+    },
+    "POST /roulette/bet": {
+      "method": "POST",
+      "path": "/roulette/bet",
+      "category": "casino_sports",
+      "request_keys": [
+        "value",
+        "type"
+      ],
+      "response_keys": [
+        "number",
+        "animal",
+        "parity",
+        "isZebra",
+        "win",
+        "prize",
+        "type"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "mo inválido\",description:\"O valor mínimo para apostar é de R$ 0,10.\",status:\"error\",duration:9e3,isClosable:!0}),r({type:\"TOGGLE_LOADING\",payload:!1}),void c(!1);try{const t=await IS.post(\"/roulette/bet\",{value:e,type:p});if(t.data){f(t.data),d(t.data.number),A(!0),P.play();const e=n?.account?.data?.idUnit;window.fbq?.(\"trackCustom\",\"ApostaRealizada\",{tipo:\"Roletinha\"},{eventID:e})}}catch(e){A(!1),o({position:\"top\",title:\"Erro ao realizar aposta\",description:e?.response.data.m"
+      ]
+    },
+    "POST /scratch/bet": {
+      "method": "POST",
+      "path": "/scratch/bet",
+      "category": "casino_sports",
+      "request_keys": [],
+      "response_keys": [
+        "grid",
+        "win",
+        "prize",
+        "symbol",
+        "quantity"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "x)(jT,{children:p})}),(0,Bi.jsx)(Ji,{mt:4,bg:n.highlightColor,color:n.fontColor,colorScheme:\"green\",onClick:async()=>{y(!1),i({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.post(\"/scratch/bet\",{});e.data&&(m(p-1),v(Date.now()),f(e.data),C(!0))}catch(e){y(!0),t({status:\"error\",duration:5e3,position:\"top\",isClosable:!0,description:e?.response?.data?.message||\"Ocorreu um erro ao raspar.\"})}i({type:\"TOGGLE_LOADING\",payload:!1})},isDisabled:p<=0||!b,childre"
+      ]
+    },
+    "POST /scratch/player": {
+      "method": "POST",
+      "path": "/scratch/player",
+      "category": "casino_sports",
+      "request_keys": [],
+      "response_keys": [
+        "quantity"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "useState)(!0),[w,x]=(0,a.useState)(null),[B,C]=(0,a.useState)(!1),[E,S]=(0,a.useState)(!0);(0,a.useEffect)((()=>{(async()=>{i({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.post(\"/scratch/player\",{});e.data&&m(e.data.quantity)}catch(e){t({status:\"error\",duration:5e3,position:\"top\",isClosable:!0,description:e?.response?.data?.message||\"Ocorreu um erro ao buscar raspadinhas.\"})}i({type:\"TOGGLE_LOADING\",payload:!1})})()}),[i,t]),(0,a.useEffect)((()=>{p>0&&S("
+      ]
+    },
+    "POST /scratch/purchase": {
+      "method": "POST",
+      "path": "/scratch/purchase",
+      "category": "casino_sports",
+      "request_keys": [
+        "quantity"
+      ],
+      "response_keys": [
+        "quantity"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "ildren:[\"R$ \",w?.price]})}),(0,Bi.jsx)(Ji,{mt:4,bg:n.highlightColor,color:n.fontColor,colorScheme:\"green\",onClick:async()=>{i({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.post(\"/scratch/purchase\",{quantity:Number(w.value)});e.data&&(y(!0),x(null),C(!1),m(e.data.quantity),v(Date.now()),t({title:\"Compra realizada com sucesso\",status:\"success\",position:\"top\",duration:5e3,isClosable:!0,description:\"Agora você já pode raspar!\"}),await(async()=>{try{await zN(i,t)}catch(e){}})())}catch"
+      ]
+    },
+    "POST /showball/game-launch": {
+      "method": "POST",
+      "path": "/showball/game-launch",
+      "category": "casino_sports",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "=Mc(t?.account?.balances,\"JB\"),s=()=>{e(`/${r.slug}/home`)},[A,l]=(0,a.useState)(\"\");return(0,a.useEffect)((()=>{(async()=>{n({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.post(\"/showball/game-launch\");l(e?.data?.gameUrl)}catch(e){o({position:\"top\",description:e?.response?.data?.message,status:\"error\",duration:7e3,isClosable:!0})}n({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]),(0,Bi.jsxs)(Ci,{children:[(0,Bi.jsx)(Ci,{height:\"7vh\",children:(0,Bi.jsxs)(ji,{bg"
+      ]
+    },
+    "POST /simulator": {
+      "method": "POST",
+      "path": "/simulator",
+      "category": "check_bet_simulator",
+      "request_keys": [
+        "amount",
+        "name",
+        "colocation"
+      ],
+      "response_keys": [
+        "cotation",
+        "award"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "<=0)f({position:\"top\",description:\"Preencha todos os campos corretamente.\",status:\"error\",duration:5e3,isClosable:!0});else{try{h({type:\"TOGGLE_LOADING\",payload:!0});const t=await IS.post(\"/simulator\",e);u(t.data)}catch(e){f({position:\"top\",description:e?.response.data.message||\"Ocorreu um erro ao calcular prêmio :(\",status:\"error\",duration:5e3,isClosable:!0})}h({type:\"TOGGLE_LOADING\",payload:!1})}},children:\"Calcular :)\"})})]})]})]})}function T_(){const e=Ut"
+      ]
+    },
+    "POST /sports/game-launch": {
+      "method": "POST",
+      "path": "/sports/game-launch",
+      "category": "casino_sports",
+      "request_keys": [
+        "live",
+        "language"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        ",dispatch:o}=(0,a.useContext)(iu),[i,s]=(0,a.useState)(\"\"),A=Mc(r?.account?.balances,\"JB\");(0,a.useEffect)((()=>{(async()=>{o({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await IS.post(\"/sports/game-launch\",{live:!0,language:\"pt\"});s(e?.data?.iframeUrl)}catch(t){e({status:\"error\",duration:7e3,position:\"top\",isClosable:!0,description:t?.response?.data?.message})}o({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]);const l=()=>{n(`/${t.slug}/home`)};return(0,Bi.jsxs)(Ci,{children:[(0,Bi.jsx)(C"
+      ]
+    },
+    "POST /unit": {
+      "method": "POST",
+      "path": "/unit",
+      "category": "auth_kyc",
+      "request_keys": [
+        "email",
+        "password",
+        "whatsapp",
+        "slugBase",
+        "birthDate",
+        "identifier",
+        "slugCollector",
+        "kycValidationToken"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "E_LOADING\",payload:!0});const t=\"undefined\"!=typeof crypto&&\"function\"==typeof crypto.randomUUID?crypto.randomUUID():`${Date.now()}-${Math.random().toString(36).slice(2)}`,n=await $d.post(\"/unit\",e);Rc.setItem(mB.news,\"false\"),Rc.setItem(mB.token,JSON.stringify(n.data)),localStorage.setItem(mB.login,JSON.stringify({cpf:e.identifier,password:e.password})),A({type:\"DO_LOGIN\",payload:!0}),o.closeAll(),window.fbq?.(\"trackCustom\",\"CadastroConcluido\",{},{event"
+      ]
+    },
+    "GET /unit-auth?slug={param}": {
+      "method": "GET",
+      "path": "/unit-auth?slug={param}",
+      "category": "auth_kyc",
+      "request_keys": [
+        "slug"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "ircle\",attr:{cx:\"16.5\",cy:\"16.5\",r:\"1.5\"}},{tag:\"circle\",attr:{cx:\"16.5\",cy:\"7.5\",r:\"1.5\"}}]})(e)}BN.displayName=\"ModalFooter\";const zN=async(e,t)=>{const n=ts();try{const t=await $d.get(`/unit-auth?slug=${n}`);return e({type:\"SET_USER_DATA\",payload:t?.data}),t}catch(e){throw Object.assign(new Error(e?.response?.data?.message),{response:e?.response})}};function HN(e){let{title:t,back:n,click:r,showBalance:o=!0,withBonus1:i=!1,withBonus2:s=!1}=e;const{isOpen:A,onClos"
+      ]
+    },
+    "POST /unit-auth/login": {
+      "method": "POST",
+      "path": "/unit-auth/login",
+      "category": "auth_kyc",
+      "request_keys": [
+        "slug",
+        "password",
+        "identifier"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "osable:!0,description:\"CPF ou CNPJ inválido, tente novamente.\"});const s=t.slug,A={slug:i||s,password:a||p,identifier:r||h};try{o({type:\"TOGGLE_LOADING\",payload:!0});const t=await $d.post(\"/unit-auth/login\",A);Rc.setItem(mB.news,\"false\"),Rc.setItem(mB.token,JSON.stringify(t.data)),localStorage.setItem(mB.login,JSON.stringify({cpf:A.identifier,password:A.password})),o({type:\"DO_LOGIN\",payload:!0}),e.closeAll(),n(\"/home\")}catch(t){xB(t)?d(bB(t)):e({status:\"error\",dur"
+      ]
+    },
+    "POST /unit-auth/password": {
+      "method": "POST",
+      "path": "/unit-auth/password",
+      "category": "auth_kyc",
+      "request_keys": [
+        "tenant",
+        "currentPassword",
+        "password",
+        "confirmPassword"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "ghlightColor,color:r.fontColor,width:\"100%\",mt:4,py:6,borderRadius:12,fontWeight:\"bold\",colorScheme:\"teal\",onClick:async()=>{i?c===f?b?(t({type:\"TOGGLE_LOADING\",payload:!0}),await $d.post(\"/unit-auth/password\",{tenant:ts(),currentPassword:i,password:c,confirmPassword:f}).then((e=>{const{token:n,...r}=e.data||{};n?.token&&Rc.setItem(NS,JSON.stringify(n)),t({type:\"SET_USER_DATA\",payload:r}),t({type:\"TOGGLE_LOADING\",payload:!1});const a=localStorage.getItem(DS);if(a){const e=JSON.parse(a);localStorage.setItem(DS,JSON.stringify({"
+      ]
+    },
+    "POST /unit-auth/recover-password": {
+      "method": "POST",
+      "path": "/unit-auth/recover-password",
+      "category": "auth_kyc",
+      "request_keys": [
+        "slug",
+        "tenant",
+        "identifier"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "ion:5e3,isClosable:!0,description:\"CPF ou CNPJ inválido, tente novamente.\"});const n={slug:t.slug,tenant:ts(),identifier:h};try{o({type:\"TOGGLE_LOADING\",payload:!0});const t=await IS.post(\"/unit-auth/recover-password\",n);S(!1),e({status:\"success\",duration:5e3,position:\"top\",isClosable:!0,description:t.data.message})}catch(t){e({status:\"error\",duration:5e3,position:\"top\",isClosable:!0,description:t?.response.data.message||\"Ocorreu um erro ao recuperar a senha\"})}o({type:\"TOGGL"
+      ]
+    },
+    "POST /unit-auth/refresh-token": {
+      "method": "POST",
+      "path": "/unit-auth/refresh-token",
+      "category": "auth_kyc",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 3,
+      "context_snippets": [
+        "onse.status&&t){t._retry=!0;const e=await qd();return Vd.defaults.headers.common.Authorization=\"Bearer \"+e,Wd(t)}return Promise.reject(e)}));const qd=async()=>{Kd=!1;const e=await Wd.post(\"/unit-auth/refresh-token\",null),t=e?.data?.token;return Rc.setItem(\"@Baron-app:token\",JSON.stringify(e.data)),Kd=!0,t},$d=Wd;var Yd=i(4952),Xd=i(3594),Jd=i(978),Zd=i(6828);const eh=\"/unit/complete-profile\",th=\"https://api.patrotech.net/api/v1/app/unit/kyc/captcha\",nh=\"https://solucoes.recei",
+        "onse.status&&n){n._retry=!0;const e=await kS();return Vd.defaults.headers.common.Authorization=\"Bearer \"+e,SS(n)}return Promise.reject(e)}));const kS=async()=>{jS=!1;const e=await SS.post(\"/unit-auth/refresh-token\",null),t=e?.data?.token;return Rc.setItem(\"@Baron-app:token\",JSON.stringify(e.data)),jS=!0,t},IS=SS,OS=\"Banca temporariamente suspensa. Procure o responsável pela banca.\",FS=e=>423===e?.response?.status;function US(){const e=hB(),t=lu(),n=Ut(),{state:r,dispatch:o}=("
+      ]
+    },
+    "GET /unit/email": {
+      "method": "GET",
+      "path": "/unit/email",
+      "category": "auth_kyc",
+      "request_keys": [],
+      "response_keys": [
+        "confirmado",
+        "emailConfirmado",
+        "confirmadoEm",
+        "emailPendente",
+        "pendenteExpiraEm",
+        "reenvioPermitidoEm",
+        "exigidoParaSaque",
+        "emailCadastro"
+      ],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "ons:r,...o}){return(0,Bi.jsxs)(bL,{theme:n,...o,children:[(0,Bi.jsx)(cB,{value:null==r?void 0:r.defaultOptions,children:t}),(0,Bi.jsx)(dB,{...r})]})},wL=yL(KU);yL(qU);const xL=()=>$d.get(\"/unit/email\").then((e=>e.data)),BL=e=>$d.post(\"/unit/email/verificacao\",{email:e}).then((e=>e.data)),CL=e=>$d.post(\"/unit/email/confirmacao\",{token:e}).then((e=>e.data)),EL=e=>!0===e?.exigidoParaSaque&&!1===e?.confirmado,SL=function(e){let t=arguments.length>1&&void 0!==ar"
+      ]
+    },
+    "POST /unit/email/confirmacao": {
+      "method": "POST",
+      "path": "/unit/email/confirmacao",
+      "category": "auth_kyc",
+      "request_keys": [
+        "token"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "dren:t}),(0,Bi.jsx)(dB,{...r})]})},wL=yL(KU);yL(qU);const xL=()=>$d.get(\"/unit/email\").then((e=>e.data)),BL=e=>$d.post(\"/unit/email/verificacao\",{email:e}).then((e=>e.data)),CL=e=>$d.post(\"/unit/email/confirmacao\",{token:e}).then((e=>e.data)),EL=e=>!0===e?.exigidoParaSaque&&!1===e?.confirmado,SL=function(e){let t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:Date.now();if(!e)return 0;const n=new Date(e).getTime();return Number.isNaN(n)?0:Math.max(0,Math.ceil((n-t)/1e3))}"
+      ]
+    },
+    "POST /unit/email/verificacao": {
+      "method": "POST",
+      "path": "/unit/email/verificacao",
+      "category": "auth_kyc",
+      "request_keys": [
+        "email"
+      ],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "o,children:[(0,Bi.jsx)(cB,{value:null==r?void 0:r.defaultOptions,children:t}),(0,Bi.jsx)(dB,{...r})]})},wL=yL(KU);yL(qU);const xL=()=>$d.get(\"/unit/email\").then((e=>e.data)),BL=e=>$d.post(\"/unit/email/verificacao\",{email:e}).then((e=>e.data)),CL=e=>$d.post(\"/unit/email/confirmacao\",{token:e}).then((e=>e.data)),EL=e=>!0===e?.exigidoParaSaque&&!1===e?.confirmado,SL=function(e){let t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:Date.now();if(!e)return 0;const n=new Date(e)"
+      ]
+    },
+    "POST /unit/kyc/contact-check": {
+      "method": "POST",
+      "path": "/unit/kyc/contact-check",
+      "category": "auth_kyc",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        ");return(0,Zd.A)(t)&&t<new Date&&t.getFullYear()>1900},vh=e=>!0===e?.data?.requiresProfileCompletion,bh=e=>(0,Jd.A)(fh(e),\"yyyy-MM-dd\"),yh=e=>$d.post(\"/unit/kyc/validate\",e),wh=e=>$d.post(\"/unit/kyc/contact-check\",e);function xh(e){let{title:t,rows:n,onEdit:r}=e;return(0,Bi.jsxs)(Ci,{width:\"100%\",bg:\"white\",color:\"black\",borderRadius:12,p:4,children:[(0,Bi.jsxs)(ji,{justifyContent:\"space-between\",alignItems:\"center\",mb:2,children:[(0,Bi.jsx)(Di,{fontWeight:\"bold\",children"
+      ]
+    },
+    "POST /unit/kyc/validate": {
+      "method": "POST",
+      "path": "/unit/kyc/validate",
+      "category": "auth_kyc",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "f(10!==e?.length)return!1;const t=fh(e);return(0,Zd.A)(t)&&t<new Date&&t.getFullYear()>1900},vh=e=>!0===e?.data?.requiresProfileCompletion,bh=e=>(0,Jd.A)(fh(e),\"yyyy-MM-dd\"),yh=e=>$d.post(\"/unit/kyc/validate\",e),wh=e=>$d.post(\"/unit/kyc/contact-check\",e);function xh(e){let{title:t,rows:n,onEdit:r}=e;return(0,Bi.jsxs)(Ci,{width:\"100%\",bg:\"white\",color:\"black\",borderRadius:12,p:4,children:[(0,Bi.jsxs)(ji,{justifyContent:\"space-between\",alignItems:\"center\",mb:2,children"
+      ]
+    },
+    "GET /unit/promocoes/ofertas": {
+      "method": "GET",
+      "path": "/unit/promocoes/ofertas",
+      "category": "auth_kyc",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "!==arguments[2]?arguments[2]:new Date,r=arguments.length>3&&void 0!==arguments[3]?arguments[3]:window.localStorage;try{return r.getItem(fR(e,t))===hR(n)}catch(e){return!1}},gR=()=>$d.get(\"/unit/promocoes/ofertas\").then((e=>Array.isArray(e.data)?e.data:[]));function vR(e){let{liberado:t,aoConfirmarEmail:n}=e;const r=lu(),{state:o}=(0,a.useContext)(iu),{isOpen:i,onOpen:s,onClose:A}=FB(),[l,c]=(0,a.useState)(null),u=o?.account?.data?.idUnit,d=vh(o?.account);if((0,a.useEff"
+      ]
+    },
+    "GET /withdraw": {
+      "method": "GET",
+      "path": "/withdraw",
+      "category": "wallet_pix",
+      "request_keys": [],
+      "response_keys": [],
+      "live_status": 200,
+      "occurrences": 1,
+      "context_snippets": [
+        "B(),{state:n,dispatch:r}=(0,a.useContext)(iu),o=lu(),i=y_(),[s,A]=(0,a.useState)([]);return(0,a.useEffect)((()=>{(async()=>{r({type:\"TOGGLE_LOADING\",payload:!0});try{const e=await kR.get(\"/withdraw\");A(e.data)}catch(e){t({position:\"top\",description:e?.response.data.message,status:\"error\",duration:7e3,isClosable:!0})}r({type:\"TOGGLE_LOADING\",payload:!1})})()}),[]),(0,Bi.jsxs)(Ci,{pb:12,children:[(0,Bi.jsx)(HN,{title:\"SAQUES\"}),(0,Bi.jsx)(lR,{}),(0,Bi.jsx)("
+      ]
+    },
+    "POST /withdraw": {
+      "method": "POST",
+      "path": "/withdraw",
+      "category": "wallet_pix",
+      "request_keys": [
+        "amount"
+      ],
+      "response_keys": [
+        "id",
+        "amount",
+        "fee",
+        "status",
+        "pixKey",
+        "createdAt"
+      ],
+      "live_status": null,
+      "occurrences": 1,
+      "context_snippets": [
+        "ror\",duration:5e3,isClosable:!0}):(B(!0),await(async()=>{const t={...b,amount:hs(c)};o({type:\"TOGGLE_LOADING\",payload:!0}),o({type:\"SET_WITHDRAW_DATA\",payload:t});try{return await kR.post(\"/withdraw\",t),(async()=>{try{const t=await zN(o,e);o({type:\"SET_USER_DATA\",payload:t.data})}catch(t){e({position:\"top\",description:t?.response.data.message,status:\"error\",duration:7e3,isClosable:!0}),o({type:\"DO_LOGOUT\",payload:!0})}})(),window.location.href=\"/saque-enviad"
+      ]
+    }
+  },
+  "game_mechanics": {
+    "roletinha": {
+      "options": [
+        "PAR",
+        "IMPAR",
+        "ZEBRA"
+      ],
+      "multipliers": {
+        "PAR": 2,
+        "IMPAR": 2,
+        "ZEBRA": 10
+      },
+      "stake_presets": [
+        "R$ 0,50",
+        "R$ 1,00",
+        "R$ 2,00",
+        "R$ 5,00"
+      ],
+      "response_contract": [
+        "number",
+        "animal",
+        "parity",
+        "isZebra",
+        "win",
+        "prize"
+      ]
+    },
+    "raspadinha": {
+      "endpoints": [
+        "POST /scratch/player",
+        "POST /scratch/purchase",
+        "POST /scratch/bet"
+      ],
+      "unit_price_brl": 1,
+      "grid_size": 9
+    },
+    "fazendinha": {
+      "types": [
+        "GRUPO",
+        "DEZENA",
+        "CENTENA",
+        "MILHAR"
+      ],
+      "sample_pools_count": 200,
+      "sample_pool_keys": [
+        "idFarm",
+        "idLottery",
+        "idBase",
+        "price",
+        "award",
+        "title",
+        "type",
+        "executionAt",
+        "disabled",
+        "createdAt",
+        "useds",
+        "lock",
+        "idFormatted",
+        "percent",
+        "isBetLockTimeOver",
+        "isTodayDisable"
+      ]
+    },
+    "rifinha": {
+      "sample_content": [
+        {
+          "raffleId": "6a47b89285e6095b8929866d",
+          "baseId": "8",
+          "title": "A sorte é para quem acredita!!",
+          "description": "A sorte é para quem acredita!!\r\nNúmero de cotas: 100mil \r\nValor da cota: R$ 0,25\r\nPremiação: R$ 10.000,00 \r\nSorteio 01/08 federal",
+          "imageUrl": "https://s3.sa-east-1.amazonaws.com/zoo-uploads/raffles/9d8a5d55-0467-4c81-8835-7b6127950571.jpeg",
+          "type": "CEM_MIL",
+          "status": "CLOSED",
+          "price": 0.25,
+          "result": [],
+          "isEnabled": true,
+          "executionDate": "03/07/2026 13:26:42",
+          "openingDate": "03/07/2026 13:26:42",
+          "createdAt": "03/07/2026 10:26:42",
+          "updatedAt": "02/08/2026 13:34:19"
+        }
+      ],
+      "quota_types": [
+        "CEM_MIL",
+        "DEZ_MIL",
+        "MILHAR"
+      ]
+    },
+    "casino": {
+      "sample_games_count": 24,
+      "sample_games": [
+        {
+          "name": "Mega Pescaria",
+          "category": "Pescaria",
+          "gameCode": "TD_74",
+          "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_74.png",
+          "vendorCode": "TD",
+          "vendorName": "Tada"
+        },
+        {
+          "name": "Pescaria Feliz",
+          "category": "Pescaria",
+          "gameCode": "TD_82",
+          "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_82.png",
+          "vendorCode": "TD",
+          "vendorName": "Tada"
+        },
+        {
+          "name": "Boa Sorte M",
+          "category": "Caça-níqueis",
+          "gameCode": "CQ9_133",
+          "imageUrl": "https://trendytreasures.art/game/CQ9/Slots/CQ9_133.png",
+          "vendorCode": "CQ9",
+          "vendorName": "CQ9"
+        },
+        {
+          "name": "Rei do Oceano Jackpot",
+          "category": "Pescaria",
+          "gameCode": "TD_289",
+          "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_289.png",
+          "vendorCode": "TD",
+          "vendorName": "Tada"
+        },
+        {
+          "name": "Coelhinho da Sorte",
+          "category": "Caça-níqueis",
+          "gameCode": "PGS_1543462",
+          "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_1543462.png",
+          "vendorCode": "PGS",
+          "vendorName": "PG Soft"
+        },
+        {
+          "name": "Tigrinho",
+          "category": "Caça-níqueis",
+          "gameCode": "PGS_126",
+          "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_126.png",
+          "vendorCode": "PGS",
+          "vendorName": "PG Soft"
+        },
+        {
+          "name": "Magnata dos Dinossauros",
+          "category": "Pescaria",
+          "gameCode": "TD_42",
+          "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_42.png",
+          "vendorCode": "TD",
+          "vendorName": "Tada"
+        },
+        {
+          "name": "Pescaria Explosiva",
+          "category": "Pescaria",
+          "gameCode": "TD_20",
+          "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_20.png",
+          "vendorCode": "TD",
+          "vendorName": "Tada"
+        },
+        {
+          "name": "Fortuna do Dragão",
+          "category": "Pescaria",
+          "gameCode": "TD_60",
+          "imageUrl": "https://trendytreasures.art/game/TD/FISH/TD_60.png",
+          "vendorCode": "TD",
+          "vendorName": "Tada"
+        },
+        {
+          "name": "Touro da Sorte",
+          "category": "Caça-níqueis",
+          "gameCode": "PGS_98",
+          "imageUrl": "https://trendytreasures.art/game/PGS/Slots/PGS_98.png",
+          "vendorCode": "PGS",
+          "vendorName": "PG Soft"
+        }
+      ]
+    },
+    "wallet_limits": {
+      "minimum_recharge": 1,
+      "limit_withdraw_min": 20,
+      "limit_withdraw_max": 5000,
+      "limit_withdraw_daily": 20000,
+      "limit_qtd_withdraw_daily": 20,
+      "cashout_tax": 0,
+      "enable_cashout_tax": 1
+    }
+  }
+}

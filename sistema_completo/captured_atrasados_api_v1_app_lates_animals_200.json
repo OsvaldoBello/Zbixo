@@ -1,0 +1,104 @@
+{
+  "captured_at": "2026-11-17T13:34:08.097489+00:00",
+  "method": "POST",
+  "url": "https://api.patrotech.net/api/v1/app/lates/animals",
+  "path": "/api/v1/app/lates/animals",
+  "query_params": {},
+  "request_post_data": {
+    "idLottery": 318,
+    "colocation": 1
+  },
+  "status": 200,
+  "response": [
+    {
+      "days": 29,
+      "last": "19/10",
+      "animal": "Camelo"
+    },
+    {
+      "days": 27,
+      "last": "21/10",
+      "animal": "Elefante"
+    },
+    {
+      "days": 22,
+      "last": "26/10",
+      "animal": "Cabra"
+    },
+    {
+      "days": 21,
+      "last": "27/10",
+      "animal": "Peru"
+    },
+    {
+      "days": 17,
+      "last": "31/10",
+      "animal": "Avestruz"
+    },
+    {
+      "days": 15,
+      "last": "02/11",
+      "animal": "Urso"
+    },
+    {
+      "days": 14,
+      "last": "03/11",
+      "animal": "Jacaré"
+    },
+    {
+      "days": 12,
+      "last": "05/11",
+      "animal": "Cachorro"
+    },
+    {
+      "days": 10,
+      "last": "07/11",
+      "animal": "Gato"
+    },
+    {
+      "days": 9,
+      "last": "08/11",
+      "animal": "Pavão"
+    },
+    {
+      "days": 8,
+      "last": "09/11",
+      "animal": "Veado"
+    },
+    {
+      "days": 7,
+      "last": "10/11",
+      "animal": "Vaca"
+    },
+    {
+      "days": 6,
+      "last": "11/11",
+      "animal": "Cobra"
+    },
+    {
+      "days": 5,
+      "last": "12/11",
+      "animal": "Touro"
+    },
+    {
+      "days": 4,
+      "last": "13/11",
+      "animal": "Borboleta"
+    },
+    {
+      "days": 3,
+      "last": "14/11",
+      "animal": "Burro"
+    },
+    {
+      "days": 2,
+      "last": "15/11",
+      "animal": "Carneiro"
+    },
+    {
+      "days": 1,
+      "last": "16/11",
+      "animal": "Coelho"
+    }
+  ]
+}

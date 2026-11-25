@@ -1,0 +1,29 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/rifinha-selecionada",
+  "pathname": "/rifinha-selecionada",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "+10",
+    "+15",
+    "+20",
+    "+25",
+    "Comprar agora!"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": null
+    }
+  ],
+  "text_sample": "Loading...\n\nCarregando\n\nMEGABIXO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nINFO\n\nCorre que está acabando!\n\nCOTA: R$ 0,00\n\nInforme a quantidade de cotas!\n\n+10\n+15\n+20\n+25\nComprar agora!",
+  "html_length": 18865,
+  "requested_route": "/rifinha-selecionada",
+  "captured_at": "2026-11-17T13:32:25.940228+00:00"
+}

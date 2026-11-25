@@ -1,0 +1,15 @@
+{
+  "captured_at": "2026-11-17T13:33:52.462143+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/collector-data/8nx96uHm/base/megabixo",
+  "path": "/api/v1/app/collector-data/8nx96uHm/base/megabixo",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "whatsapp": "(51) 9 8107-0610",
+    "fullName": "PROMOTORA MARIANE",
+    "fbPixel": null,
+    "gtmId": null
+  }
+}

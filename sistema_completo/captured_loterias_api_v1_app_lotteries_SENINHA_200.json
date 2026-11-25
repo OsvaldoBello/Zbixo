@@ -1,0 +1,63 @@
+{
+  "captured_at": "2026-11-17T13:33:53.579092+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/lotteries/SENINHA",
+  "path": "/api/v1/app/lotteries/SENINHA",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": [
+    {
+      "idCategory": 14,
+      "title": "SENINHA",
+      "alert": "",
+      "order": 0,
+      "disabled": 0,
+      "createdAt": "2023-12-24 20:19:45",
+      "lotteries": [
+        {
+          "idLottery": 76,
+          "idCategory": 14,
+          "code": "SEN-2026-11-17",
+          "title": "SORTEIO SENA",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"thu\",\"tuesday\",\"thursday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 1,
+          "executionDate": "2026-11-17",
+          "formatedDate": "17/11/2026"
+        },
+        {
+          "idLottery": 76,
+          "idCategory": 14,
+          "code": "SEN-2026-11-19",
+          "title": "SORTEIO SENA",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"thu\",\"tuesday\",\"thursday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 3,
+          "executionDate": "2026-11-19",
+          "formatedDate": "19/11/2026"
+        },
+        {
+          "idLottery": 76,
+          "idCategory": 14,
+          "code": "SEN-2026-11-22",
+          "title": "SORTEIO SENA",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"thu\",\"tuesday\",\"thursday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 6,
+          "executionDate": "2026-11-22",
+          "formatedDate": "22/11/2026"
+        }
+      ]
+    }
+  ]
+}

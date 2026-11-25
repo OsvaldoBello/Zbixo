@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-11-17T12:47:12.981024+00:00",
+  "method": "POST",
+  "url": "https://api.patrotech.net/api/v1/app/resultados/lotteries?data=2026-11-17",
+  "path": "/api/v1/app/resultados/lotteries",
+  "query_params": {
+    "data": "2026-11-17"
+  },
+  "request_post_data": {
+    "lotteries": [
+      1
+    ]
+  },
+  "status": 401,
+  "response": ""
+}

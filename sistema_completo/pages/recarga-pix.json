@@ -1,0 +1,30 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/recarga-pix",
+  "pathname": "/recarga-pix",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "Limpar",
+    "+5",
+    "+10",
+    "+20",
+    "+50",
+    "Gerar Pagamento"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": "0,00"
+    }
+  ],
+  "text_sample": "MEGABIXO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nRecarga PIX\n\nInforme o valor que deseja creditar no seu saldo para jogar.\n\nR$\nLimpar\n\nRecarga mínima: R$ 1,00\n\nValores rápidos:\n\n+5\n+10\n+20\n+50\nGerar Pagamento",
+  "html_length": 16940,
+  "requested_route": "/recarga-pix",
+  "captured_at": "2026-11-17T13:33:08.951404+00:00"
+}

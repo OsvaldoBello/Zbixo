@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.534760+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/sagitario",
+  "path": "/api/v1/app/horoscope/sagitario",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12656,
+    "sign": "sagitario",
+    "description": "Que aprendizado você quer levar pra vida? Marte junto a Júpiter anima seus planos de estudo ou viagem, mas entusiasmo não estica o dia. Escolha uma meta que caiba no seu ritmo, porque preparação também faz parte do avanço. Troque ideias com quem compartilha seus interesses e organize o primeiro passo.",
+    "grupo": "17",
+    "dezena": "66",
+    "centena": "466",
+    "milhar": "7466",
+    "bicho": "Macaco",
+    "createdAt": "2026-11-17 00:01:00",
+    "updatedAt": "2026-11-17 00:01:00"
+  }
+}

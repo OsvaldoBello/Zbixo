@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:53.178249+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/dates/bet/FEDERAL",
+  "path": "/api/v1/app/dates/bet/FEDERAL",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": [
+    {
+      "day": "18",
+      "raw": "2026-11-18",
+      "weekName": "QUARTA"
+    },
+    {
+      "day": "22",
+      "raw": "2026-11-22",
+      "weekName": "DOMINGO"
+    }
+  ]
+}

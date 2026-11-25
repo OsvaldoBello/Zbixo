@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-11-17T13:33:56.114361+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/pules?data=2026-11-17",
+  "path": "/api/v1/app/pules",
+  "query_params": {
+    "data": "2026-11-17"
+  },
+  "request_post_data": null,
+  "status": 404,
+  "response": {
+    "message": "Nenhuma pule encontrada."
+  }
+}

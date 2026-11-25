@@ -1,0 +1,18 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/raspadinha/",
+  "pathname": "/raspadinha/",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "Comprar tentativas!"
+  ],
+  "inputs": [],
+  "text_sample": "MEGABIXO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nRaspadinha da sorte\n\nPRÊMIOS\n\nComprar tentativas:\n\n1 RASPADINHA\n\nR$ 1,00\n\n5 RASPADINHAS\n\nR$ 4,00\n\n10 RASPADINHAS\n\nR$ 6,00\n\nComprar tentativas!",
+  "html_length": 17286,
+  "requested_route": "/raspadinha",
+  "captured_at": "2026-11-17T13:32:28.096605+00:00"
+}

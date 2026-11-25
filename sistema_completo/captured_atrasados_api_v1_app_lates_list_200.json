@@ -1,0 +1,559 @@
+{
+  "captured_at": "2026-11-17T13:33:54.403817+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/lates/list",
+  "path": "/api/v1/app/lates/list",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": [
+    {
+      "idCategory": 7,
+      "title": "BAHIA",
+      "lotteries": [
+        {
+          "idLottery": 8,
+          "title": "LT BAHIA 10HS"
+        },
+        {
+          "idLottery": 271,
+          "title": "LT BAHIA FEDERAL 11h"
+        },
+        {
+          "idLottery": 21,
+          "title": "LT BAHIA 12HS"
+        },
+        {
+          "idLottery": 36,
+          "title": "LT BAHIA 15HS"
+        },
+        {
+          "idLottery": 57,
+          "title": "LT BAHIA 19HS"
+        },
+        {
+          "idLottery": 118,
+          "title": "LT BAHIA FEDERAL 20h"
+        },
+        {
+          "idLottery": 66,
+          "title": "LT BAHIA 21HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 27,
+      "title": "BARÃO",
+      "lotteries": [
+        {
+          "idLottery": 307,
+          "title": "LT BARÃO 01HS"
+        },
+        {
+          "idLottery": 309,
+          "title": "LT BARÃO 02HS"
+        },
+        {
+          "idLottery": 310,
+          "title": "LT BARÃO 03HS"
+        },
+        {
+          "idLottery": 311,
+          "title": "LT BARÃO 04HS"
+        },
+        {
+          "idLottery": 312,
+          "title": "LT BARÃO 05HS"
+        },
+        {
+          "idLottery": 313,
+          "title": "LT BARÃO 06HS"
+        },
+        {
+          "idLottery": 314,
+          "title": "LT BARÃO 07HS"
+        },
+        {
+          "idLottery": 315,
+          "title": "LT BARÃO 08HS"
+        },
+        {
+          "idLottery": 316,
+          "title": "LT BARÃO 09HS"
+        },
+        {
+          "idLottery": 317,
+          "title": "LT BARÃO 10HS"
+        },
+        {
+          "idLottery": 318,
+          "title": "LT BARÃO 11HS"
+        },
+        {
+          "idLottery": 319,
+          "title": "LT BARÃO 12HS"
+        },
+        {
+          "idLottery": 320,
+          "title": "LT BARÃO 13HS"
+        },
+        {
+          "idLottery": 321,
+          "title": "LT BARÃO 14HS"
+        },
+        {
+          "idLottery": 322,
+          "title": "LT BARÃO 15HS"
+        },
+        {
+          "idLottery": 323,
+          "title": "LT BARÃO 16HS"
+        },
+        {
+          "idLottery": 324,
+          "title": "LT BARÃO 17HS"
+        },
+        {
+          "idLottery": 325,
+          "title": "LT BARÃO 18HS"
+        },
+        {
+          "idLottery": 326,
+          "title": "LT BARÃO 19HS"
+        },
+        {
+          "idLottery": 327,
+          "title": "LT BARÃO 20HS"
+        },
+        {
+          "idLottery": 328,
+          "title": "LT BARÃO 21HS"
+        },
+        {
+          "idLottery": 329,
+          "title": "LT BARÃO 22HS"
+        },
+        {
+          "idLottery": 330,
+          "title": "LT BARÃO 23HS"
+        },
+        {
+          "idLottery": 331,
+          "title": "LT BARÃO 00HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 22,
+      "title": "BOASORTE/GOIAS",
+      "lotteries": [
+        {
+          "idLottery": 4,
+          "title": "LT BOASORTE 09HS"
+        },
+        {
+          "idLottery": 15,
+          "title": "LT BOASORTE 11HS"
+        },
+        {
+          "idLottery": 29,
+          "title": "LT BOASORTE 14HS"
+        },
+        {
+          "idLottery": 43,
+          "title": "LT BOASORTE 16HS"
+        },
+        {
+          "idLottery": 50,
+          "title": "LT BOASORTE 18HS"
+        },
+        {
+          "idLottery": 279,
+          "title": "LT BOASORTE 19HS"
+        },
+        {
+          "idLottery": 67,
+          "title": "LT BOASORTE 21HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 8,
+      "title": "CAPITAL",
+      "lotteries": [
+        {
+          "idLottery": 30,
+          "title": "LT CAPITAL 14HS"
+        },
+        {
+          "idLottery": 51,
+          "title": "LT CAPITAL 18HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 5,
+      "title": "LOOK/GOIAS",
+      "lotteries": [
+        {
+          "idLottery": 6,
+          "title": "LT LOOK 07HS"
+        },
+        {
+          "idLottery": 5,
+          "title": "LT LOOK 09HS"
+        },
+        {
+          "idLottery": 17,
+          "title": "LT LOOK 11HS"
+        },
+        {
+          "idLottery": 31,
+          "title": "LT LOOK 14HS"
+        },
+        {
+          "idLottery": 45,
+          "title": "LT LOOK 16HS"
+        },
+        {
+          "idLottery": 52,
+          "title": "LT LOOK 18HS"
+        },
+        {
+          "idLottery": 277,
+          "title": "LT LOOK 19HS"
+        },
+        {
+          "idLottery": 68,
+          "title": "LT LOOK 21HS"
+        },
+        {
+          "idLottery": 69,
+          "title": "LT LOOK 23HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 9,
+      "title": "LOTECE",
+      "lotteries": [
+        {
+          "idLottery": 10,
+          "title": "LT LOTECE 10HS"
+        },
+        {
+          "idLottery": 32,
+          "title": "LT LOTECE 14HS"
+        },
+        {
+          "idLottery": 243,
+          "title": "LT LOTECE 15H45"
+        },
+        {
+          "idLottery": 59,
+          "title": "LT LOTECE 19HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 6,
+      "title": "LOTEP",
+      "lotteries": [
+        {
+          "idLottery": 7,
+          "title": "LT LOTEP 09HS"
+        },
+        {
+          "idLottery": 11,
+          "title": "LT LOTEP 10HS"
+        },
+        {
+          "idLottery": 22,
+          "title": "LT LOTEP 12HS"
+        },
+        {
+          "idLottery": 37,
+          "title": "LT LOTEP 15HS"
+        },
+        {
+          "idLottery": 53,
+          "title": "LT LOTEP 18HS"
+        },
+        {
+          "idLottery": 64,
+          "title": "LT LOTEP 20HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 12,
+      "title": "MINAS-GERAIS",
+      "lotteries": [
+        {
+          "idLottery": 20,
+          "title": "LT MINAS ALVORADA 12HS"
+        },
+        {
+          "idLottery": 26,
+          "title": "LT MINAS SALV 13HS"
+        },
+        {
+          "idLottery": 39,
+          "title": "LT MINAS DIA 15HS"
+        },
+        {
+          "idLottery": 61,
+          "title": "LT MINAS NOITE 19HS"
+        },
+        {
+          "idLottery": 72,
+          "title": "LT MINAS PREF 21HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 4,
+      "title": "NACIONAL",
+      "lotteries": [
+        {
+          "idLottery": 2,
+          "title": "LT NACIONAL 02HS"
+        },
+        {
+          "idLottery": 3,
+          "title": "LT NACIONAL 08HS"
+        },
+        {
+          "idLottery": 13,
+          "title": "LT NACIONAL 10HS"
+        },
+        {
+          "idLottery": 24,
+          "title": "LT NACIONAL 12HS"
+        },
+        {
+          "idLottery": 40,
+          "title": "LT NACIONAL 15HS"
+        },
+        {
+          "idLottery": 49,
+          "title": "LT NACIONAL 17HS"
+        },
+        {
+          "idLottery": 62,
+          "title": "LT NACIONAL 21HS"
+        },
+        {
+          "idLottery": 79,
+          "title": "LT NACIONAL 23HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 2,
+      "title": "RIO/FEDERAL",
+      "lotteries": [
+        {
+          "idLottery": 80,
+          "title": "LT PT RIO 09HS"
+        },
+        {
+          "idLottery": 19,
+          "title": "LT PT RIO 11HS"
+        },
+        {
+          "idLottery": 269,
+          "title": "LT FEDERAL 11h"
+        },
+        {
+          "idLottery": 34,
+          "title": "LT PT RIO 14HS"
+        },
+        {
+          "idLottery": 47,
+          "title": "LT PT RIO 16HS"
+        },
+        {
+          "idLottery": 55,
+          "title": "LT PT RIO 18HS"
+        },
+        {
+          "idLottery": 273,
+          "title": "LT PT RIO 19HS"
+        },
+        {
+          "idLottery": 56,
+          "title": "LT FEDERAL 20h"
+        },
+        {
+          "idLottery": 73,
+          "title": "LT PT RIO 21HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 10,
+      "title": "SÃO-PAULO",
+      "lotteries": [
+        {
+          "idLottery": 152,
+          "title": "PT SP 08HS"
+        },
+        {
+          "idLottery": 275,
+          "title": "PT SP 09HS"
+        },
+        {
+          "idLottery": 14,
+          "title": "PT SP 10HS"
+        },
+        {
+          "idLottery": 305,
+          "title": "PT SP 11HS"
+        },
+        {
+          "idLottery": 245,
+          "title": "PT SP 12HS"
+        },
+        {
+          "idLottery": 27,
+          "title": "PT SP 13HS"
+        },
+        {
+          "idLottery": 42,
+          "title": "LT BAND 15HS"
+        },
+        {
+          "idLottery": 28,
+          "title": "PT SP 17HS"
+        },
+        {
+          "idLottery": 247,
+          "title": "PT SP 18HS"
+        },
+        {
+          "idLottery": 153,
+          "title": "PT SP 19HS"
+        },
+        {
+          "idLottery": 65,
+          "title": "PT SP 20HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 11,
+      "title": "SORTE",
+      "lotteries": [
+        {
+          "idLottery": 35,
+          "title": "LT SORTE 14HS"
+        },
+        {
+          "idLottery": 48,
+          "title": "LT SORTE 18HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 25,
+      "title": "TRADICIONAL",
+      "lotteries": [
+        {
+          "idLottery": 301,
+          "title": "LT TRADICIONAL 09HS"
+        },
+        {
+          "idLottery": 303,
+          "title": "LT TRADICIONAL 10HS"
+        },
+        {
+          "idLottery": 249,
+          "title": "LT TRADICIONAL 11HS"
+        },
+        {
+          "idLottery": 251,
+          "title": "LT TRADICIONAL 12HS"
+        },
+        {
+          "idLottery": 253,
+          "title": "LT TRADICIONAL 13HS"
+        },
+        {
+          "idLottery": 255,
+          "title": "LT TRADICIONAL 14HS"
+        },
+        {
+          "idLottery": 257,
+          "title": "LT TRADICIONAL 18HS"
+        },
+        {
+          "idLottery": 259,
+          "title": "LT TRADICIONAL 19HS"
+        },
+        {
+          "idLottery": 261,
+          "title": "LT TRADICIONAL 20HS"
+        },
+        {
+          "idLottery": 263,
+          "title": "LT TRADICIONAL 21HS"
+        },
+        {
+          "idLottery": 265,
+          "title": "LT TRADICIONAL 22HS"
+        },
+        {
+          "idLottery": 267,
+          "title": "LT TRADICIONAL 23HS"
+        }
+      ]
+    },
+    {
+      "idCategory": 26,
+      "title": "TRIVO",
+      "lotteries": [
+        {
+          "idLottery": 281,
+          "title": "LT TRIVO 01HS"
+        },
+        {
+          "idLottery": 282,
+          "title": "LT TRIVO 05HS"
+        },
+        {
+          "idLottery": 283,
+          "title": "LT TRIVO 07HS"
+        },
+        {
+          "idLottery": 284,
+          "title": "LT TRIVO 09HS"
+        },
+        {
+          "idLottery": 285,
+          "title": "LT TRIVO 11HS"
+        },
+        {
+          "idLottery": 286,
+          "title": "LT TRIVO 13HS"
+        },
+        {
+          "idLottery": 287,
+          "title": "LT TRIVO 15HS"
+        },
+        {
+          "idLottery": 288,
+          "title": "LT TRIVO 18HS"
+        },
+        {
+          "idLottery": 289,
+          "title": "LT TRIVO 20HS"
+        },
+        {
+          "idLottery": 290,
+          "title": "LT TRIVO 22HS"
+        }
+      ]
+    }
+  ]
+}

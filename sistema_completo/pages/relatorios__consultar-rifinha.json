@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/relatorios/consultar-rifinha",
+  "pathname": "/relatorios/consultar-rifinha",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "Loading...\n\nCarregando\n\nRIFINHA\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nAções da plataforma\n\nSelecione uma opção e veja todos os bilhetes que você já adquiriu.",
+  "html_length": 15932,
+  "requested_route": "/relatorios/consultar-rifinha",
+  "captured_at": "2026-11-17T13:33:34.093938+00:00"
+}

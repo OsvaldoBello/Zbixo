@@ -1,0 +1,4442 @@
+{
+  "generated_at": "2026-11-18T12:09:16.954Z",
+  "rea_methodology": "static-js-ast + har-api-surface",
+  "bundle_analysis": {
+    "files": [
+      {
+        "file": "bundle.f4d9dd6f1eed588b91cc.js",
+        "size_bytes": 2067585,
+        "api_base_url": "https://api.patrotech.net/api/v1/app",
+        "spa_routes_count": 66,
+        "ui_pages_count": 66,
+        "endpoints_count": 72,
+        "modalities_count": {
+          "loterias": 43,
+          "quininha": 13,
+          "seninha": 11,
+          "lotinha": 7
+        }
+      }
+    ],
+    "endpoints": [
+      {
+        "method": "POST",
+        "path": "/balance/change",
+        "raw_expressions": [
+          "/balance/change"
+        ],
+        "category": "wallet_pix",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/balance/change",
+        "payload_examples": [
+          "{jb:v,cassino:y}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/base/domain/{param}",
+        "raw_expressions": [
+          "/base/domain/${e}"
+        ],
+        "category": "tenant_config",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/base/domain/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/base/slug/{param}",
+        "raw_expressions": [
+          "/base/slug/${e}"
+        ],
+        "category": "tenant_config",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/base/slug/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/casino/game-launch",
+        "raw_expressions": [
+          "/casino/game-launch"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/casino/game-launch",
+        "payload_examples": [
+          "{gameCode:e,platform:t,lobbyUrl:n}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/casino/games",
+        "raw_expressions": [
+          "/casino/games"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/casino/games",
+        "payload_examples": [
+          "{params:{vendorCode:e,search:t,page:n}}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/casino/terminate",
+        "raw_expressions": [
+          "/casino/terminate"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/casino/terminate",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/cassino",
+        "raw_expressions": [
+          "/cassino"
+        ],
+        "category": "other",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/cassino",
+        "payload_examples": [
+          "{device:C?\"android\":\"ios\"}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/collector-data/{param}/base/{param}",
+        "raw_expressions": [
+          "/collector-data/{l}/base/{s}"
+        ],
+        "category": "tenant_config",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/collector-data/{param}/base/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/dates/bet",
+        "raw_expressions": [
+          "/dates/bet"
+        ],
+        "category": "lotteries_schedules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/dates/bet",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/dates/bet/{param}",
+        "raw_expressions": [
+          "/dates/bet/{u}"
+        ],
+        "category": "lotteries_schedules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/dates/bet/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/dates/report",
+        "raw_expressions": [
+          "/dates/report"
+        ],
+        "category": "lotteries_schedules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/dates/report",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/farm",
+        "raw_expressions": [
+          "/farm"
+        ],
+        "category": "fazendinha",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/farm",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/farm?{param}",
+        "raw_expressions": [
+          "/farm?${e}"
+        ],
+        "category": "fazendinha",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/farm?{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/farm/{param}",
+        "raw_expressions": [
+          "/farm/${e}"
+        ],
+        "category": "fazendinha",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/farm/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/farms/{param}",
+        "raw_expressions": [
+          "/farms/${h}"
+        ],
+        "category": "fazendinha",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/farms/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/farms/{param}?idFarm={param}",
+        "raw_expressions": [
+          "/farms/${g}?idFarm=${e}"
+        ],
+        "category": "fazendinha",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/farms/{param}?idFarm={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/friends",
+        "raw_expressions": [
+          "/friends"
+        ],
+        "category": "raffles_social",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/friends",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/horoscope/{param}",
+        "raw_expressions": [
+          "/horoscope/${t?.get}"
+        ],
+        "category": "auxiliary_games",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/horoscope/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/lates/animals",
+        "raw_expressions": [
+          "/lates/animals"
+        ],
+        "category": "auxiliary_games",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/lates/animals",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/lates/list",
+        "raw_expressions": [
+          "/lates/list"
+        ],
+        "category": "auxiliary_games",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/lates/list",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/logo",
+        "raw_expressions": [
+          "/logo"
+        ],
+        "category": "tenant_config",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/logo",
+        "payload_examples": [
+          "{logo:e}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/lotteries/{param}",
+        "raw_expressions": [
+          "/lotteries/${A}"
+        ],
+        "category": "lotteries_schedules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/lotteries/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/lotteries/{param}/{param}?category={param}",
+        "raw_expressions": [
+          "/lotteries/${wD}/${l}?category=${wD}",
+          "/lotteries/${B}/${r.pule.vale}?category=${r.pule.categoria||r.pule.jogoId}"
+        ],
+        "category": "lotteries_schedules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/lotteries/{param}/{param}?category={param}",
+        "payload_examples": [],
+        "occurrences": 2
+      },
+      {
+        "method": "POST",
+        "path": "/mass-simulator",
+        "raw_expressions": [
+          "/mass-simulator"
+        ],
+        "category": "check_bet_simulator",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/mass-simulator",
+        "payload_examples": [
+          "n"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/modalities",
+        "raw_expressions": [
+          "/modalities"
+        ],
+        "category": "modalities_cotations",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/modalities",
+        "payload_examples": [],
+        "occurrences": 3
+      },
+      {
+        "method": "GET",
+        "path": "/payment-table",
+        "raw_expressions": [
+          "/payment-table"
+        ],
+        "category": "modalities_cotations",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/payment-table",
+        "payload_examples": [],
+        "occurrences": 2
+      },
+      {
+        "method": "POST",
+        "path": "/pule",
+        "raw_expressions": [
+          "/pule"
+        ],
+        "category": "bets_pules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/pule",
+        "payload_examples": [
+          "o"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/pule-out",
+        "raw_expressions": [
+          "/pule-out"
+        ],
+        "category": "bets_pules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/pule-out",
+        "payload_examples": [
+          "o"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/pules?{param}",
+        "raw_expressions": [
+          "/pules?${e}"
+        ],
+        "category": "bets_pules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/pules?{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/pules/{param}",
+        "raw_expressions": [
+          "/pules/${c}",
+          "/pules/${u.idPule}"
+        ],
+        "category": "bets_pules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/pules/{param}",
+        "payload_examples": [],
+        "occurrences": 2
+      },
+      {
+        "method": "GET",
+        "path": "/pules/{param}?idPuleLottery={param}",
+        "raw_expressions": [
+          "/pules/${e}?idPuleLottery=${t}"
+        ],
+        "category": "bets_pules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/pules/{param}?idPuleLottery={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/pules/cancel",
+        "raw_expressions": [
+          "/pules/cancel"
+        ],
+        "category": "bets_pules",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/pules/cancel",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/push/subscription",
+        "raw_expressions": [
+          "/push/subscription"
+        ],
+        "category": "other",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/push/subscription",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/raffles",
+        "raw_expressions": [
+          "/raffles"
+        ],
+        "category": "raffles_social",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/raffles",
+        "payload_examples": [],
+        "occurrences": 2
+      },
+      {
+        "method": "POST",
+        "path": "/raffles",
+        "raw_expressions": [
+          "/raffles"
+        ],
+        "category": "raffles_social",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/raffles",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/raffles/{param}",
+        "raw_expressions": [
+          "/raffles/{t?.raffle}"
+        ],
+        "category": "raffles_social",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/raffles/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/raffles/{param}/tickets?size={param}&page={param}",
+        "raw_expressions": [
+          "/raffles/{g}/tickets?size={t}&page={c}"
+        ],
+        "category": "raffles_social",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/raffles/{param}/tickets?size={param}&page={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/raffles/tickets/{param}",
+        "raw_expressions": [
+          "/raffles/tickets/${c}"
+        ],
+        "category": "raffles_social",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/raffles/tickets/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/random-prize",
+        "raw_expressions": [
+          "/random-prize"
+        ],
+        "category": "auxiliary_games",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/random-prize",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/recharge",
+        "raw_expressions": [
+          "/recharge"
+        ],
+        "category": "wallet_pix",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/recharge",
+        "payload_examples": [
+          "t"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/recharge/minimum",
+        "raw_expressions": [
+          "/recharge/minimum"
+        ],
+        "category": "wallet_pix",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/recharge/minimum",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/relatorios/cassino?data={param}",
+        "raw_expressions": [
+          "/relatorios/cassino?data=${u}"
+        ],
+        "category": "reports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/cassino?data={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/relatorios/cassino/totais?data={param}",
+        "raw_expressions": [
+          "/relatorios/cassino/totais?data=${g}"
+        ],
+        "category": "reports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/cassino/totais?data={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/relatorios/movimento?data={param}",
+        "raw_expressions": [
+          "/relatorios/movimento?data=${u}"
+        ],
+        "category": "reports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/movimento?data={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/relatorios/premiadas?data={param}",
+        "raw_expressions": [
+          "/relatorios/premiadas?data=${g}",
+          "/relatorios/premiadas?data=${u}"
+        ],
+        "category": "reports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/premiadas?data={param}",
+        "payload_examples": [],
+        "occurrences": 2
+      },
+      {
+        "method": "GET",
+        "path": "/relatorios/raspadinha?data={param}",
+        "raw_expressions": [
+          "/relatorios/raspadinha?data=${u}"
+        ],
+        "category": "reports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/raspadinha?data={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/relatorios/roletinha?data={param}",
+        "raw_expressions": [
+          "/relatorios/roletinha?data=${u}"
+        ],
+        "category": "reports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/roletinha?data={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/relatorios/saldo?data={param}",
+        "raw_expressions": [
+          "/relatorios/saldo?data=${g}"
+        ],
+        "category": "reports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/saldo?data={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/relatorios/showball?data={param}",
+        "raw_expressions": [
+          "/relatorios/showball?data=${g}"
+        ],
+        "category": "reports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/showball?data={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/resultados/LOTERIAS/{param}",
+        "raw_expressions": [
+          "/resultados/LOTERIAS/${l}"
+        ],
+        "category": "results",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/resultados/LOTERIAS/{param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/resultados/lotteries?data={param}",
+        "raw_expressions": [
+          "/resultados/lotteries?data=${c}"
+        ],
+        "category": "results",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/resultados/lotteries?data={param}",
+        "payload_examples": [
+          "{lotteries:n.lotterys.map((e=>e.idLotteryHour))}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/roulette/bet",
+        "raw_expressions": [
+          "/roulette/bet"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/roulette/bet",
+        "payload_examples": [
+          "{value:e,type:p}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/scratch/bet",
+        "raw_expressions": [
+          "/scratch/bet"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/scratch/bet",
+        "payload_examples": [
+          "{}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/scratch/player",
+        "raw_expressions": [
+          "/scratch/player"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/scratch/player",
+        "payload_examples": [
+          "{}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/scratch/purchase",
+        "raw_expressions": [
+          "/scratch/purchase"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/scratch/purchase",
+        "payload_examples": [
+          "{quantity:Number(w.value)}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/showball/game-launch",
+        "raw_expressions": [
+          "/showball/game-launch"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/showball/game-launch",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/simulator",
+        "raw_expressions": [
+          "/simulator"
+        ],
+        "category": "check_bet_simulator",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/simulator",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/sports/game-launch",
+        "raw_expressions": [
+          "/sports/game-launch"
+        ],
+        "category": "casino_sports",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/sports/game-launch",
+        "payload_examples": [
+          "{live:!0,language:\"pt\"}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit",
+        "raw_expressions": [
+          "/unit"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/unit-auth?slug={param}",
+        "raw_expressions": [
+          "/unit-auth?slug=${n}"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit-auth/login",
+        "raw_expressions": [
+          "/unit-auth/login"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth/login",
+        "payload_examples": [
+          "A"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit-auth/password",
+        "raw_expressions": [
+          "/unit-auth/password"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth/password",
+        "payload_examples": [
+          "{tenant:ts(),currentPassword:i,password:c,confirmPassword:f}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit-auth/recover-password",
+        "raw_expressions": [
+          "/unit-auth/recover-password"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth/recover-password",
+        "payload_examples": [
+          "n"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit-auth/refresh-token",
+        "raw_expressions": [
+          "/unit-auth/refresh-token"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth/refresh-token",
+        "payload_examples": [
+          "null"
+        ],
+        "occurrences": 3
+      },
+      {
+        "method": "GET",
+        "path": "/unit/email",
+        "raw_expressions": [
+          "/unit/email"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit/email",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit/email/confirmacao",
+        "raw_expressions": [
+          "/unit/email/confirmacao"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit/email/confirmacao",
+        "payload_examples": [
+          "{token:e}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit/email/verificacao",
+        "raw_expressions": [
+          "/unit/email/verificacao"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit/email/verificacao",
+        "payload_examples": [
+          "{email:e}"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit/kyc/contact-check",
+        "raw_expressions": [
+          "/unit/kyc/contact-check"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit/kyc/contact-check",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/unit/kyc/validate",
+        "raw_expressions": [
+          "/unit/kyc/validate"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit/kyc/validate",
+        "payload_examples": [
+          "e"
+        ],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/unit/promocoes/ofertas",
+        "raw_expressions": [
+          "/unit/promocoes/ofertas"
+        ],
+        "category": "auth_kyc",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/unit/promocoes/ofertas",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "GET",
+        "path": "/withdraw",
+        "raw_expressions": [
+          "/withdraw"
+        ],
+        "category": "wallet_pix",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/withdraw",
+        "payload_examples": [],
+        "occurrences": 1
+      },
+      {
+        "method": "POST",
+        "path": "/withdraw",
+        "raw_expressions": [
+          "/withdraw"
+        ],
+        "category": "wallet_pix",
+        "full_url_example": "https://api.patrotech.net/api/v1/app/withdraw",
+        "payload_examples": [
+          "t"
+        ],
+        "occurrences": 1
+      }
+    ],
+    "ui_pages_summary": [
+      {
+        "route": "*",
+        "component_name": "US",
+        "title": "Selo de Garantia",
+        "flow_stage": "auth_entry",
+        "api_calls": [
+          "POST /unit-auth/login",
+          "POST /unit-auth/recover-password",
+          "POST /unit"
+        ]
+      },
+      {
+        "route": "/",
+        "component_name": "US",
+        "title": "Selo de Garantia",
+        "flow_stage": "auth_entry",
+        "api_calls": [
+          "POST /unit-auth/login",
+          "POST /unit-auth/recover-password",
+          "POST /unit"
+        ]
+      },
+      {
+        "route": "/:slug/bingo",
+        "component_name": "pM",
+        "title": "/:slug/bingo",
+        "flow_stage": "game_casino_sports",
+        "api_calls": [
+          "POST /showball/game-launch",
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/:slug/casino-games",
+        "component_name": "dM",
+        "title": "/:slug/casino-games",
+        "flow_stage": "game_casino_sports",
+        "api_calls": [
+          "GET /casino/games"
+        ]
+      },
+      {
+        "route": "/:slug/casino-games/:gameCode",
+        "component_name": "fM",
+        "title": "/:slug/casino-games/:gameCode",
+        "flow_stage": "game_casino_sports",
+        "api_calls": [
+          "POST /casino/game-launch",
+          "POST /casino/terminate",
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/:slug/sportsbook",
+        "component_name": "mM",
+        "title": "/:slug/sportsbook",
+        "flow_stage": "game_casino_sports",
+        "api_calls": [
+          "POST /sports/game-launch",
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/amigos",
+        "component_name": "gM",
+        "title": "/amigos",
+        "flow_stage": "utilities_info",
+        "api_calls": [
+          "GET /friends"
+        ]
+      },
+      {
+        "route": "/atrasados",
+        "component_name": "T_",
+        "title": "/atrasados",
+        "flow_stage": "utilities_info",
+        "api_calls": [
+          "GET /lates/list",
+          "POST /lates/animals"
+        ]
+      },
+      {
+        "route": "/baixar",
+        "component_name": "fP",
+        "title": "/baixar",
+        "flow_stage": "utilities_info",
+        "api_calls": []
+      },
+      {
+        "route": "/bichos",
+        "component_name": "WN",
+        "title": "/bichos",
+        "flow_stage": "utilities_info",
+        "api_calls": []
+      },
+      {
+        "route": "/calculadora",
+        "component_name": "D_",
+        "title": "/calculadora",
+        "flow_stage": "utilities_info",
+        "api_calls": [
+          "GET /modalities",
+          "POST /simulator"
+        ]
+      },
+      {
+        "route": "/cassino",
+        "component_name": "$P",
+        "title": "/cassino",
+        "flow_stage": "game_casino_sports",
+        "api_calls": []
+      },
+      {
+        "route": "/como-jogar",
+        "component_name": "vP",
+        "title": "/como-jogar",
+        "flow_stage": "utilities_info",
+        "api_calls": []
+      },
+      {
+        "route": "/confirmar-email",
+        "component_name": "kL",
+        "title": "/confirmar-email",
+        "flow_stage": "auth_entry",
+        "api_calls": []
+      },
+      {
+        "route": "/fazendinha",
+        "component_name": "KN",
+        "title": "SELECIONAR DATA",
+        "flow_stage": "game_fazendinha",
+        "api_calls": [
+          "GET /dates/bet"
+        ]
+      },
+      {
+        "route": "/fazendinha/selecionar",
+        "component_name": "H_",
+        "title": "FAZENDINHA",
+        "flow_stage": "game_fazendinha",
+        "api_calls": [
+          "GET /farms/{param}"
+        ]
+      },
+      {
+        "route": "/fazendinha/selecionar/pule",
+        "component_name": "G_",
+        "title": "SELECIONAR NÚMEROS",
+        "flow_stage": "game_fazendinha",
+        "api_calls": [
+          "GET /farms/{param}?idFarm={param}",
+          "POST /farm"
+        ]
+      },
+      {
+        "route": "/home",
+        "component_name": "bR",
+        "title": "Configurar carteira",
+        "flow_stage": "betting_step_1_home",
+        "api_calls": [
+          "POST /push/subscription",
+          "GET /unit-auth?slug={param}",
+          "POST /balance/change",
+          "POST /cassino",
+          "GET /random-prize"
+        ]
+      },
+      {
+        "route": "/horoscopo",
+        "component_name": "UR",
+        "title": "Horóscopo do dia",
+        "flow_stage": "utilities_info",
+        "api_calls": [
+          "GET /horoscope/{param}"
+        ]
+      },
+      {
+        "route": "/jogos",
+        "component_name": "LR",
+        "title": "TIPO DE JOGO",
+        "flow_stage": "betting_step_1_games_hub",
+        "api_calls": [
+          "GET /pules/{param}"
+        ]
+      },
+      {
+        "route": "/jogos/:jogoId/confirmar-pule",
+        "component_name": "KR",
+        "title": "FINALIZAR APOSTA",
+        "flow_stage": "betting_step_7_confirmar_pule",
+        "api_calls": [
+          "GET /modalities",
+          "POST /mass-simulator",
+          "POST /pule",
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/jogos/:jogoId/confirmar-pule-cef",
+        "component_name": "iP",
+        "title": "FINALIZAR APOSTA",
+        "flow_stage": "betting_step_7_confirmar_pule_cef",
+        "api_calls": [
+          "GET /modalities",
+          "POST /pule-out",
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/jogos/:jogoId/gerar-pule",
+        "component_name": "jD",
+        "title": "APOSTAS",
+        "flow_stage": "betting_step_5_gerar_pule",
+        "api_calls": [
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/jogos/:jogoId/modalidades",
+        "component_name": "EQ",
+        "title": "MODALIDADE",
+        "flow_stage": "betting_step_3_select_modality",
+        "api_calls": [
+          "GET /payment-table"
+        ]
+      },
+      {
+        "route": "/jogos/:jogoId/modalidades/:modalidadeId",
+        "component_name": "kQ",
+        "title": "ESCOLHA O VALOR / PREENCHA SEU PALPITE / COLOCAÇÕES",
+        "flow_stage": "betting_step_4_colocacao_palpite_valor",
+        "api_calls": []
+      },
+      {
+        "route": "/jogos/:jogoId/select-date",
+        "component_name": "qR",
+        "title": "SELECIONAR DATA",
+        "flow_stage": "betting_step_2_select_date",
+        "api_calls": [
+          "GET /dates/bet/{param}"
+        ]
+      },
+      {
+        "route": "/jogos/:jogoId/select-lotterys",
+        "component_name": "wQ",
+        "title": "SELECIONAR LOTERIAS",
+        "flow_stage": "betting_step_6_select_lotterys",
+        "api_calls": [
+          "GET /lotteries/{param}/{param}?category={param}"
+        ]
+      },
+      {
+        "route": "/jogos/:jogoId/select-lotterys-cef",
+        "component_name": "oP",
+        "title": "SELECIONAR DIAS",
+        "flow_stage": "betting_step_6_select_lotterys_cef",
+        "api_calls": [
+          "GET /lotteries/{param}"
+        ]
+      },
+      {
+        "route": "/jogos/URUGUAIA",
+        "component_name": "IQ",
+        "title": "/jogos/URUGUAIA",
+        "flow_stage": "game_uruguaia",
+        "api_calls": []
+      },
+      {
+        "route": "/notificacoes",
+        "component_name": "mP",
+        "title": "/notificacoes",
+        "flow_stage": "utilities_info",
+        "api_calls": []
+      },
+      {
+        "route": "/premiadas",
+        "component_name": "p_",
+        "title": "{} / PREMIADAS",
+        "flow_stage": "premiadas",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/premiadas/consultar",
+        "component_name": "m_",
+        "title": "CONSULTAR POR PREMIADAS",
+        "flow_stage": "premiadas",
+        "api_calls": [
+          "GET /relatorios/premiadas?data={param}"
+        ]
+      },
+      {
+        "route": "/raspadinha",
+        "component_name": "xM",
+        "title": "Raspadinha da sorte",
+        "flow_stage": "game_raspadinha",
+        "api_calls": [
+          "POST /scratch/player",
+          "POST /scratch/bet",
+          "POST /scratch/purchase",
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/recarga-pix",
+        "component_name": "OR",
+        "title": "/recarga-pix",
+        "flow_stage": "wallet_pix",
+        "api_calls": [
+          "GET /recharge/minimum",
+          "POST /recharge"
+        ]
+      },
+      {
+        "route": "/regras",
+        "component_name": "sP",
+        "title": "Saques:",
+        "flow_stage": "utilities_info",
+        "api_calls": []
+      },
+      {
+        "route": "/relatorios",
+        "component_name": "DQ",
+        "title": "RELATÓRIOS",
+        "flow_stage": "reports",
+        "api_calls": []
+      },
+      {
+        "route": "/relatorios/consultar-cassino",
+        "component_name": "EP",
+        "title": "CONSULTAR CASSINO",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-cassino/cassino-pule",
+        "component_name": "SP",
+        "title": "CASSINO",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /relatorios/cassino?data={param}"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-fazendinha",
+        "component_name": "V_",
+        "title": "CONSULTAR FAZENDINHA",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-fazendinha/fazendinha-pule",
+        "component_name": "W_",
+        "title": "CONSULTAR FAZENDINHA",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /farm?{param}",
+          "GET /farm/{param}"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-raspadinha",
+        "component_name": "BM",
+        "title": "CONSULTAR RASPADINHA",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-raspadinha/raspadinha-pule",
+        "component_name": "CM",
+        "title": "RASPADINHA",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /relatorios/raspadinha?data={param}"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-rifinha",
+        "component_name": "KP",
+        "title": "RIFINHA",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /raffles"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-rifinha/:idRaffle",
+        "component_name": "WP",
+        "title": "AÇÕES",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /raffles/{param}/tickets?size={param}&page={param}"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-rifinha/:idRaffle/ticket/:idRaffleGame",
+        "component_name": "qP",
+        "title": "AÇÕES",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /raffles/tickets/{param}"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-roletinha",
+        "component_name": "BP",
+        "title": "CONSULTAR ROLETINHA",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-roletinha/roletinha-pule",
+        "component_name": "CP",
+        "title": "ROLETINHA",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /relatorios/roletinha?data={param}"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-saldo",
+        "component_name": "h_",
+        "title": "CONSULTAR SALDO",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/relatorios/consultar-saldo/saldo",
+        "component_name": "f_",
+        "title": "SALDO",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /relatorios/saldo?data={param}",
+          "GET /relatorios/premiadas?data={param}",
+          "GET /relatorios/showball?data={param}",
+          "GET /relatorios/cassino/totais?data={param}"
+        ]
+      },
+      {
+        "route": "/relatorios/cotacoes",
+        "component_name": "s_",
+        "title": "COTAÇÃO: {} / COTAÇÕES",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /payment-table"
+        ]
+      },
+      {
+        "route": "/relatorios/movimento-loterias",
+        "component_name": "l_",
+        "title": "MOVIMENTO LOTERIAS",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/relatorios/movimento-loterias/movimento",
+        "component_name": "d_",
+        "title": "Movimento",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /relatorios/movimento?data={param}"
+        ]
+      },
+      {
+        "route": "/relatorios/pule",
+        "component_name": "c_",
+        "title": "{} / CONSULTAR PULE",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/relatorios/pule/consultar",
+        "component_name": "u_",
+        "title": "/relatorios/pule/consultar",
+        "flow_stage": "reports",
+        "api_calls": [
+          "GET /pules?{param}",
+          "POST /pules/cancel",
+          "GET /pules/{param}",
+          "GET /pules/{param}?idPuleLottery={param}"
+        ]
+      },
+      {
+        "route": "/resultados",
+        "component_name": "g_",
+        "title": "CONSULTAR RESULTADOS",
+        "flow_stage": "results",
+        "api_calls": [
+          "GET /dates/report"
+        ]
+      },
+      {
+        "route": "/resultados/selecionar-loteria",
+        "component_name": "v_",
+        "title": "SELECIONE A LOTERIA",
+        "flow_stage": "results",
+        "api_calls": [
+          "GET /resultados/LOTERIAS/{param}"
+        ]
+      },
+      {
+        "route": "/resultados/selecionar-loteria/resultado",
+        "component_name": "b_",
+        "title": "RESULTADO",
+        "flow_stage": "results",
+        "api_calls": [
+          "POST /resultados/lotteries?data={param}"
+        ]
+      },
+      {
+        "route": "/rifinha",
+        "component_name": "kP",
+        "title": "/rifinha",
+        "flow_stage": "game_rifinha",
+        "api_calls": [
+          "GET /raffles"
+        ]
+      },
+      {
+        "route": "/rifinha-selecionada",
+        "component_name": "IP",
+        "title": "Informações da Ação",
+        "flow_stage": "game_rifinha",
+        "api_calls": [
+          "GET /raffles/{param}",
+          "POST /raffles"
+        ]
+      },
+      {
+        "route": "/roleta",
+        "component_name": "xP",
+        "title": "Como jogar",
+        "flow_stage": "game_roleta",
+        "api_calls": [
+          "GET /unit-auth?slug={param}",
+          "POST /roulette/bet"
+        ]
+      },
+      {
+        "route": "/saque-configurar",
+        "component_name": "U_",
+        "title": "Novo Saque",
+        "flow_stage": "wallet_pix",
+        "api_calls": []
+      },
+      {
+        "route": "/saque-enviado",
+        "component_name": "N_",
+        "title": "Solicitação de saque enviada",
+        "flow_stage": "wallet_pix",
+        "api_calls": []
+      },
+      {
+        "route": "/saque-listar",
+        "component_name": "w_",
+        "title": "SAQUES",
+        "flow_stage": "wallet_pix",
+        "api_calls": [
+          "GET /withdraw",
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/saque-valor",
+        "component_name": "x_",
+        "title": "Valor do saque",
+        "flow_stage": "wallet_pix",
+        "api_calls": [
+          "POST /withdraw",
+          "GET /unit-auth?slug={param}"
+        ]
+      },
+      {
+        "route": "/sonhos",
+        "component_name": "UQ",
+        "title": "/sonhos",
+        "flow_stage": "utilities_info",
+        "api_calls": []
+      },
+      {
+        "route": "/tabela-bichos",
+        "component_name": "EM",
+        "title": "/tabela-bichos",
+        "flow_stage": "utilities_info",
+        "api_calls": []
+      }
+    ]
+  },
+  "har_analysis": {
+    "har_file": "megabixo.har",
+    "total_entries": 120,
+    "json_responses": 21,
+    "origins": {
+      "https://api.patrotech.net": 21,
+      "https://app.mega-bixo.com": 62,
+      "https://s3.sa-east-1.amazonaws.com": 12,
+      "https://script.hotjar.com": 6,
+      "https://static.hotjar.com": 6,
+      "https://www.google-analytics.com": 7,
+      "https://www.googletagmanager.com": 6
+    },
+    "api_surface_groups": [
+      {
+        "method": "GET",
+        "origin": "https://api.patrotech.net",
+        "path_template": "/api/v1/app/collector-data/8nx96uHm/base/megabixo",
+        "query_parameter_names": [],
+        "statuses": [
+          200
+        ],
+        "content_types": [
+          "application/json; charset=utf-8"
+        ],
+        "ordinals": [
+          9,
+          10,
+          25,
+          26,
+          61,
+          90,
+          102,
+          103
+        ],
+        "response_sample": {
+          "whatsapp": "(51) 9 8107-0610",
+          "fullName": "PROMOTORA MARIANE",
+          "fbPixel": null,
+          "gtmId": null
+        }
+      },
+      {
+        "method": "GET",
+        "origin": "https://api.patrotech.net",
+        "path_template": "/api/v1/app/base/domain/app.mega-bixo.com",
+        "query_parameter_names": [],
+        "statuses": [
+          404
+        ],
+        "content_types": [
+          "application/json; charset=utf-8"
+        ],
+        "ordinals": [
+          11,
+          27,
+          60,
+          89,
+          104,
+          116
+        ],
+        "response_sample": {
+          "message": "Base não encontrada."
+        }
+      },
+      {
+        "method": "GET",
+        "origin": "https://api.patrotech.net",
+        "path_template": "/api/v1/app/base/domain/mega-bixo.com",
+        "query_parameter_names": [],
+        "statuses": [
+          200
+        ],
+        "content_types": [
+          "application/json; charset=utf-8"
+        ],
+        "ordinals": [
+          12,
+          28,
+          62,
+          91,
+          105,
+          117
+        ],
+        "response_sample": {
+          "allow_cassino": 0,
+          "backgroundColor": "#000000",
+          "backgroundColorHome": "#000000",
+          "banner": null,
+          "bonus_roulette": 1,
+          "cashout_tax": 0,
+          "domain": "mega-bixo.com",
+          "enable_cashout_tax": 1,
+          "enable_cassino": 1,
+          "enable_cassino_bonus": 0,
+          "enable_double_gift": 1,
+          "enable_farm": 1,
+          "enable_farm_bonus": 0,
+          "enable_gift_bonus": 1,
+          "enable_gift_ten": 1,
+          "enable_jb_bonus": 1,
+          "enable_raffle": 1,
+          "enable_raffle_bonus": 1,
+          "enable_regularizacao_app": 0,
+          "enable_roulette": 1,
+          "enable_showball": 1,
+          "enable_showball_bonus": 1,
+          "enable_sportsbook": 0,
+          "fontColor": "#ffffff",
+          "fontColorHome": "#FFFFFF",
+          "guarantee_seal": 0,
+          "highlightColor": "#c9a058",
+          "idBase": 8,
+          "integration_xsa": null,
+          "limit_qtd_withdraw_daily": 20,
+          "limit_withdraw_daily": 20000,
+          "limit_withdraw_max": 5000,
+          "limit_withdraw_min": 20,
+          "link_cassino": "",
+          "link_cassino2": "",
+          "link_community": null,
+          "link_support": "https://wa.me/5551981070610?utm_source=chatgpt.com",
+          "link_whatsapp": null,
+          "link_youtube": "",
+          "logo": "https://s3.sa-east-1.amazonaws.com/zoo-uploads/megabixo-JaZEkQeuvAnLxofe.webp",
+          "logo_cassino": "https://barao-assets.s3.sa-east-1.amazonaws.com/bases/logos/megabixo_cassino.webp",
+          "logo_cassino2": "https://barao-assets.s3.sa-east-1.amazonaws.com/app/assets/images/jogo-de-ouro-verde.webp",
+          "logo_pule": "https://s3.sa-east-1.amazonaws.com/zoo-uploads/megabixo-GKqf04QvLjjMXEk6.webp",
+          "minimal_gift": 5,
+          "network_friends": 2,
+          "slug": "megabixo",
+          "title": "MEGABIXO",
+          "disabledModalities": [],
+          "disabledColocations": [
+            {
+              "categoryTitle": "DEZENA",
+              "modalityCode": "D",
+              "colocacoes": [
+                "7/10 PRÊMIO",
+                "4/7 PRÊMIO",
+                "2/6 PRÊMIO",
+                "1/7 PRÊMIO",
+                "2/8 PRÊMIO",
+                "1/3 PRÊMIO",
+                "1/2 PRÊMIO",
+                "8/9 PRÊMIO",
+                "1/9 PRÊMIO",
+                "1/6 PRÊMIO",
+                "3/7 PRÊMIO",
+                "6/8 PRÊMIO",
+                "2/5 PRÊMIO",
+                "8/10 PRÊMIO",
+                "1/8 PRÊMIO",
+                "2/9 PRÊMIO",
+                "5/7 PRÊMIO",
+                "5/10 PRÊMIO",
+                "1/4 PRÊMIO",
+                "9/10 PRÊMIO",
+                "5/9 PRÊMIO",
+                "7/8 PRÊMIO",
+                "4/6 PRÊMIO",
+                "6/7 PRÊMIO",
+                "4/9 PRÊMIO",
+                "2/10 PRÊMIO",
+                "3/5 PRÊMIO",
+                "4/5 PRÊMIO",
+                "2/7 PRÊMIO",
+                "2/3 PRÊMIO",
+                "3/8 PRÊMIO",
+                "5/8 PRÊMIO",
+                "3/10 PRÊMIO",
+                "3/6 PRÊMIO",
+                "3/9 PRÊMIO",
+                "4/10 PRÊMIO",
+                "4/8 PRÊMIO",
+                "6/9 PRÊMIO",
+                "7/9 PRÊMIO",
+                "3/4 PRÊMIO",
+                "5/6 PRÊMIO",
+                "2/4 PRÊMIO"
+              ]
+            },
+            {
+              "categoryTitle": "CENTENA",
+              "modalityCode": "CINV",
+              "colocacoes": [
+                "9/10 PRÊMIO",
+                "5/7 PRÊMIO",
+                "4/10 PRÊMIO",
+                "3/9 PRÊMIO",
+                "1/4 PRÊMIO",
+                "7/9 PRÊMIO",
+                "4/9 PRÊMIO",
+                "2/5 PRÊMIO",
+                "5/10 PRÊMIO",
+                "6/7 PRÊMIO",
+                "2/9 PRÊMIO",
+                "3/5 PRÊMIO",
+                "5/6 PRÊMIO",
+                "2/8 PRÊMIO",
+                "5/8 PRÊMIO",
+                "2/3 PRÊMIO",
+                "4/8 PRÊMIO",
+                "2/6 PRÊMIO",
+                "4/6 PRÊMIO",
+                "3/6 PRÊMIO",
+                "2/7 PRÊMIO",
+                "8/9 PRÊMIO",
+                "1/2 PRÊMIO",
+                "1/8 PRÊMIO",
+                "7/8 PRÊMIO",
+                "7/10 PRÊMIO",
+                "8/10 PRÊMIO",
+                "3/7 PRÊMIO",
+                "5/9 PRÊMIO",
+                "1/3 PRÊMIO",
+                "1/9 PRÊMIO",
+                "6/9 PRÊMIO",
+                "4/5 PRÊMIO",
+                "4/7 PRÊMIO",
+                "1/7 PRÊMIO",
+                "3/8 PRÊMIO",
+                "3/10 PRÊMIO",
+                "2/10 PRÊMIO",
+                "2/4 PRÊMIO",
+                "6/8 PRÊMIO",
+                "1/6 PRÊMIO",
+                "3/4 PRÊMIO"
+              ]
+            },
+            {
+              "categoryTitle": "UNIDADE",
+              "modalityCode": "U",
+              "colocacoes": [
+                "3/8 PRÊMIO",
+                "7/10 PRÊMIO",
+                "5/10 PRÊMIO",
+                "2/7 PRÊMIO",
+                "2/5 PRÊMIO",
+                "1/7 PRÊMIO",
+                "2/9 PRÊMIO",
+                "2/6 PRÊMIO",
+                "3/10 PRÊMIO",
+                "3/9 PRÊMIO",
+                "7/9 PRÊMIO",
+                "1/2 PRÊMIO",
+                "4/10 PRÊMIO",
+                "6/8 PRÊMIO",
+                "3/7 PRÊMIO",
+                "3/4 PRÊMIO",
+                "8/10 PRÊMIO",
+                "6/7 PRÊMIO",
+                "2/4 PRÊMIO",
+                "1/8 PRÊMIO",
+                "7/8 PRÊMIO",
+                "4/8 PRÊMIO",
+                "5/6 PRÊMIO",
+                "9/10 PRÊMIO",
+                "5/7 PRÊMIO",
+                "1/6 PRÊMIO",
+                "4/9 PRÊMIO",
+                "1/3 PRÊMIO",
+                "5/9 PRÊMIO",
+                "2/8 PRÊMIO",
+                "3/5 PRÊMIO",
+                "4/7 PRÊMIO",
+                "4/5 PRÊMIO",
+                "4/6 PRÊMIO",
+                "5/8 PRÊMIO",
+                "1/4 PRÊMIO",
+                "3/6 PRÊMIO",
+                "6/9 PRÊMIO",
+                "8/9 PRÊMIO",
+                "2/3 PRÊMIO",
+                "2/10 PRÊMIO",
+                "1/9 PRÊMIO"
+              ]
+            },
+            {
+              "categoryTitle": "GRUPO",
+              "modalityCode": "G",
+              "colocacoes": [
+                "1/4 PRÊMIO",
+                "2/8 PRÊMIO",
+                "3/4 PRÊMIO",
+                "5/6 PRÊMIO",
+                "3/6 PRÊMIO",
+                "3/5 PRÊMIO",
+                "2/3 PRÊMIO",
+                "1/6 PRÊMIO",
+                "8/9 PRÊMIO",
+                "8/10 PRÊMIO",
+                "5/10 PRÊMIO",
+                "5/7 PRÊMIO",
+                "7/10 PRÊMIO",
+                "7/8 PRÊMIO",
+                "6/7 PRÊMIO",
+                "5/9 PRÊMIO",
+                "1/2 PRÊMIO",
+                "4/6 PRÊMIO",
+                "4/5 PRÊMIO",
+                "6/8 PRÊMIO",
+                "4/8 PRÊMIO",
+                "5/8 PRÊMIO",
+                "2/5 PRÊMIO",
+                "2/4 PRÊMIO",
+                "1/7 PRÊMIO",
+                "1/9 PRÊMIO",
+                "2/9 PRÊMIO",
+                "7/9 PRÊMIO",
+                "2/7 PRÊMIO",
+                "3/9 PRÊMIO",
+                "2/10 PRÊMIO",
+                "9/10 PRÊMIO",
+                "6/9 PRÊMIO",
+                "4/10 PRÊMIO",
+                "4/9 PRÊMIO",
+                "1/3 PRÊMIO",
+                "3/7 PRÊMIO",
+                "3/10 PRÊMIO",
+                "2/6 PRÊMIO",
+                "3/8 PRÊMIO",
+                "1/8 PRÊMIO",
+                "4/7 PRÊMIO"
+              ]
+            }
+          ],
+          "modalities": [
+            {
+              "title": "CENTENA",
+              "modalities": [
+                {
+                  "code": "C",
+                  "modalidade": "CENTENA",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "CINV",
+                  "modalidade": "CENTENA INV",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "C3X",
+                  "modalidade": "CENTENA 3X",
+                  "colocacoes": []
+                },
+                {
+                  "code": "CINVE",
+                  "modalidade": "CENTENA INV ESQ",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "CE",
+                  "modalidade": "CENTENA ESQUERDA",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "MILHAR",
+              "modalities": [
+                {
+                  "code": "M",
+                  "modalidade": "MILHAR",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "MC",
+                  "modalidade": "MILHAR E CT",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "MINV",
+                  "modalidade": "MILHAR INV",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "UNIDADE",
+              "modalities": [
+                {
+                  "code": "U",
+                  "modalidade": "UNIDADE",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "DEZENA",
+              "modalities": [
+                {
+                  "code": "D",
+                  "modalidade": "DEZENA",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DE",
+                  "modalidade": "DEZENA ESQ",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DM",
+                  "modalidade": "DEZENA MEIO",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "DUQUE DEZ",
+              "modalities": [
+                {
+                  "code": "DD",
+                  "modalidade": "DUQUE DEZ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO",
+                    "6/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DDE",
+                  "modalidade": "DUQUE DEZ ESQ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO",
+                    "6/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DDM",
+                  "modalidade": "DUQUE DEZ MEIO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO",
+                    "6/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TERNO DEZ SECO",
+              "modalities": [
+                {
+                  "code": "TDS",
+                  "modalidade": "TERNO DEZ SECO",
+                  "colocacoes": [
+                    "1/3 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TDSE",
+                  "modalidade": "TERNO DEZ SECO ESQ",
+                  "colocacoes": [
+                    "1/3 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TDSM",
+                  "modalidade": "TERNO DEZ SECO MEIO",
+                  "colocacoes": [
+                    "1/3 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TERNO DEZ",
+              "modalities": [
+                {
+                  "code": "TD",
+                  "modalidade": "TERNO DEZ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TDE",
+                  "modalidade": "TERNO DEZ ESQ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TDM",
+                  "modalidade": "TERNO DEZ MEIO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "GRUPO",
+              "modalities": [
+                {
+                  "code": "G",
+                  "modalidade": "GRUPO",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "GE",
+                  "modalidade": "GRUPO ESQ",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "GM",
+                  "modalidade": "GRUPO MEIO",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "DUQUE GP",
+              "modalities": [
+                {
+                  "code": "DG",
+                  "modalidade": "DUQUE GP",
+                  "colocacoes": [
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "4/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DGE",
+                  "modalidade": "DUQUE GP ESQ",
+                  "colocacoes": [
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "4/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DGM",
+                  "modalidade": "DUQUE GP MEIO",
+                  "colocacoes": [
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "4/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TERNO GP",
+              "modalities": [
+                {
+                  "code": "TG",
+                  "modalidade": "TERNO GP",
+                  "colocacoes": [
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TGE",
+                  "modalidade": "TERNO GP ESQ",
+                  "colocacoes": [
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TGM",
+                  "modalidade": "TERNO GP MEIO",
+                  "colocacoes": [
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "QUADRA GP",
+              "modalities": [
+                {
+                  "code": "QAG",
+                  "modalidade": "QUADRA GP",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "QAGE",
+                  "modalidade": "QUADRA GP ESQ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "QAGM",
+                  "modalidade": "QUADRA GP MEIO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "QUINA GP 8/5",
+              "modalities": [
+                {
+                  "code": "QIG",
+                  "modalidade": "QUINA GP 8/5",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "QIGE",
+                  "modalidade": "QUINA GP 8/5 ESQ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "QIGM",
+                  "modalidade": "QUINA GP 8/5 MEIO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SENA GP 10/6",
+              "modalities": [
+                {
+                  "code": "SG",
+                  "modalidade": "SENA GP 10/6",
+                  "colocacoes": [
+                    "1/6 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "SGE",
+                  "modalidade": "SENA GP 10/6 ESQ",
+                  "colocacoes": [
+                    "1/6 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "SGM",
+                  "modalidade": "SENA GP 10/6 MEIO",
+                  "colocacoes": [
+                    "1/6 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "PASSE VAI",
+              "modalities": [
+                {
+                  "code": "PV",
+                  "modalidade": "PASSE VAI",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "PVV",
+                  "modalidade": "PASSE VAI VEM",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "PALPITAO",
+              "modalities": [
+                {
+                  "code": "PP",
+                  "modalidade": "PALPITAO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "method": "GET",
+        "origin": "https://api.patrotech.net",
+        "path_template": "/api/v1/app/base/slug/megabixo",
+        "query_parameter_names": [],
+        "statuses": [
+          200
+        ],
+        "content_types": [
+          "application/json; charset=utf-8"
+        ],
+        "ordinals": [
+          42
+        ],
+        "response_sample": {
+          "allow_cassino": 0,
+          "backgroundColor": "#000000",
+          "backgroundColorHome": "#000000",
+          "banner": null,
+          "bonus_roulette": 1,
+          "cashout_tax": 0,
+          "domain": "mega-bixo.com",
+          "enable_cashout_tax": 1,
+          "enable_cassino": 1,
+          "enable_cassino_bonus": 0,
+          "enable_double_gift": 1,
+          "enable_farm": 1,
+          "enable_farm_bonus": 0,
+          "enable_gift_bonus": 1,
+          "enable_gift_ten": 1,
+          "enable_jb_bonus": 1,
+          "enable_raffle": 1,
+          "enable_raffle_bonus": 1,
+          "enable_regularizacao_app": 0,
+          "enable_roulette": 1,
+          "enable_showball": 1,
+          "enable_showball_bonus": 1,
+          "enable_sportsbook": 0,
+          "fontColor": "#ffffff",
+          "fontColorHome": "#FFFFFF",
+          "guarantee_seal": 0,
+          "highlightColor": "#c9a058",
+          "idBase": 8,
+          "integration_xsa": null,
+          "limit_qtd_withdraw_daily": 20,
+          "limit_withdraw_daily": 20000,
+          "limit_withdraw_max": 5000,
+          "limit_withdraw_min": 20,
+          "link_cassino": "",
+          "link_cassino2": "",
+          "link_community": null,
+          "link_support": "https://wa.me/5551981070610?utm_source=chatgpt.com",
+          "link_whatsapp": null,
+          "link_youtube": "",
+          "logo": "https://s3.sa-east-1.amazonaws.com/zoo-uploads/megabixo-JaZEkQeuvAnLxofe.webp",
+          "logo_cassino": "https://barao-assets.s3.sa-east-1.amazonaws.com/bases/logos/megabixo_cassino.webp",
+          "logo_cassino2": "https://barao-assets.s3.sa-east-1.amazonaws.com/app/assets/images/jogo-de-ouro-verde.webp",
+          "logo_pule": "https://s3.sa-east-1.amazonaws.com/zoo-uploads/megabixo-GKqf04QvLjjMXEk6.webp",
+          "minimal_gift": 5,
+          "network_friends": 2,
+          "slug": "megabixo",
+          "title": "MEGABIXO",
+          "disabledModalities": [],
+          "disabledColocations": [
+            {
+              "categoryTitle": "DEZENA",
+              "modalityCode": "D",
+              "colocacoes": [
+                "7/10 PRÊMIO",
+                "4/7 PRÊMIO",
+                "2/6 PRÊMIO",
+                "1/7 PRÊMIO",
+                "2/8 PRÊMIO",
+                "1/3 PRÊMIO",
+                "1/2 PRÊMIO",
+                "8/9 PRÊMIO",
+                "1/9 PRÊMIO",
+                "1/6 PRÊMIO",
+                "3/7 PRÊMIO",
+                "6/8 PRÊMIO",
+                "2/5 PRÊMIO",
+                "8/10 PRÊMIO",
+                "1/8 PRÊMIO",
+                "2/9 PRÊMIO",
+                "5/7 PRÊMIO",
+                "5/10 PRÊMIO",
+                "1/4 PRÊMIO",
+                "9/10 PRÊMIO",
+                "5/9 PRÊMIO",
+                "7/8 PRÊMIO",
+                "4/6 PRÊMIO",
+                "6/7 PRÊMIO",
+                "4/9 PRÊMIO",
+                "2/10 PRÊMIO",
+                "3/5 PRÊMIO",
+                "4/5 PRÊMIO",
+                "2/7 PRÊMIO",
+                "2/3 PRÊMIO",
+                "3/8 PRÊMIO",
+                "5/8 PRÊMIO",
+                "3/10 PRÊMIO",
+                "3/6 PRÊMIO",
+                "3/9 PRÊMIO",
+                "4/10 PRÊMIO",
+                "4/8 PRÊMIO",
+                "6/9 PRÊMIO",
+                "7/9 PRÊMIO",
+                "3/4 PRÊMIO",
+                "5/6 PRÊMIO",
+                "2/4 PRÊMIO"
+              ]
+            },
+            {
+              "categoryTitle": "CENTENA",
+              "modalityCode": "CINV",
+              "colocacoes": [
+                "9/10 PRÊMIO",
+                "5/7 PRÊMIO",
+                "4/10 PRÊMIO",
+                "3/9 PRÊMIO",
+                "1/4 PRÊMIO",
+                "7/9 PRÊMIO",
+                "4/9 PRÊMIO",
+                "2/5 PRÊMIO",
+                "5/10 PRÊMIO",
+                "6/7 PRÊMIO",
+                "2/9 PRÊMIO",
+                "3/5 PRÊMIO",
+                "5/6 PRÊMIO",
+                "2/8 PRÊMIO",
+                "5/8 PRÊMIO",
+                "2/3 PRÊMIO",
+                "4/8 PRÊMIO",
+                "2/6 PRÊMIO",
+                "4/6 PRÊMIO",
+                "3/6 PRÊMIO",
+                "2/7 PRÊMIO",
+                "8/9 PRÊMIO",
+                "1/2 PRÊMIO",
+                "1/8 PRÊMIO",
+                "7/8 PRÊMIO",
+                "7/10 PRÊMIO",
+                "8/10 PRÊMIO",
+                "3/7 PRÊMIO",
+                "5/9 PRÊMIO",
+                "1/3 PRÊMIO",
+                "1/9 PRÊMIO",
+                "6/9 PRÊMIO",
+                "4/5 PRÊMIO",
+                "4/7 PRÊMIO",
+                "1/7 PRÊMIO",
+                "3/8 PRÊMIO",
+                "3/10 PRÊMIO",
+                "2/10 PRÊMIO",
+                "2/4 PRÊMIO",
+                "6/8 PRÊMIO",
+                "1/6 PRÊMIO",
+                "3/4 PRÊMIO"
+              ]
+            },
+            {
+              "categoryTitle": "UNIDADE",
+              "modalityCode": "U",
+              "colocacoes": [
+                "3/8 PRÊMIO",
+                "7/10 PRÊMIO",
+                "5/10 PRÊMIO",
+                "2/7 PRÊMIO",
+                "2/5 PRÊMIO",
+                "1/7 PRÊMIO",
+                "2/9 PRÊMIO",
+                "2/6 PRÊMIO",
+                "3/10 PRÊMIO",
+                "3/9 PRÊMIO",
+                "7/9 PRÊMIO",
+                "1/2 PRÊMIO",
+                "4/10 PRÊMIO",
+                "6/8 PRÊMIO",
+                "3/7 PRÊMIO",
+                "3/4 PRÊMIO",
+                "8/10 PRÊMIO",
+                "6/7 PRÊMIO",
+                "2/4 PRÊMIO",
+                "1/8 PRÊMIO",
+                "7/8 PRÊMIO",
+                "4/8 PRÊMIO",
+                "5/6 PRÊMIO",
+                "9/10 PRÊMIO",
+                "5/7 PRÊMIO",
+                "1/6 PRÊMIO",
+                "4/9 PRÊMIO",
+                "1/3 PRÊMIO",
+                "5/9 PRÊMIO",
+                "2/8 PRÊMIO",
+                "3/5 PRÊMIO",
+                "4/7 PRÊMIO",
+                "4/5 PRÊMIO",
+                "4/6 PRÊMIO",
+                "5/8 PRÊMIO",
+                "1/4 PRÊMIO",
+                "3/6 PRÊMIO",
+                "6/9 PRÊMIO",
+                "8/9 PRÊMIO",
+                "2/3 PRÊMIO",
+                "2/10 PRÊMIO",
+                "1/9 PRÊMIO"
+              ]
+            },
+            {
+              "categoryTitle": "GRUPO",
+              "modalityCode": "G",
+              "colocacoes": [
+                "1/4 PRÊMIO",
+                "2/8 PRÊMIO",
+                "3/4 PRÊMIO",
+                "5/6 PRÊMIO",
+                "3/6 PRÊMIO",
+                "3/5 PRÊMIO",
+                "2/3 PRÊMIO",
+                "1/6 PRÊMIO",
+                "8/9 PRÊMIO",
+                "8/10 PRÊMIO",
+                "5/10 PRÊMIO",
+                "5/7 PRÊMIO",
+                "7/10 PRÊMIO",
+                "7/8 PRÊMIO",
+                "6/7 PRÊMIO",
+                "5/9 PRÊMIO",
+                "1/2 PRÊMIO",
+                "4/6 PRÊMIO",
+                "4/5 PRÊMIO",
+                "6/8 PRÊMIO",
+                "4/8 PRÊMIO",
+                "5/8 PRÊMIO",
+                "2/5 PRÊMIO",
+                "2/4 PRÊMIO",
+                "1/7 PRÊMIO",
+                "1/9 PRÊMIO",
+                "2/9 PRÊMIO",
+                "7/9 PRÊMIO",
+                "2/7 PRÊMIO",
+                "3/9 PRÊMIO",
+                "2/10 PRÊMIO",
+                "9/10 PRÊMIO",
+                "6/9 PRÊMIO",
+                "4/10 PRÊMIO",
+                "4/9 PRÊMIO",
+                "1/3 PRÊMIO",
+                "3/7 PRÊMIO",
+                "3/10 PRÊMIO",
+                "2/6 PRÊMIO",
+                "3/8 PRÊMIO",
+                "1/8 PRÊMIO",
+                "4/7 PRÊMIO"
+              ]
+            }
+          ],
+          "modalities": [
+            {
+              "title": "CENTENA",
+              "modalities": [
+                {
+                  "code": "C",
+                  "modalidade": "CENTENA",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "CINV",
+                  "modalidade": "CENTENA INV",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "C3X",
+                  "modalidade": "CENTENA 3X",
+                  "colocacoes": []
+                },
+                {
+                  "code": "CINVE",
+                  "modalidade": "CENTENA INV ESQ",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "CE",
+                  "modalidade": "CENTENA ESQUERDA",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "MILHAR",
+              "modalities": [
+                {
+                  "code": "M",
+                  "modalidade": "MILHAR",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "MC",
+                  "modalidade": "MILHAR E CT",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "MINV",
+                  "modalidade": "MILHAR INV",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "UNIDADE",
+              "modalities": [
+                {
+                  "code": "U",
+                  "modalidade": "UNIDADE",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "DEZENA",
+              "modalities": [
+                {
+                  "code": "D",
+                  "modalidade": "DEZENA",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DE",
+                  "modalidade": "DEZENA ESQ",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DM",
+                  "modalidade": "DEZENA MEIO",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "DUQUE DEZ",
+              "modalities": [
+                {
+                  "code": "DD",
+                  "modalidade": "DUQUE DEZ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO",
+                    "6/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DDE",
+                  "modalidade": "DUQUE DEZ ESQ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO",
+                    "6/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DDM",
+                  "modalidade": "DUQUE DEZ MEIO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO",
+                    "6/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TERNO DEZ SECO",
+              "modalities": [
+                {
+                  "code": "TDS",
+                  "modalidade": "TERNO DEZ SECO",
+                  "colocacoes": [
+                    "1/3 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TDSE",
+                  "modalidade": "TERNO DEZ SECO ESQ",
+                  "colocacoes": [
+                    "1/3 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TDSM",
+                  "modalidade": "TERNO DEZ SECO MEIO",
+                  "colocacoes": [
+                    "1/3 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TERNO DEZ",
+              "modalities": [
+                {
+                  "code": "TD",
+                  "modalidade": "TERNO DEZ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TDE",
+                  "modalidade": "TERNO DEZ ESQ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TDM",
+                  "modalidade": "TERNO DEZ MEIO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "GRUPO",
+              "modalities": [
+                {
+                  "code": "G",
+                  "modalidade": "GRUPO",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "GE",
+                  "modalidade": "GRUPO ESQ",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "GM",
+                  "modalidade": "GRUPO MEIO",
+                  "colocacoes": [
+                    "1 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "1/10 PRÊMIO",
+                    "1 E 1/5 PRÊMIO",
+                    "2 PRÊMIO",
+                    "3 PRÊMIO",
+                    "4 PRÊMIO",
+                    "5 PRÊMIO",
+                    "6 PRÊMIO",
+                    "7 PRÊMIO",
+                    "8 PRÊMIO",
+                    "9 PRÊMIO",
+                    "10 PRÊMIO",
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/6 PRÊMIO",
+                    "1/7 PRÊMIO",
+                    "1/8 PRÊMIO",
+                    "1/9 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "2/6 PRÊMIO",
+                    "2/7 PRÊMIO",
+                    "2/8 PRÊMIO",
+                    "2/9 PRÊMIO",
+                    "2/10 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "3/6 PRÊMIO",
+                    "3/7 PRÊMIO",
+                    "3/8 PRÊMIO",
+                    "3/9 PRÊMIO",
+                    "3/10 PRÊMIO",
+                    "4/5 PRÊMIO",
+                    "4/6 PRÊMIO",
+                    "4/7 PRÊMIO",
+                    "4/8 PRÊMIO",
+                    "4/9 PRÊMIO",
+                    "4/10 PRÊMIO",
+                    "5/6 PRÊMIO",
+                    "5/7 PRÊMIO",
+                    "5/8 PRÊMIO",
+                    "5/9 PRÊMIO",
+                    "5/10 PRÊMIO",
+                    "6/7 PRÊMIO",
+                    "6/8 PRÊMIO",
+                    "6/9 PRÊMIO",
+                    "6/10 PRÊMIO",
+                    "7/8 PRÊMIO",
+                    "7/9 PRÊMIO",
+                    "7/10 PRÊMIO",
+                    "8/9 PRÊMIO",
+                    "8/10 PRÊMIO",
+                    "9/10 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "DUQUE GP",
+              "modalities": [
+                {
+                  "code": "DG",
+                  "modalidade": "DUQUE GP",
+                  "colocacoes": [
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "4/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DGE",
+                  "modalidade": "DUQUE GP ESQ",
+                  "colocacoes": [
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "4/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "DGM",
+                  "modalidade": "DUQUE GP MEIO",
+                  "colocacoes": [
+                    "1/2 PRÊMIO",
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/3 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/4 PRÊMIO",
+                    "3/5 PRÊMIO",
+                    "4/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TERNO GP",
+              "modalities": [
+                {
+                  "code": "TG",
+                  "modalidade": "TERNO GP",
+                  "colocacoes": [
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TGE",
+                  "modalidade": "TERNO GP ESQ",
+                  "colocacoes": [
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "TGM",
+                  "modalidade": "TERNO GP MEIO",
+                  "colocacoes": [
+                    "1/3 PRÊMIO",
+                    "1/4 PRÊMIO",
+                    "1/5 PRÊMIO",
+                    "2/4 PRÊMIO",
+                    "2/5 PRÊMIO",
+                    "3/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "QUADRA GP",
+              "modalities": [
+                {
+                  "code": "QAG",
+                  "modalidade": "QUADRA GP",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "QAGE",
+                  "modalidade": "QUADRA GP ESQ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "QAGM",
+                  "modalidade": "QUADRA GP MEIO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "QUINA GP 8/5",
+              "modalities": [
+                {
+                  "code": "QIG",
+                  "modalidade": "QUINA GP 8/5",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "QIGE",
+                  "modalidade": "QUINA GP 8/5 ESQ",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "QIGM",
+                  "modalidade": "QUINA GP 8/5 MEIO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SENA GP 10/6",
+              "modalities": [
+                {
+                  "code": "SG",
+                  "modalidade": "SENA GP 10/6",
+                  "colocacoes": [
+                    "1/6 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "SGE",
+                  "modalidade": "SENA GP 10/6 ESQ",
+                  "colocacoes": [
+                    "1/6 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "SGM",
+                  "modalidade": "SENA GP 10/6 MEIO",
+                  "colocacoes": [
+                    "1/6 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "PASSE VAI",
+              "modalities": [
+                {
+                  "code": "PV",
+                  "modalidade": "PASSE VAI",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                },
+                {
+                  "code": "PVV",
+                  "modalidade": "PASSE VAI VEM",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "PALPITAO",
+              "modalities": [
+                {
+                  "code": "PP",
+                  "modalidade": "PALPITAO",
+                  "colocacoes": [
+                    "1/5 PRÊMIO"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

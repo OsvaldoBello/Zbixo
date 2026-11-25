@@ -1,0 +1,30 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/",
+  "pathname": "/",
+  "headings": [],
+  "buttons": [
+    "CHAMAR PROMOTOR AGORA",
+    "Esqueceu sua senha?",
+    "ENTRAR",
+    "CADASTRE-SE"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": "CPF ou CNPJ"
+    },
+    {
+      "tag": "input",
+      "type": "password",
+      "name": null,
+      "placeholder": "Senha"
+    }
+  ],
+  "text_sample": "CHAMAR PROMOTOR AGORA\n\nEsqueceu sua senha?\n\nENTRAR\nPrimeiro acesso?\nCADASTRE-SE",
+  "html_length": 15687,
+  "requested_route": "/",
+  "captured_at": "2026-11-17T12:47:05.718238+00:00"
+}

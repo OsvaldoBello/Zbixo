@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-11-17T12:47:13.054941+00:00",
+  "method": "POST",
+  "url": "https://api.patrotech.net/api/v1/app/scratch/player",
+  "path": "/api/v1/app/scratch/player",
+  "query_params": {},
+  "request_post_data": {},
+  "status": 401,
+  "response": ""
+}

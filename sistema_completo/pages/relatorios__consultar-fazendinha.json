@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/relatorios/consultar-fazendinha",
+  "pathname": "/relatorios/consultar-fazendinha",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "CONSULTAR FAZENDINHA\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\n17/11/2026\n16/11/2026\n15/11/2026\n14/11/2026\n13/11/2026\n12/11/2026\n11/11/2026",
+  "html_length": 18471,
+  "requested_route": "/relatorios/consultar-fazendinha",
+  "captured_at": "2026-11-17T13:33:26.247126+00:00"
+}

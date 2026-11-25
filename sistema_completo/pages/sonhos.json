@@ -1,0 +1,23 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/sonhos",
+  "pathname": "/sonhos",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": null
+    }
+  ],
+  "text_sample": "MEGABIXO\n\nPIX\n\nHoje sonhei com...",
+  "html_length": 15215,
+  "requested_route": "/sonhos",
+  "captured_at": "2026-11-17T13:32:51.950563+00:00"
+}

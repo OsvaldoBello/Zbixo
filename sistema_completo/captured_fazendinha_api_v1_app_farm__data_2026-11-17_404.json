@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-11-17T13:33:56.163817+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/farm?data=2026-11-17",
+  "path": "/api/v1/app/farm",
+  "query_params": {
+    "data": "2026-11-17"
+  },
+  "request_post_data": null,
+  "status": 404,
+  "response": {
+    "message": "Fazendinhas não encontradas."
+  }
+}

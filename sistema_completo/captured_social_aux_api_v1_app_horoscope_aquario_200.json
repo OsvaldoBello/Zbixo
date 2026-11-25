@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.642529+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/aquario",
+  "path": "/api/v1/app/horoscope/aquario",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12657,
+    "sign": "aquario",
+    "description": "Quer tirar um plano do papel com alguém? Marte e Júpiter em conjunção favorecem a iniciativa nas parcerias, mas entusiasmo não substitui conversa. Você pode propor algo sem exigir que a outra pessoa queira tudo igual. Escute o que ela precisa, diga o que importa pra você e combinem um próximo passo possível.",
+    "grupo": "10",
+    "dezena": "37",
+    "centena": "337",
+    "milhar": "4337",
+    "bicho": "Coelho",
+    "createdAt": "2026-11-17 00:01:12",
+    "updatedAt": "2026-11-17 00:01:12"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/megabixo/casino-games",
+  "pathname": "/megabixo/casino-games",
+  "headings": [],
+  "buttons": [
+    "Voltar",
+    "Todos",
+    "Favoritos",
+    "Adicionar aos favoritos",
+    "Carregar mais"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": null,
+      "name": null,
+      "placeholder": "Buscar jogos..."
+    }
+  ],
+  "text_sample": "Cassino\n\nBem-vindo de volta, osvaldo\n\nTodos\nFavoritos\n\nMega Pescaria\n\nPescaria Feliz\n\nBoa Sorte M\n\nRei do Oceano Jackpot\n\nCoelhinho da Sorte\n\nTigrinho\n\nMagnata dos Dinossauros\n\nPescaria Explosiva\n\nFortuna do Dragão\n\nTouro da Sorte\n\nDragãozinho da Sorte\n\nPescaria das Estrelas\n\nLenda Explosiva\n\nMagnata dos Dinossauros II\n\nA Fortuna do Sr. Tesouro\n\nVitórias da Pinhata\n\nAviãozinho\n\nRatinho da Sorte\n\nCobrinha da Sorte\n\nFortuna de Midas\n\nPescaria do Cai Shen\n\nMania do Dinheiro\n\nJoias Astecas Deluxe\n\nPergaminho Mágico\n\nCarregar mais",
+  "html_length": 40675,
+  "requested_route": "/megabixo/casino-games",
+  "captured_at": "2026-11-17T13:32:34.177370+00:00"
+}

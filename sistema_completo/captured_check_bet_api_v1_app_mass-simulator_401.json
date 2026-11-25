@@ -1,0 +1,22 @@
+{
+  "captured_at": "2026-11-17T12:47:12.946105+00:00",
+  "method": "POST",
+  "url": "https://api.patrotech.net/api/v1/app/mass-simulator",
+  "path": "/api/v1/app/mass-simulator",
+  "query_params": {},
+  "request_post_data": {
+    "items": [
+      {
+        "id": "sim-1",
+        "amount": 1,
+        "name": "MILHAR",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "1234"
+        ]
+      }
+    ]
+  },
+  "status": 401,
+  "response": ""
+}

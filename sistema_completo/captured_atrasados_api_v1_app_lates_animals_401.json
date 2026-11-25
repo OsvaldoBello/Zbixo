@@ -1,0 +1,13 @@
+{
+  "captured_at": "2026-11-17T12:47:13.020003+00:00",
+  "method": "POST",
+  "url": "https://api.patrotech.net/api/v1/app/lates/animals",
+  "path": "/api/v1/app/lates/animals",
+  "query_params": {},
+  "request_post_data": {
+    "idLottery": 1,
+    "colocation": 1
+  },
+  "status": 401,
+  "response": ""
+}

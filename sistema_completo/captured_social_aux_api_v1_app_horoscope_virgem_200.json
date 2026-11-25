@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.407642+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/virgem",
+  "path": "/api/v1/app/horoscope/virgem",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12654,
+    "sign": "virgem",
+    "description": "Depois das tarefas, sobra espaço pra ouvir alguém de verdade? Com a Lua entrando em Peixes no início da noite, as parcerias ganham destaque. Você não precisa dar conta de tudo antes de se aproximar, porque presença não exige perfeição. Enxugue uma tarefa e abra espaço pra uma conversa, sem esquecer do seu descanso.",
+    "grupo": "13",
+    "dezena": "50",
+    "centena": "350",
+    "milhar": "3350",
+    "bicho": "Galo",
+    "createdAt": "2026-11-17 00:00:49",
+    "updatedAt": "2026-11-17 00:00:49"
+  }
+}

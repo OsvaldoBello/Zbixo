@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/jogos/LOTERIAS/select-date",
+  "pathname": "/jogos/LOTERIAS/select-date",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "SELECIONAR DATA\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nLOTERIAS\n\n17\n\nHOJE\n\n18\n\nQUARTA\n\n19\n\nQUINTA\n\n20\n\nSEXTA\n\n21\n\nSÁBADO\n\n22\n\nDOMINGO\n\n23\n\nSEGUNDA",
+  "html_length": 16916,
+  "requested_route": "/jogos/LOTERIAS/select-date",
+  "captured_at": "2026-11-17T13:33:38.266362+00:00"
+}

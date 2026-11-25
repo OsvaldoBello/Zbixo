@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.323413+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/cancer",
+  "path": "/api/v1/app/horoscope/cancer",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12648,
+    "sign": "cancer",
+    "description": "Você tem habilidades que merecem espaço, não uma prova de valor a cada entrega. A conjunção de Marte e Júpiter pode trazer coragem pra usá-las, mas cuidado com assumir demais só pra receber aprovação. Seu valor não depende disso, tá? Escolha uma prioridade e dedique a ela o tempo e os recursos que você tem.",
+    "grupo": "03",
+    "dezena": "11",
+    "centena": "311",
+    "milhar": "8311",
+    "bicho": "Burro",
+    "createdAt": "2026-11-17 00:00:08",
+    "updatedAt": "2026-11-17 00:00:08"
+  }
+}

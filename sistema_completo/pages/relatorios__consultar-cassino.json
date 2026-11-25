@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/relatorios/consultar-cassino",
+  "pathname": "/relatorios/consultar-cassino",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "CONSULTAR CASSINO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\n17/11/2026\n16/11/2026\n15/11/2026\n14/11/2026\n13/11/2026\n12/11/2026\n11/11/2026",
+  "html_length": 18468,
+  "requested_route": "/relatorios/consultar-cassino",
+  "captured_at": "2026-11-17T13:33:32.119742+00:00"
+}

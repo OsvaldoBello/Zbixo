@@ -1,0 +1,1565 @@
+{
+  "harvested_at": "2026-11-17T13:34:08.142455+00:00",
+  "authenticated": true,
+  "total_invoked": 242,
+  "succeeded_2xx": 240,
+  "unauthorized_401": 0,
+  "calls": [
+    {
+      "method": "GET",
+      "path": "/base/domain/mega-bixo.com",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/base/slug/megabixo",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/collector-data/8nx96uHm/base/megabixo",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/unit-auth?slug=megabixo",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/unit/pix",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/unit/email",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/unit/promocoes/ofertas",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/payment-table",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/modalities",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet/LOTERIAS",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet/FEDERAL",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet/QUININHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet/SENINHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet/LOTINHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet/URUGUAIA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/dates/report",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/QUININHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/SENINHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/LOTINHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/LOTERIAS/2026-11-17?category=LOTERIAS",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/LOTERIAS/2026-11-17?category=FEDERAL",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/QUININHA/2026-11-17?category=QUININHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/SENINHA/2026-11-17?category=SENINHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/LOTINHA/2026-11-17?category=LOTINHA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/URUGUAIA/2026-11-17?category=URUGUAIA",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/farms/2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/resultados/LOTERIAS/2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/lates/list",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/aries",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/random-prize",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/recharge/minimum",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/withdraw",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/raffles",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/friends",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/casino/games",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/movimento?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/saldo?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/premiadas?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/showball?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/cassino?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/cassino/totais?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/roletinha?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/raspadinha?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/pules?data=2026-11-17",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "method": "GET",
+      "path": "/farm?data=2026-11-17",
+      "status": 404,
+      "ok": false
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/touro",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/gemeos",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/cancer",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/leao",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/virgem",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/libra",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/escorpiao",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/sagitario",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/capricornio",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/aquario",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/peixes",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/mass-simulator",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/resultados/lotteries?data=2026-11-17",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/lates/animals",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "method": "POST",
+      "path": "/scratch/player",
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "balance_audit": {
+    "before": {
+      "checked_at": "2026-11-17T13:32:11.330409+00:00",
+      "authenticated": true,
+      "balances": [
+        {
+          "account": "JB",
+          "balance": [
+            {
+              "type": "PREMIO",
+              "value": 0,
+              "lastTransactions": []
+            },
+            {
+              "type": "SALDO",
+              "value": 2,
+              "lastTransactions": []
+            },
+            {
+              "type": "BONUS",
+              "value": 0.2,
+              "lastTransactions": []
+            }
+          ]
+        }
+      ],
+      "jb_balance": {
+        "account": "JB",
+        "balance": [
+          {
+            "type": "PREMIO",
+            "value": 0,
+            "lastTransactions": []
+          },
+          {
+            "type": "SALDO",
+            "value": 2,
+            "lastTransactions": []
+          },
+          {
+            "type": "BONUS",
+            "value": 0.2,
+            "lastTransactions": []
+          }
+        ]
+      },
+      "dom_balance_text": [
+        "R$ 2.400,00"
+      ],
+      "unit_auth_status": 200,
+      "user_name": null
+    },
+    "after": {
+      "checked_at": "2026-11-17T13:34:10.373300+00:00",
+      "authenticated": true,
+      "balances": [
+        {
+          "account": "JB",
+          "balance": [
+            {
+              "type": "PREMIO",
+              "value": 0,
+              "lastTransactions": []
+            },
+            {
+              "type": "SALDO",
+              "value": 2,
+              "lastTransactions": []
+            },
+            {
+              "type": "BONUS",
+              "value": 0.2,
+              "lastTransactions": []
+            }
+          ]
+        }
+      ],
+      "jb_balance": {
+        "account": "JB",
+        "balance": [
+          {
+            "type": "PREMIO",
+            "value": 0,
+            "lastTransactions": []
+          },
+          {
+            "type": "SALDO",
+            "value": 2,
+            "lastTransactions": []
+          },
+          {
+            "type": "BONUS",
+            "value": 0.2,
+            "lastTransactions": []
+          }
+        ]
+      },
+      "dom_balance_text": [
+        "R$ 2.400,00"
+      ],
+      "unit_auth_status": 200,
+      "user_name": null
+    }
+  }
+}

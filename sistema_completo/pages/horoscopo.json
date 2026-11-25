@@ -1,0 +1,16 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/horoscopo",
+  "pathname": "/horoscopo",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation"
+  ],
+  "inputs": [],
+  "text_sample": "MEGABIXO\n\nPIX\n\nQual é o seu signo?\n\nÁries\n\nTouro\n\nGêmeos\n\nCâncer\n\nLeão\n\nVirgem\n\nLibra\n\nEscorpião\n\nSagitário\n\nCapricórnio\n\nAquário\n\nPeixes",
+  "html_length": 16812,
+  "requested_route": "/horoscopo",
+  "captured_at": "2026-11-17T13:32:49.806367+00:00"
+}

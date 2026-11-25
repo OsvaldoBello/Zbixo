@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:54.471602+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/aries",
+  "path": "/api/v1/app/horoscope/aries",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12649,
+    "sign": "aries",
+    "description": "Deu vontade de tirar uma ideia do papel? Dê espaço pra ela, mesmo sem aplausos, porque seu valor não depende da reação alheia. Marte junto de Júpiter favorece a expressão criativa, mas aparecer não precisa ser atropelar os limites de ninguém. Comece por uma pequena criação que tenha a sua cara.",
+    "grupo": "10",
+    "dezena": "38",
+    "centena": "338",
+    "milhar": "6338",
+    "bicho": "Coelho",
+    "createdAt": "2026-11-17 00:00:15",
+    "updatedAt": "2026-11-17 00:00:15"
+  }
+}

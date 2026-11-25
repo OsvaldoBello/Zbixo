@@ -1,0 +1,29 @@
+{
+  "captured_at": "2026-11-17T13:33:55.726215+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/relatorios/saldo?data=2026-11-17",
+  "path": "/api/v1/app/relatorios/saldo",
+  "query_params": {
+    "data": "2026-11-17"
+  },
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "fazendinha": 0,
+    "rifinha": 0,
+    "comissao": 0,
+    "vendas": 0,
+    "roleta": 0,
+    "premio_roleta": 0,
+    "scratch": 0,
+    "premio_scratch": 0,
+    "cre_bonus": 0.2,
+    "deb_bonus": 0,
+    "estornos": 0,
+    "mandou": 2,
+    "sacou": 0,
+    "saldo_inicio_dia": 0,
+    "saldo_fim_dia": 2.2,
+    "haver": 2.2
+  }
+}

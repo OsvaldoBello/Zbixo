@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/premiadas",
+  "pathname": "/premiadas",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "PREMIADAS\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nCONSULTAR POR PREMIADAS",
+  "html_length": 16181,
+  "requested_route": "/premiadas",
+  "captured_at": "2026-11-17T13:32:45.644160+00:00"
+}

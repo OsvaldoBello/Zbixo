@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.680938+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/peixes",
+  "path": "/api/v1/app/horoscope/peixes",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12658,
+    "sign": "peixes",
+    "description": "Essa tarefa precisa mesmo ficar só com você? A conjunção de Marte e Júpiter pode animar sua rotina, mas disposição não é tempo sobrando, meu amor. Antes de abraçar mais uma demanda, combine quem faz o quê. Escolha uma prioridade e divida o trabalho, porque ajudar não precisa significar carregar tudo.",
+    "grupo": "04",
+    "dezena": "15",
+    "centena": "315",
+    "milhar": "2315",
+    "bicho": "Borboleta",
+    "createdAt": "2026-11-17 00:01:17",
+    "updatedAt": "2026-11-17 00:01:17"
+  }
+}

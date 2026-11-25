@@ -1,0 +1,181 @@
+{
+  "captured_at": "2026-11-17T10:29:00-03:00",
+  "source": "live_authenticated_chrome_pass1_and_pass2",
+  "safety_audit": {
+    "balance_before_brl": 2.00,
+    "balance_after_brl": 2.00,
+    "amount_spent_brl": 0.00
+  },
+  "live_ui_observations": {
+    "jogos_menu_cards": [
+      { "title": "LOTERIAS", "route": "/jogos/LOTERIAS/select-date" },
+      { "title": "FEDERAL", "route": "/jogos/LOTERIAS/select-date?category=FEDERAL" },
+      { "title": "QUININHA", "route": "/jogos/QUININHA/modalidades" },
+      { "title": "SENINHA", "route": "/jogos/SENINHA/modalidades" },
+      { "title": "LOTINHA", "route": "/jogos/LOTINHA/modalidades" },
+      { "title": "SONHOS", "route": "/sonhos" },
+      { "title": "HORÓSCOPO", "route": "/horoscopo" },
+      { "title": "CALCULADORA", "route": "/calculadora" },
+      { "title": "ATRASADOS", "route": "/atrasados" },
+      { "title": "TABELA DE BICHOS", "route": "/tabela-bichos" }
+    ],
+    "uruguaia_in_jogos_menu": false,
+    "gerar_pule_actions": ["Valendo", "Mais Apostas", "Avançar"],
+    "cef_flow_note": "QUININHA, SENINHA, and LOTINHA skip select-date and go directly from /jogos/{GAME}/modalidades -> Valor -> /jogos/{GAME}/gerar-pule -> /jogos/{GAME}/select-lotterys-cef (with SORTE EXTRA? toggle)."
+  },
+  "lottery_categories_14": [
+    { "slug": "bahia", "title": "BAHIA", "uf": "BA", "draws": ["10HS", "11HS (BAHIA FEDERAL)", "12HS", "15HS", "19HS", "20HS (BAHIA FEDERAL)", "21HS"] },
+    { "slug": "barao", "title": "BARÃO", "uf": "BR", "draws": ["01HS..23HS", "00HS", "11HS", "14HS", "16HS", "18HS", "21HS", "23HS"] },
+    { "slug": "boasorte", "title": "BOASORTE/GOIAS", "uf": "GO", "draws": ["09HS", "11HS", "14HS", "16HS", "18HS", "19HS", "21HS"] },
+    { "slug": "capital", "title": "CAPITAL", "uf": "RJ", "draws": ["14HS", "18HS"] },
+    { "slug": "look", "title": "LOOK/GOIAS", "uf": "GO", "draws": ["07HS", "09HS", "11HS", "14HS", "16HS", "18HS", "19HS", "21HS", "23HS"] },
+    { "slug": "lotece", "title": "LOTECE", "uf": "CE", "draws": ["10HS", "14HS", "15H45", "19HS"] },
+    { "slug": "lotep", "title": "LOTEP", "uf": "PB", "draws": ["09HS", "10HS", "12HS", "15HS", "18HS", "20HS"] },
+    { "slug": "mg", "title": "MINAS-GERAIS", "uf": "MG", "draws": ["12HS (ALVORADA)", "13HS (SALV)", "15HS (DIA)", "19HS (NOITE)", "21HS (PREF)"] },
+    { "slug": "nacional", "title": "NACIONAL", "uf": "BR", "draws": ["02HS", "08HS", "10HS", "12HS", "15HS", "17HS", "21HS", "23HS"] },
+    { "slug": "rio_federal", "title": "RIO/FEDERAL", "uf": "RJ", "draws": ["09HS", "11HS", "11HS (FEDERAL)", "14HS", "16HS", "18HS", "19HS", "20HS (FEDERAL)", "21HS"] },
+    { "slug": "sp", "title": "SÃO-PAULO", "uf": "SP", "draws": ["08HS", "09HS", "10HS", "11HS", "12HS", "13HS", "15HS (BAND)", "17HS", "18HS", "19HS", "20HS"] },
+    { "slug": "sorte", "title": "SORTE", "uf": "RS", "draws": ["14HS", "18HS"] },
+    { "slug": "tradicional", "title": "TRADICIONAL", "uf": "BR", "draws": ["09HS..14HS", "18HS..23HS"] },
+    { "slug": "trivo", "title": "TRIVO", "uf": "BR", "draws": ["01HS", "05HS", "07HS", "09HS", "11HS", "13HS", "15HS", "18HS", "20HS", "22HS"] }
+  ],
+  "live_cotations": {
+    "loterias_special": {
+      "MILHAR BRINDE": 1000,
+      "QUINA GP 8/5": 5000,
+      "SENA GP 10/6": 5000
+    },
+    "fazendinha_tiers": {
+      "GRUPO": { "1": 21, "2": 42, "5": 105, "10": 210 },
+      "DEZENA": { "1": 82, "2": 164, "5": 410, "10": 820 },
+      "CENTENA": { "1": 820, "2": 1640 }
+    },
+    "quininha_sorte_extra": {
+      "hits": [3, 4, 5],
+      "tiers": {
+        "13": [20, 300, 4000],
+        "14": [15, 200, 3000],
+        "15": [12, 150, 2200],
+        "16": [10, 100, 1600],
+        "17": [8, 80, 1200],
+        "18": [6, 60, 900],
+        "19": [5, 50, 700],
+        "20": [4, 40, 500],
+        "25": [2, 15, 130],
+        "30": [1.5, 7, 45],
+        "35": [1, 4, 20],
+        "40": [0.8, 2, 8],
+        "45": [0.6, 1.5, 5]
+      }
+    },
+    "seninha_sorte_extra": {
+      "hits": [4, 5, 6],
+      "tiers": {
+        "14": [12, 130, 2500],
+        "15": [8.4, 91, 1750],
+        "16": [4.8, 52, 1000],
+        "17": [3.6, 39, 750],
+        "18": [2.04, 22.1, 425],
+        "19": [1.56, 16.9, 325],
+        "20": [1.2, 13, 250],
+        "25": [0.26, 2.86, 55],
+        "30": [0.07, 0.73, 14],
+        "35": [0.04, 0.21, 4],
+        "40": [0.01, 0.13, 2.5]
+      }
+    }
+  },
+  "endpoint_payload_samples": {
+    "GET /unit-auth?slug=megabixo": {
+      "status": 200,
+      "shape": {
+        "data": { "base": "full tenant config object" },
+        "balances": [
+          {
+            "account": "JB",
+            "balance": [
+              { "type": "PREMIO", "amount": 0 },
+              { "type": "SALDO", "amount": 2.0 },
+              { "type": "BONUS", "amount": 0 }
+            ]
+          }
+        ]
+      }
+    },
+    "GET /unit/pix": {
+      "status": 200,
+      "shape": { "unitId": "number", "baseId": "number", "phone": "string", "email": "string", "random": "string" }
+    },
+    "GET /unit/email": {
+      "status": 200,
+      "shape": { "confirmado": "boolean", "emailConfirmado": "string|null", "exigidoParaSaque": "boolean" }
+    },
+    "GET /dates/bet/FEDERAL": {
+      "status": 200,
+      "description": "Returns Wednesday and Sunday bettable Federal dates"
+    },
+    "GET /lotteries/QUININHA": {
+      "status": 200,
+      "description": "Direct CEF lottery schedule without date path segment"
+    },
+    "GET /lotteries/SENINHA": {
+      "status": 200,
+      "description": "Direct CEF lottery schedule without date path segment"
+    },
+    "GET /lotteries/LOTINHA": {
+      "status": 200,
+      "description": "Direct CEF lottery schedule without date path segment"
+    },
+    "POST /scratch/player": {
+      "status": 200,
+      "request": {},
+      "response": { "quantity": 0 }
+    },
+    "POST /simulator": {
+      "status": 200,
+      "request": { "amount": 1, "name": "MILHAR", "colocation": "1 PRÊMIO" },
+      "response": { "cotation": 8000, "award": 8000 }
+    },
+    "POST /resultados/lotteries?data=2026-11-16": {
+      "status": 200,
+      "request": { "lotteries": [19] },
+      "response_shape": [
+        {
+          "data": { "idExtraction": "number" },
+          "lottery": { "title": "string" },
+          "extractions": [{ "extraction": "1..10", "result": "string", "group": "string", "animal": "string" }]
+        }
+      ]
+    },
+    "GET /lates/list": {
+      "status": 200,
+      "description": "Returns all 14 lottery categories (BAHIA, BARÃO, BOASORTE/GOIAS, CAPITAL, LOOK/GOIAS, LOTECE, LOTEP, MINAS-GERAIS, NACIONAL, RIO/FEDERAL, SÃO-PAULO, SORTE, TRADICIONAL, TRIVO)"
+    },
+    "POST /lates/animals": {
+      "status": 200,
+      "request": { "idLottery": "19", "colocation": "1" },
+      "response_shape": [{ "days": "number", "last": "string", "animal": "string" }]
+    },
+    "GET /relatorios/saldo?data=YYYY-MM-DD": {
+      "status": 200,
+      "response_shape": {
+        "fazendinha": 0,
+        "rifinha": 0,
+        "comissao": 0,
+        "vendas": 0,
+        "roleta": 0,
+        "premio_roleta": 0,
+        "scratch": 0,
+        "premio_scratch": 0,
+        "cre_bonus": 0,
+        "deb_bonus": 0,
+        "estornos": 0,
+        "mandou": 0,
+        "sacou": 0,
+        "saldo_inicio_dia": 0,
+        "saldo_fim_dia": 2,
+        "haver": 0
+      }
+    }
+  }
+}

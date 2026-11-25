@@ -1,0 +1,31 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/saque-configurar",
+  "pathname": "/saque-configurar",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "Avançar"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": null,
+      "placeholder": null
+    },
+    {
+      "tag": "select",
+      "type": null,
+      "name": null,
+      "placeholder": null
+    }
+  ],
+  "text_sample": "Novo Saque\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nPix\n\nRegras de saque\n\nOs saques podem ser feitos para qualquer chave Pix pré-cadastrada no sistema, desde que seja de sua titularidade.\n\nHorário inicial: 08:00\n\nHorário final: 23:58\n\nSaque mínimo: R$ 20,00\n\nSaque máximo: R$ 5.000,00\n\nLimite diário: R$ 20.000,00\n\nSaques que não atenderem as regras acima serão recusados.\n\nDados do PIX\n\nSelecione a chave PIX\nCPF\nCelular\nEmail\nChave Aleatória\nAvançar",
+  "html_length": 19188,
+  "requested_route": "/saque-configurar",
+  "captured_at": "2026-11-17T13:33:15.360060+00:00"
+}

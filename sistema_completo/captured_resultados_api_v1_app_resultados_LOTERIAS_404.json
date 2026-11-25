@@ -1,0 +1,15 @@
+{
+  "captured_at": "2026-11-17T13:32:43.398484+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/resultados/LOTERIAS/",
+  "path": "/api/v1/app/resultados/LOTERIAS/",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 404,
+  "response": {
+    "message": "E_ROUTE_NOT_FOUND: Route not found GET /api/v1/app/resultados/LOTERIAS/",
+    "name": "HttpException",
+    "code": "E_ROUTE_NOT_FOUND",
+    "status": 404
+  }
+}

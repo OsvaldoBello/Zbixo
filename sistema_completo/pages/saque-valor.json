@@ -1,0 +1,26 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/saque-valor",
+  "pathname": "/saque-valor",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "Selecionar valor máximo",
+    "Avançar"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": "0,00..."
+    }
+  ],
+  "text_sample": "Valor do saque\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nQuanto você deseja sacar?\n\nLOTERIAS\n\nRecarga:\n\nR$ 2,00\n\nBônus:\n\nR$ 0,20\n\nDisponível:\n\nR$ 0,00\n\nTotal disponível:\n\nR$ 0,00\n\nR$\nSelecionar valor máximo\nAvançar\n\nEntenda o saldo",
+  "html_length": 17539,
+  "requested_route": "/saque-valor",
+  "captured_at": "2026-11-17T13:33:10.845467+00:00"
+}

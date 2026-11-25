@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/fazendinha",
+  "pathname": "/fazendinha",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "SELECIONAR DATA\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nFAZENDINHA\n\n17\n\nHOJE\n\n18\n\nQUARTA\n\n19\n\nQUINTA\n\n20\n\nSEXTA\n\n21\n\nSÁBADO\n\n22\n\nDOMINGO\n\n23\n\nSEGUNDA",
+  "html_length": 16911,
+  "requested_route": "/fazendinha",
+  "captured_at": "2026-11-17T13:32:19.467202+00:00"
+}

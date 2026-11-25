@@ -1,0 +1,18 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/saque-listar",
+  "pathname": "/saque-listar",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "Sacar"
+  ],
+  "inputs": [],
+  "text_sample": "SAQUES\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nComplete seu perfil\n\nPrecisamos validar seus dados para manter sua conta ativa.\n\nSacar",
+  "html_length": 16819,
+  "requested_route": "/saque-listar",
+  "captured_at": "2026-11-17T13:33:12.811255+00:00"
+}

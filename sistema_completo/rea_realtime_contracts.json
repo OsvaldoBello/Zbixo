@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-11-25T16:54:00.838Z",
+  "bundle_file": "sistema_completo/bundles/bundle.f4d9dd6f1eed588b91cc.js",
+  "bundle_size_bytes": 2070917,
+  "browser_uses_direct_caixa_calls": false,
+  "realtime_intervals_in_bundle": [
+    {
+      "intervalMs": 50,
+      "offset": 361323,
+      "snippet": "me\");var o=r.document;r.onload=e.onload=function(){r.onload=e.onload=null;var n=setInterval((function(){o.body.childNodes.length>0&&\"complete\"===o.readyState&&(clearInterval(n),t(e))}),50)}}))},pa=[\"all\",\"d\",\"content\"],ma=function(e,t){for("
+    },
+    {
+      "intervalMs": 1000,
+      "offset": 1540242,
+      "snippet": "([]),A=(0,a.useMemo)((()=>ED(i,r)),[i,r]),l=xD(r);(0,a.useEffect)((()=>{const e=setInterval((()=>o(new Date)),1e3);return()=>clearInterval(e)}),[]),(0,a.useEffect)((()=>{(async()=>{try{const e=await $d.get(`/lotteries/${wD}/${l}?categ"
+    },
+    {
+      "intervalMs": 30000,
+      "offset": 1658650,
+      "snippet": "\")}-${String(E.getDate()).padStart(2,\"0\")}`;var E;(0,a.useEffect)((()=>{const e=setInterval((()=>g(new Date)),3e4);return()=>clearInterval(e)}),[]),(0,a.useEffect)((()=>{try{const e=Array.from(y);localStorage.setItem(mQ,JSON.stringify"
+    },
+    {
+      "intervalMs": 3000,
+      "offset": 1861433,
+      "snippet": "&(n(h.farm.palpites),l(h?.farm?.useds||[]))}),[]),(0,a.useEffect)((()=>{const e=setInterval((async()=>{r||await(async()=>{try{const e=h?.farm?.idFarm,t=await kR.get(`/farms/${g}?idFarm=${e}`),n=t?.data[0]?.useds||[];l(n),f({type:\"SET_FARM\","
+    }
+  ],
+  "extracted_megabixo_realtime_endpoints": [
+    {
+      "method": "GET",
+      "megabixo_path": "/dates/bet",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/lotteries/{param}/{param}?category={param}",
+      "occurrences": 2
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/random-prize",
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "megabixo_path": "/push/subscription",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/resultados/LOTERIAS/{param}",
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "megabixo_path": "/resultados/lotteries?data={param}",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/lates/list",
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "megabixo_path": "/lates/animals",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/farms/{param}",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/farms/{param}?idFarm={param}",
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "megabixo_path": "/farm",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/farm?{param}",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/farm/{param}",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/lotteries/{param}",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/raffles",
+      "occurrences": 2
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/raffles/{param}",
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "megabixo_path": "/raffles",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/raffles/{param}/tickets?size={param}&page={param}",
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "megabixo_path": "/raffles/tickets/{param}",
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "megabixo_path": "/sports/game-launch",
+      "occurrences": 1
+    }
+  ],
+  "zbixo_realtime_architecture": [
+    {
+      "domain": "caixa_cef_draws",
+      "megabixo_endpoints": [
+        "GET /lotteries/QUININHA",
+        "GET /lotteries/SENINHA",
+        "GET /lotteries/LOTINHA"
+      ],
+      "zbixo_providers": [
+        "https://servicebus2.caixa.gov.br/portaldeloterias/api/{federal|quina|megasena|lotofacil}",
+        "https://api.guidi.dev.br/loteria/{modalidade}/{concurso|ultimo}",
+        "https://loteriascaixa-api.herokuapp.com/api/{modalidade}/{concurso|latest}"
+      ],
+      "zbixo_routes": [
+        "GET /api/jogos/cef/:game",
+        "GET /api/v1/app/lotteries/:game",
+        "GET /api/resultados/caixa"
+      ],
+      "realtime_mechanism": "Backend sync scheduler + TTL cache (120s) + SSE draw_published"
+    },
+    {
+      "domain": "bicho_live_results",
+      "megabixo_endpoints": [
+        "GET /resultados/LOTERIAS/{param}",
+        "POST /resultados/lotteries?data={param}"
+      ],
+      "zbixo_providers": [
+        "https://www.resultadofacil.com.br/resultado-do-jogo-do-bicho/{RJ,GO,BA,CE,PB,SP,MG,RS,DF}",
+        "https://www.deunoposte.com.br/ (backup RJ + /loteria-nacional + /lotep)"
+      ],
+      "zbixo_routes": [
+        "GET /api/resultados",
+        "GET /api/resultados/stream (SSE)",
+        "POST /api/resultados/sync",
+        "GET /api/resultados/status"
+      ],
+      "realtime_mechanism": "Periodic sync (120s) + SSE stream + on-demand sync + Real > Simulated precedence"
+    },
+    {
+      "domain": "overdue_animals_atrasados",
+      "megabixo_endpoints": [
+        "GET /lates/list",
+        "POST /lates/animals"
+      ],
+      "zbixo_providers": [
+        "Computed from persisted real resultados (PG + memory store)"
+      ],
+      "zbixo_routes": [
+        "GET /api/jogos/atrasados",
+        "POST /api/jogos/atrasados"
+      ],
+      "realtime_mechanism": "Live aggregation of real draws per lottery and placement (1º-5º)"
+    },
+    {
+      "domain": "rifinha_federal_draw",
+      "megabixo_endpoints": [
+        "GET /raffles",
+        "GET /raffles/{param}"
+      ],
+      "zbixo_providers": [
+        "Caixa Loteria Federal (milhar = last 4 digits of 1st prize)"
+      ],
+      "zbixo_routes": [
+        "POST /api/v1/app/raffles/:raffleId/draw (useFederal: true)"
+      ],
+      "realtime_mechanism": "On-demand settlement from live Federal API result"
+    },
+    {
+      "domain": "sportsbook_live_scores",
+      "megabixo_endpoints": [
+        "POST /sports/game-launch"
+      ],
+      "zbixo_providers": [
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/{bra.1,uefa.champions,esp.1,eng.1,conmebol.libertadores}/scoreboard"
+      ],
+      "zbixo_routes": [
+        "GET /api/v1/app/sports/events",
+        "POST /api/v1/app/sports/bet"
+      ],
+      "realtime_mechanism": "TTL cache (90s) + automatic settlement when state === 'post'"
+    }
+  ]
+}

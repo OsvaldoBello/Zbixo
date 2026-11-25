@@ -1,0 +1,24 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/jogos/SENINHA/modalidades",
+  "pathname": "/jogos/SENINHA/modalidades",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": "Pesquisar..."
+    }
+  ],
+  "text_sample": "MODALIDADE\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nSENINHA 14D\n\n5.000x\n\nSENINHA 15D\n\n3.500x\n\nSENINHA 16D\n\n2.000x\n\nSENINHA 17D\n\n1.500x\n\nSENINHA 18D\n\n850x\n\nSENINHA 19D\n\n650x\n\nSENINHA 20D\n\n500x\n\nSENINHA 25D\n\n110x\n\nSENINHA 30D\n\n28x\n\nSENINHA 35D\n\n8x\n\nSENINHA 40D\n\n5x",
+  "html_length": 21062,
+  "requested_route": "/jogos/SENINHA/modalidades",
+  "captured_at": "2026-11-17T13:33:49.927248+00:00"
+}

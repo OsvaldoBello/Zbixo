@@ -1,0 +1,86 @@
+# ZBIXO Real-Time Lottery, Caixa, Bicho & Sports Feeds — REA Design Spec
+
+**Date:** 2026-11-25  
+**Status:** Approved & Implementing  
+**Sources:** REA AST Audit (`scripts/rea_realtime_audit.mjs` -> `sistema_completo/rea_realtime_contracts.json`) + Live Provider Probes
+
+---
+
+## 1. Descobertas REA (MegaBixo Bundle)
+
+A análise estática via Acorn AST sobre `sistema_completo/bundles/bundle.f4d9dd6f1eed588b91cc.js` confirma:
+- O frontend MegaBixo (`api.patrotech.net/api/v1/app`) **não consulta APIs externas da Caixa diretamente no browser**.
+- O servidor do MegaBixo centraliza a ingestão e expõe contratos próprios:
+  - `GET /lotteries/QUININHA`, `GET /lotteries/SENINHA`, `GET /lotteries/LOTINHA` (próximos concursos CEF + `executionDate` + `betLockTime`).
+  - `GET /lotteries/LOTERIAS/{date}?category=...` com countdown por segundo (`setInterval(..., 1000)` no componente `SD`).
+  - `GET /resultados/LOTERIAS/{date}` e `POST /resultados/lotteries?data={date}` para extração 1º–10º e dezenas CEF.
+  - `GET /farms/{date}?idFarm={id}` com polling (`setInterval(..., 30000)`) para atualização de cotas ocupadas.
+  - `GET /lates/list` e `POST /lates/animals` para cálculo de animais atrasados (`1º`–`5º` prêmio).
+  - `GET /raffles` / `GET /raffles/{id}` para Rifinhas vinculadas à Loteria Federal.
+  - `POST /sports/game-launch` para apostas esportivas.
+
+---
+
+## 2. Arquitetura de Ingestão em Tempo Real na ZBIXO
+
+```mermaid
+flowchart LR
+    subgraph Upstream["Fontes Reais Ao Vivo (Failover)"]
+        CX1["Caixa Oficial (servicebus2.caixa.gov.br)"]
+        CX2["Mirror 1 (api.guidi.dev.br)"]
+        CX3["Mirror 2 (loteriascaixa-api.herokuapp.com)"]
+        RF["Resultado Fácil (RJ, GO, BA, CE, PB, SP, MG, RS, DF)"]
+        DNP["Deu no Poste (Nacional, RJ backup, LOTEP backup)"]
+        ESPN["ESPN Public Scoreboard (bra.1, uefa.champions, esp.1, eng.1, libertadores)"]
+    end
+
+    subgraph Backend["ZBIXO Backend (:3001)"]
+        CAIXA["caixaApiService.js"]
+        BICHO["bichoLiveService.js"]
+        SPORTS["sportsLiveService.js"]
+        SYNC["realtimeSyncService.js"]
+        SCHED["drawSchedulerService.js (Real > Simulado)"]
+        SETTLE["settlementService.js"]
+        BUS["realtimeEventBus.js (SSE)"]
+        PG[("Supabase PostgreSQL\nresultados + feed_sync_logs")]
+        CX1 & CX2 & CX3 --> CAIXA
+        RF & DNP --> BICHO
+        ESPN --> SPORTS
+        CAIXA & BICHO & SPORTS --> SYNC
+        SYNC --> SCHED
+        SCHED --> SETTLE
+        SCHED --> PG
+        SCHED --> BUS
+    end
+
+    subgraph Frontend["ZBIXO React UI (:5173)"]
+        RES["ResultadosView (SSE + Sincronizar Real + Badges)"]
+        CEF["Quininha / Seninha / Lotinha (Concursos Reais CEF)"]
+        ATR["AtrasadosView (Histórico Real)"]
+        RIF["RifinhaView (Apurar pela Federal)"]
+        SPT["CassinoView -> Esportes (Placar Ao Vivo)"]
+        BUS --> RES
+        CAIXA --> CEF
+        PG --> ATR
+        CAIXA --> RIF
+        SPORTS --> SPT
+    end
+```
+
+---
+
+## 3. Tabela de Failover & Precedência
+
+| Domínio | Provedor Primário | Fallbacks | Cache TTL | Regra de Precedência |
+|---|---|---|---|---|
+| **Caixa (Federal, Quina, Mega-Sena, Lotofácil)** | `servicebus2.caixa.gov.br/portaldeloterias/api/{mod}` | 1) `api.guidi.dev.br/loteria/{mod}`<br>2) `loteriascaixa-api.herokuapp.com/api/{mod}` | 120s | `caixa_*` sempre sobrescreve `simulador`; bilhetes da Federal usam últimos 4 dígitos como milhar |
+| **Jogo do Bicho (14 bancas)** | `resultadofacil.com.br/resultado-do-jogo-do-bicho/{UF}` | `deunoposte.com.br` (`/`, `/loteria-nacional`, `/lotep`) | 60s | Ignora linhas `Soma`/`Multiplicação`; `resultadofacil`/`deunoposte` nunca são sobrescritos pelo simulador |
+| **Esportes Ao Vivo** | `site.api.espn.com/apis/site/v2/sports/soccer/{league}/scoreboard` | Fallback local estático quando offline/`NODE_ENV=test` | 90s | Partidas `state === 'post'` liquidam automaticamente bilhetes `OPEN` pelo placar oficial |
+| **Tempo Real (Push)** | `GET /api/resultados/stream` (SSE) | Polling 20s em `ResultadosView` se SSE cair | — | Heartbeat a cada 25s; broadcast imediato em `draw_published` e `sync_completed` |
+
+---
+
+## 4. Isolamento de Testes & Fuso Horário
+
+- Todas as janelas diárias (`getTodayIso`, `getNowHHMM`) utilizam explicitamente o fuso **`America/Sao_Paulo`**.
+- Em `NODE_ENV=test`, chamadas externas de rede só ocorrem se `ZBIXO_LIVE_FEEDS=true` ou com `fetchImpl` mockado injetado nos serviços.

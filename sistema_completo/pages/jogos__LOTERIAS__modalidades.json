@@ -1,0 +1,24 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/jogos/LOTERIAS/modalidades",
+  "pathname": "/jogos/LOTERIAS/modalidades",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": "Pesquisar..."
+    }
+  ],
+  "text_sample": "MODALIDADE\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nCENTENA\n\n800x\n\nCENTENA INV\n\n800x\n\nCENTENA 3X\nCENTENA INV ESQ\n\n800x\n\nCENTENA ESQUERDA\n\n800x\n\nMILHAR\n\n8.000x\n\nMILHAR E CT\nMILHAR INV\n\n8.000x\n\nUNIDADE\n\n8x\n\nDEZENA\n\n80x\n\nDEZENA ESQ\n\n80x\n\nDEZENA MEIO\n\n80x\n\nDUQUE DEZ\n\n300x\n\nDUQUE DEZ ESQ\n\n300x\n\nDUQUE DEZ MEIO\n\n300x\n\nTERNO DEZ SECO\n\n10.000x\n\nTERNO DEZ SECO ESQ\n\n10.000x\n\nTERNO DEZ SECO MEIO\n\n10.000x\n\nTERNO DEZ\n\n5.000x\n\nTERNO DEZ ESQ\n\n5.000x\n\nTERNO DEZ MEIO\n\n5.000x\n\nGRUPO\n\n20x\n\nGRUPO ESQ\n\n20x\n\nGRUPO MEIO\n\n20x\n\nDUQUE GP\n\n180x\n\nDUQUE GP ESQ\n\n180x\n\nDUQUE GP MEIO\n\n180x\n\nTERNO GP\n\n1.500x\n\nTERNO GP ESQ\n\n1.500x\n\nTERNO GP MEIO\n\n1.500x\n\nQUADRA GP\n\n1.000x\n\nQUADRA GP ESQ\n\n1.000x\n\nQUADRA GP MEIO\n\n1.000x\n\nQUINA GP 8/5\n\n1.000x\n\nQUINA GP 8/5 ESQ\n\n1.000x\n\nQUINA GP 8/5 MEIO\n\n1.000x\n\nSENA GP 10/6\n\n1.000x\n\nSENA GP 10/6 ESQ\n\n1.000x\n\nSENA GP 10/6 MEIO\n\n1.000x\n\nPASSE VAI\n\n100x\n\nPASSE VAI VEM\n\n45x\n\nPALPITAO\n\n800x",
+  "html_length": 34298,
+  "requested_route": "/jogos/LOTERIAS/modalidades",
+  "captured_at": "2026-11-17T13:33:40.674187+00:00"
+}

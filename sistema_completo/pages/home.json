@@ -1,0 +1,41 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/home",
+  "pathname": "/home",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "PRÓXIMO\nSORTEIO\n\nLT BARÃO 11HS\n\nfecha 10:55\n\n00\n\nHORAS\n\n:\n\n22\n\nMIN\n\n:\n\n47\n\nSEG\n\nAPOSTAR",
+    "Loterias - Jogo do Bicho",
+    "DESTAQUE",
+    "Fazendinha",
+    "Ação entre amigos",
+    "Bingo",
+    "Raspadinha",
+    "HORÁRIO PAGANTE!",
+    "Recarga PIX",
+    "Meu promotor",
+    "Suporte",
+    "Grupo do promotor",
+    "Amigos (R$/%)",
+    "Resultados",
+    "Premiadas",
+    "Relatórios",
+    "Saques"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": null,
+      "name": null,
+      "placeholder": "Link do promotor"
+    }
+  ],
+  "text_sample": "MEGABIXO\n\nPIX\n\nUNIDADE #1031441\n\nSaldo\n\nR$ *****,**\n\nBônus\n\nR$ *****,**\n\nComplete seu perfil\n\nPrecisamos validar seus dados para manter sua conta ativa.\n\nConvidar:\n\nÚLTIMO\nGANHADOR\n\nUnidade: 656840\n\n17/11/2026 10:08\n\nR$ 2.400,00\n\nPRÓXIMO\nSORTEIO\n\nLT BARÃO 11HS\n\nfecha 10:55\n\n00\n\nHORAS\n\n:\n\n22\n\nMIN\n\n:\n\n47\n\nSEG\n\nAPOSTAR\nDESTAQUE\n\nHORÁRIO PAGANTE!\n\n© 2025",
+  "html_length": 28597,
+  "requested_route": "/home",
+  "captured_at": "2026-11-17T13:32:13.333471+00:00"
+}

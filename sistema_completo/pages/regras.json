@@ -1,0 +1,22 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/regras",
+  "pathname": "/regras",
+  "headings": [
+    "Saques:",
+    "Apostas de 10 prêmios:"
+  ],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "Saques:",
+    "Apostas de 10 prêmios:"
+  ],
+  "inputs": [],
+  "text_sample": "MEGABIXO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nDúvidas & Regras\n\nSaques:\nQuantidade diária: 20x\nSaque mínimo: R$ 20,00\nSaque máximo: R$ 5.000,00\nLimite diário: R$ 20.000,00\n\n\nTempo de pagamento: Até 2 minutos.\nHorário inicial: 08:00\nHorário final: 23:58\nApostas de 10 prêmios:",
+  "html_length": 19355,
+  "requested_route": "/regras",
+  "captured_at": "2026-11-17T13:33:00.775957+00:00"
+}

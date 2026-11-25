@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-11-17T13:33:53.950187+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/lotteries/LOTERIAS/2026-11-17?category=FEDERAL",
+  "path": "/api/v1/app/lotteries/LOTERIAS/2026-11-17",
+  "query_params": {
+    "category": "FEDERAL"
+  },
+  "request_post_data": null,
+  "status": 200,
+  "response": []
+}

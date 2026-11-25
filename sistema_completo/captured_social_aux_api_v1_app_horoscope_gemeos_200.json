@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.250146+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/gemeos",
+  "path": "/api/v1/app/horoscope/gemeos",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12652,
+    "sign": "gemeos",
+    "description": "O que você aprendeu e já pode usar no trabalho? Marte junto de Júpiter favorece ideias e conversas, mas cuidado pra não prometer além do que consegue fazer. No início da noite, a Lua em Peixes convida a rever suas metas. Escolha uma prioridade, porque seu entusiasmo precisa de um passo concreto.",
+    "grupo": "01",
+    "dezena": "02",
+    "centena": "102",
+    "milhar": "9102",
+    "bicho": "Avestruz",
+    "createdAt": "2026-11-17 00:00:35",
+    "updatedAt": "2026-11-17 00:00:35"
+  }
+}

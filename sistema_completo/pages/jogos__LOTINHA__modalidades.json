@@ -1,0 +1,24 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/jogos/LOTINHA/modalidades",
+  "pathname": "/jogos/LOTINHA/modalidades",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": "Pesquisar..."
+    }
+  ],
+  "text_sample": "MODALIDADE\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nLOTINHA 16D\n\n5.000x\n\nLOTINHA 17D\n\n200x\n\nLOTINHA 18D\n\n100x\n\nLOTINHA 19D\n\n50x\n\nLOTINHA 20D\n\n25x\n\nLOTINHA 21D\n\n15x\n\nLOTINHA 22D\n\n8x",
+  "html_length": 19343,
+  "requested_route": "/jogos/LOTINHA/modalidades",
+  "captured_at": "2026-11-17T13:33:52.271746+00:00"
+}

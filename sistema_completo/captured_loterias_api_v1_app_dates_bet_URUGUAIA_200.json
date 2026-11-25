@@ -1,0 +1,46 @@
+{
+  "captured_at": "2026-11-17T13:33:53.344755+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/dates/bet/URUGUAIA",
+  "path": "/api/v1/app/dates/bet/URUGUAIA",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": [
+    {
+      "day": "17",
+      "raw": "2026-11-17",
+      "weekName": "HOJE"
+    },
+    {
+      "day": "18",
+      "raw": "2026-11-18",
+      "weekName": "QUARTA"
+    },
+    {
+      "day": "19",
+      "raw": "2026-11-19",
+      "weekName": "QUINTA"
+    },
+    {
+      "day": "20",
+      "raw": "2026-11-20",
+      "weekName": "SEXTA"
+    },
+    {
+      "day": "21",
+      "raw": "2026-11-21",
+      "weekName": "SÁBADO"
+    },
+    {
+      "day": "22",
+      "raw": "2026-11-22",
+      "weekName": "DOMINGO"
+    },
+    {
+      "day": "23",
+      "raw": "2026-11-23",
+      "weekName": "SEGUNDA"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.454393+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/libra",
+  "path": "/api/v1/app/horoscope/libra",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12647,
+    "sign": "libra",
+    "description": "Você pode somar ao grupo sem deixar sua voz de lado. O sextil de Vênus com Júpiter favorece essa troca, mas será que você concorda só pra se sentir parte? Afinidade não dispensa conversa, porque ninguém adivinha suas expectativas. Compartilhe uma ideia sua e escute o outro sem apagar o que você quer.",
+    "grupo": "22",
+    "dezena": "85",
+    "centena": "785",
+    "milhar": "9785",
+    "bicho": "Tigre",
+    "createdAt": "2026-11-17 00:00:07",
+    "updatedAt": "2026-11-17 00:00:07"
+  }
+}

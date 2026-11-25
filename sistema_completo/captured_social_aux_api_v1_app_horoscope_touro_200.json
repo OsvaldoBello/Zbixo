@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.209806+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/touro",
+  "path": "/api/v1/app/horoscope/touro",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12650,
+    "sign": "touro",
+    "description": "Quer deixar a casa mais acolhedora? O sextil de Vênus com Júpiter favorece combinar melhor as tarefas, porque conforto também se constrói em parceria. Escolha uma mudança pequena e converse sobre quem faz o quê. Cuidado pra não abraçar tudo na empolgação: reserve uma pausa e simplifique o que puder.",
+    "grupo": "15",
+    "dezena": "57",
+    "centena": "157",
+    "milhar": "3157",
+    "bicho": "Jacaré",
+    "createdAt": "2026-11-17 00:00:29",
+    "updatedAt": "2026-11-17 00:00:29"
+  }
+}

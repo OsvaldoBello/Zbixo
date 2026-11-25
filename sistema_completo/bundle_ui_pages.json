@@ -1,0 +1,2530 @@
+{
+  "extracted_at": "2026-11-18T12:09:16.953Z",
+  "bundle_file": "bundle.f4d9dd6f1eed588b91cc.js",
+  "api_base_url": "https://api.patrotech.net/api/v1/app",
+  "betting_step_sequence": [
+    {
+      "step": 1,
+      "route": "/home",
+      "api_calls": [
+        "GET /unit-auth?slug={param}",
+        "POST /push/subscription"
+      ]
+    },
+    {
+      "step": 2,
+      "route": "/jogos",
+      "note": "FEDERAL enters /jogos/LOTERIAS/select-date?category=FEDERAL",
+      "api_calls": []
+    },
+    {
+      "step": 3,
+      "route": "/jogos/:jogoId/select-date",
+      "api_calls": [
+        "GET /dates/bet/{param}"
+      ]
+    },
+    {
+      "step": 4,
+      "route": "/jogos/:jogoId/modalidades?data=...",
+      "api_calls": [
+        "GET /payment-table"
+      ]
+    },
+    {
+      "step": 5,
+      "route": "/jogos/:jogoId/modalidades/:modalidadeId",
+      "sub_steps": [
+        "Colocação",
+        "Palpite",
+        "Valor"
+      ],
+      "api_calls": [
+        "POST /simulator"
+      ]
+    },
+    {
+      "step": 6,
+      "route": "/jogos/:jogoId/gerar-pule",
+      "actions": [
+        "Valendo",
+        "Mais Apostas",
+        "Avançar"
+      ],
+      "api_calls": [
+        "GET /unit-auth?slug={param}",
+        "POST /mass-simulator"
+      ]
+    },
+    {
+      "step": 7,
+      "route": "/jogos/:jogoId/select-lotterys",
+      "api_calls": [
+        "GET /lotteries/{game}/{date}?category={cat}"
+      ]
+    },
+    {
+      "step": 8,
+      "route": "/jogos/:jogoId/confirmar-pule",
+      "safety_stop": "STOP before POST /pule",
+      "api_calls": [
+        "GET /modalities",
+        "POST /mass-simulator"
+      ]
+    }
+  ],
+  "cef_step_sequence": [
+    {
+      "step": 1,
+      "route": "/jogos",
+      "note": "QUININHA, SENINHA, LOTINHA skip select-date"
+    },
+    {
+      "step": 2,
+      "route": "/jogos/:jogoId/modalidades",
+      "api_calls": [
+        "GET /payment-table"
+      ]
+    },
+    {
+      "step": 3,
+      "route": "/jogos/:jogoId/modalidades/:modalidadeId",
+      "sub_steps": [
+        "Colocação",
+        "Palpite",
+        "Valor"
+      ],
+      "api_calls": [
+        "POST /simulator"
+      ]
+    },
+    {
+      "step": 4,
+      "route": "/jogos/:jogoId/gerar-pule",
+      "actions": [
+        "Valendo",
+        "Mais Apostas",
+        "Avançar"
+      ],
+      "api_calls": [
+        "GET /unit-auth?slug={param}",
+        "POST /mass-simulator"
+      ]
+    },
+    {
+      "step": 5,
+      "route": "/jogos/:jogoId/select-lotterys-cef",
+      "note": "Includes SORTE EXTRA? toggle",
+      "api_calls": [
+        "GET /lotteries/{GAME}"
+      ]
+    },
+    {
+      "step": 6,
+      "route": "/jogos/:jogoId/confirmar-pule-cef",
+      "safety_stop": "STOP before POST /pule-out",
+      "api_calls": [
+        "GET /modalities",
+        "POST /mass-simulator"
+      ]
+    }
+  ],
+  "total_routes": 66,
+  "routes_by_category": {
+    "auth": 3,
+    "casino_instant": 7,
+    "utilities": 11,
+    "special_games": 6,
+    "core_hub": 1,
+    "betting_flow": 9,
+    "results_prizes": 5,
+    "wallet": 5,
+    "reports": 19
+  },
+  "pages": [
+    {
+      "route": "*",
+      "component_name": "US",
+      "auth_required": false,
+      "category": "auth",
+      "flow_stage": "auth_entry",
+      "title": "Selo de Garantia",
+      "back_route": null,
+      "headings": [
+        "Selo de Garantia"
+      ],
+      "tabs": [],
+      "buttons": [
+        "QUALIDADE COMPROVADA",
+        "CHAMAR PROMOTOR AGORA",
+        "VOLTAR",
+        "Esqueceu sua senha?",
+        "ENTRAR",
+        "CADASTRE-SE",
+        "Recuperar senha",
+        "Voltar",
+        "VOLTAR AO INÍCIO"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "CPF ou CNPJ",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "Senha",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/unit-auth/login",
+          "raw_path": "/unit-auth/login",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth/login"
+        },
+        {
+          "method": "POST",
+          "path": "/unit-auth/recover-password",
+          "raw_path": "/unit-auth/recover-password",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth/recover-password"
+        },
+        {
+          "method": "POST",
+          "path": "/unit",
+          "raw_path": "/unit",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit"
+        }
+      ],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/",
+      "component_name": "US",
+      "auth_required": false,
+      "category": "auth",
+      "flow_stage": "auth_entry",
+      "title": "Selo de Garantia",
+      "back_route": null,
+      "headings": [
+        "Selo de Garantia"
+      ],
+      "tabs": [],
+      "buttons": [
+        "QUALIDADE COMPROVADA",
+        "CHAMAR PROMOTOR AGORA",
+        "VOLTAR",
+        "Esqueceu sua senha?",
+        "ENTRAR",
+        "CADASTRE-SE",
+        "Recuperar senha",
+        "Voltar",
+        "VOLTAR AO INÍCIO"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "CPF ou CNPJ",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "Senha",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/unit-auth/login",
+          "raw_path": "/unit-auth/login",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth/login"
+        },
+        {
+          "method": "POST",
+          "path": "/unit-auth/recover-password",
+          "raw_path": "/unit-auth/recover-password",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth/recover-password"
+        },
+        {
+          "method": "POST",
+          "path": "/unit",
+          "raw_path": "/unit",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit"
+        }
+      ],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/:slug/bingo",
+      "component_name": "pM",
+      "auth_required": true,
+      "category": "casino_instant",
+      "flow_stage": "game_casino_sports",
+      "title": "/:slug/bingo",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "SAIR"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/showball/game-launch",
+          "raw_path": "/showball/game-launch",
+          "full_url": "https://api.patrotech.net/api/v1/app/showball/game-launch"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/:param/home"
+      ]
+    },
+    {
+      "route": "/:slug/casino-games",
+      "component_name": "dM",
+      "auth_required": true,
+      "category": "casino_instant",
+      "flow_stage": "game_casino_sports",
+      "title": "/:slug/casino-games",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Todos",
+        "Favoritos",
+        "Carregar mais",
+        "({})"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": null,
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/casino/games",
+          "raw_path": "/casino/games",
+          "full_url": "https://api.patrotech.net/api/v1/app/casino/games"
+        }
+      ],
+      "navigates_to": [
+        "/:param/home",
+        "/:param/casino-games/:param"
+      ]
+    },
+    {
+      "route": "/:slug/casino-games/:gameCode",
+      "component_name": "fM",
+      "auth_required": true,
+      "category": "casino_instant",
+      "flow_stage": "game_casino_sports",
+      "title": "/:slug/casino-games/:gameCode",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "SAIR",
+        "Tentar novamente"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/casino/game-launch",
+          "raw_path": "/casino/game-launch",
+          "full_url": "https://api.patrotech.net/api/v1/app/casino/game-launch"
+        },
+        {
+          "method": "POST",
+          "path": "/casino/terminate",
+          "raw_path": "/casino/terminate",
+          "full_url": "https://api.patrotech.net/api/v1/app/casino/terminate"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/:param/casino-games"
+      ]
+    },
+    {
+      "route": "/:slug/sportsbook",
+      "component_name": "mM",
+      "auth_required": true,
+      "category": "casino_instant",
+      "flow_stage": "game_casino_sports",
+      "title": "/:slug/sportsbook",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "SAIR"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/sports/game-launch",
+          "raw_path": "/sports/game-launch",
+          "full_url": "https://api.patrotech.net/api/v1/app/sports/game-launch"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/:param/home"
+      ]
+    },
+    {
+      "route": "/amigos",
+      "component_name": "gM",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/amigos",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Convidar:"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Link do promotor",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/friends",
+          "raw_path": "/friends",
+          "full_url": "https://api.patrotech.net/api/v1/app/friends"
+        }
+      ],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/atrasados",
+      "component_name": "T_",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/atrasados",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Buscar :)",
+        "Compartilhar"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": null,
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/lates/list",
+          "raw_path": "/lates/list",
+          "full_url": "https://api.patrotech.net/api/v1/app/lates/list"
+        },
+        {
+          "method": "POST",
+          "path": "/lates/animals",
+          "raw_path": "/lates/animals",
+          "full_url": "https://api.patrotech.net/api/v1/app/lates/animals"
+        }
+      ],
+      "navigates_to": [
+        "/jogos"
+      ]
+    },
+    {
+      "route": "/baixar",
+      "component_name": "fP",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/baixar",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Clique aqui para baixar o APP!"
+      ],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/bichos",
+      "component_name": "WN",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/bichos",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": []
+    },
+    {
+      "route": "/calculadora",
+      "component_name": "D_",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/calculadora",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Calcular :)"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": null,
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "Aposta...",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/modalities",
+          "raw_path": "/modalities",
+          "full_url": "https://api.patrotech.net/api/v1/app/modalities"
+        },
+        {
+          "method": "POST",
+          "path": "/simulator",
+          "raw_path": "/simulator",
+          "full_url": "https://api.patrotech.net/api/v1/app/simulator"
+        }
+      ],
+      "navigates_to": [
+        "/jogos"
+      ]
+    },
+    {
+      "route": "/cassino",
+      "component_name": "$P",
+      "auth_required": true,
+      "category": "casino_instant",
+      "flow_stage": "game_casino_sports",
+      "title": "/cassino",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "JOGO DO BICHO"
+      ],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/como-jogar",
+      "component_name": "vP",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/como-jogar",
+      "back_route": null,
+      "headings": [],
+      "tabs": [
+        "Como Jogar",
+        "Tabela de Inversão"
+      ],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/confirmar-email",
+      "component_name": "kL",
+      "auth_required": false,
+      "category": "auth",
+      "flow_stage": "auth_entry",
+      "title": "/confirmar-email",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "CONFIRMAR MEU E-MAIL",
+        "IR PARA O INÍCIO"
+      ],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/"
+      ]
+    },
+    {
+      "route": "/fazendinha",
+      "component_name": "KN",
+      "auth_required": true,
+      "category": "special_games",
+      "flow_stage": "game_fazendinha",
+      "title": "SELECIONAR DATA",
+      "back_route": "/home",
+      "headings": [
+        "SELECIONAR DATA"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/bet",
+          "raw_path": "/dates/bet",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/bet"
+        }
+      ],
+      "navigates_to": [
+        "/fazendinha/selecionar?data=:param"
+      ]
+    },
+    {
+      "route": "/fazendinha/selecionar",
+      "component_name": "H_",
+      "auth_required": true,
+      "category": "special_games",
+      "flow_stage": "game_fazendinha",
+      "title": "FAZENDINHA",
+      "back_route": null,
+      "headings": [
+        "FAZENDINHA"
+      ],
+      "tabs": [],
+      "buttons": [
+        "DEZENA",
+        "GRUPO",
+        "CENTENA",
+        "R$",
+        "pra R$",
+        "-"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "TODAS LOTERIAS",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/farms/{param}",
+          "raw_path": "/farms/${h}",
+          "full_url": "https://api.patrotech.net/api/v1/app/farms/{param}"
+        }
+      ],
+      "navigates_to": [
+        "/fazendinha/selecionar/pule?data=:param"
+      ]
+    },
+    {
+      "route": "/fazendinha/selecionar/pule",
+      "component_name": "G_",
+      "auth_required": true,
+      "category": "special_games",
+      "flow_stage": "game_fazendinha",
+      "title": "SELECIONAR NÚMEROS",
+      "back_route": null,
+      "headings": [
+        "SELECIONAR NÚMEROS",
+        "Confirmar Compra?"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Comprar",
+        "Não",
+        "Sim",
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/farms/{param}?idFarm={param}",
+          "raw_path": "/farms/${g}?idFarm=${e}",
+          "full_url": "https://api.patrotech.net/api/v1/app/farms/{param}?idFarm={param}"
+        },
+        {
+          "method": "POST",
+          "path": "/farm",
+          "raw_path": "/farm",
+          "full_url": "https://api.patrotech.net/api/v1/app/farm"
+        }
+      ],
+      "navigates_to": []
+    },
+    {
+      "route": "/home",
+      "component_name": "bR",
+      "auth_required": true,
+      "category": "core_hub",
+      "flow_stage": "betting_step_1_home",
+      "title": "Configurar carteira",
+      "back_route": null,
+      "headings": [
+        "Configurar carteira",
+        "TOTAL",
+        "R$",
+        "Complete seu perfil",
+        "Confirme seu e-mail",
+        "GANHADOR"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Fechar",
+        "Convidar:",
+        "Saldo",
+        "R$ {}",
+        "R$ *****,**",
+        "Bônus",
+        "Bônus Ação",
+        "Saldo Cassino",
+        "Bônus Cassino",
+        "CONFIGURAÇÕES DE SALDO",
+        "Salvar",
+        "Complete seu perfil",
+        "Precisamos validar seus dados para manter sua conta ativa.",
+        "SAIR",
+        "ENTENDI",
+        "VALIDAR",
+        "Confirme seu e-mail",
+        "Enviamos um link para o seu e-mail. Toque nele para liberar seus saques.",
+        "É necessário para liberar seus saques.",
+        "ABRIR MEU E-MAIL",
+        "REENVIAR EM {}",
+        "REENVIAR LINK",
+        "ENVIAR LINK",
+        "Trocar e-mail",
+        "CONFIRMAR E-MAIL",
+        "Agora não",
+        "Resultados",
+        "Premiadas",
+        "Relatórios",
+        "Loterias - Jogo do Bicho",
+        "Cassino",
+        "Fazendinha",
+        "Ação entre amigos",
+        "Bingo",
+        "Raspadinha",
+        "Roletinha dos bichos",
+        "Cassino integrado",
+        "Cassino 2",
+        "Recarga PIX",
+        "Meu promotor"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Link do promotor",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "Data de nascimento (dd/mm/aaaa)",
+          "name": null
+        },
+        {
+          "type": "email",
+          "placeholder": "E-mail (opcional)",
+          "name": null
+        },
+        {
+          "type": "email",
+          "placeholder": "Seu e-mail",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/push/subscription",
+          "raw_path": "/push/subscription",
+          "full_url": "https://api.patrotech.net/api/v1/app/push/subscription"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        },
+        {
+          "method": "POST",
+          "path": "/balance/change",
+          "raw_path": "/balance/change",
+          "full_url": "https://api.patrotech.net/api/v1/app/balance/change"
+        },
+        {
+          "method": "POST",
+          "path": "/cassino",
+          "raw_path": "/cassino",
+          "full_url": "https://api.patrotech.net/api/v1/app/cassino"
+        },
+        {
+          "method": "GET",
+          "path": "/random-prize",
+          "raw_path": "/random-prize",
+          "full_url": "https://api.patrotech.net/api/v1/app/random-prize"
+        }
+      ],
+      "navigates_to": [
+        "/",
+        "/:param",
+        "/?p={w?.collector?.slug}",
+        "/resultados",
+        "/premiadas",
+        "/relatorios",
+        "/jogos",
+        "/:param/casino-games",
+        "/fazendinha",
+        "/rifinha",
+        "/:param/bingo",
+        "/raspadinha",
+        "/roleta",
+        "/recarga-pix",
+        "/amigos",
+        "/saque-listar"
+      ]
+    },
+    {
+      "route": "/horoscopo",
+      "component_name": "UR",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "Horóscopo do dia",
+      "back_route": null,
+      "headings": [
+        "Horóscopo do dia"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/horoscope/{param}",
+          "raw_path": "/horoscope/${t?.get}",
+          "full_url": "https://api.patrotech.net/api/v1/app/horoscope/{param}"
+        }
+      ],
+      "navigates_to": [
+        "/jogos"
+      ]
+    },
+    {
+      "route": "/jogos",
+      "component_name": "LR",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_1_games_hub",
+      "title": "TIPO DE JOGO",
+      "back_route": null,
+      "headings": [
+        "TIPO DE JOGO",
+        "Repetir Pule!"
+      ],
+      "tabs": [],
+      "buttons": [
+        "LOTERIAS",
+        "FEDERAL",
+        "SONHOS",
+        "HORÓSCOPO",
+        "CALCULADORA",
+        "ATRASADOS",
+        "TABELA DE BICHOS",
+        "REPETIR PULE",
+        "Confirmar"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Código da pule",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/pules/{param}",
+          "raw_path": "/pules/${c}",
+          "full_url": "https://api.patrotech.net/api/v1/app/pules/{param}"
+        }
+      ],
+      "navigates_to": [
+        "/jogos/LOTERIAS/select-date",
+        "/jogos/LOTERIAS/select-date?category=FEDERAL",
+        "/jogos/:param/modalidades",
+        "/sonhos",
+        "/horoscopo",
+        "/calculadora",
+        "/atrasados",
+        "/tabela-bichos",
+        "/jogos/:param/select-lotterys-cef",
+        "/jogos/:param/select-date"
+      ]
+    },
+    {
+      "route": "/jogos/:jogoId/confirmar-pule",
+      "component_name": "KR",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_7_confirmar_pule",
+      "title": "FINALIZAR APOSTA",
+      "back_route": null,
+      "headings": [
+        "FINALIZAR APOSTA",
+        "Limite excedido"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Fechar",
+        "Voltar",
+        "Finalizar e salvar",
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/modalities",
+          "raw_path": "/modalities",
+          "full_url": "https://api.patrotech.net/api/v1/app/modalities"
+        },
+        {
+          "method": "POST",
+          "path": "/mass-simulator",
+          "raw_path": "/mass-simulator",
+          "full_url": "https://api.patrotech.net/api/v1/app/mass-simulator"
+        },
+        {
+          "method": "POST",
+          "path": "/pule",
+          "raw_path": "/pule",
+          "full_url": "https://api.patrotech.net/api/v1/app/pule"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/jogos/:param/select-lotterys",
+        "/"
+      ]
+    },
+    {
+      "route": "/jogos/:jogoId/confirmar-pule-cef",
+      "component_name": "iP",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_7_confirmar_pule_cef",
+      "title": "FINALIZAR APOSTA",
+      "back_route": null,
+      "headings": [
+        "FINALIZAR APOSTA",
+        "Limite excedidos"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Fechar",
+        "Voltar",
+        "Finalizar e salvar",
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/modalities",
+          "raw_path": "/modalities",
+          "full_url": "https://api.patrotech.net/api/v1/app/modalities"
+        },
+        {
+          "method": "POST",
+          "path": "/pule-out",
+          "raw_path": "/pule-out",
+          "full_url": "https://api.patrotech.net/api/v1/app/pule-out"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/jogos/:param/select-lotterys-cef",
+        "/"
+      ]
+    },
+    {
+      "route": "/jogos/:jogoId/gerar-pule",
+      "component_name": "jD",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_5_gerar_pule",
+      "title": "APOSTAS",
+      "back_route": null,
+      "headings": [
+        "APOSTAS",
+        "Gerenciar Palpite",
+        "Gerenciar Aposta",
+        "Milhar Brinde!"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Excluir Palpite",
+        "Fechar",
+        "Salvar",
+        "R$",
+        "/ CADA",
+        "Confirmar",
+        "Valendo",
+        "Mais Apostas",
+        "Avançar"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Palpite...",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "0,00...",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "🥳",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/jogos",
+        "/jogos/:param/select-lotterys",
+        "/jogos/:param/confirmar-pule",
+        "/jogos/:param/select-lotterys-cef"
+      ]
+    },
+    {
+      "route": "/jogos/:jogoId/modalidades",
+      "component_name": "EQ",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_3_select_modality",
+      "title": "MODALIDADE",
+      "back_route": null,
+      "headings": [
+        "MODALIDADE"
+      ],
+      "tabs": [],
+      "buttons": [
+        "x"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Pesquisar...",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/payment-table",
+          "raw_path": "/payment-table",
+          "full_url": "https://api.patrotech.net/api/v1/app/payment-table"
+        }
+      ],
+      "navigates_to": [
+        "/jogos",
+        "/home",
+        "/jogos/:param/gerar-pule",
+        "/jogos/:param/select-date:param`:\"\"}"
+      ]
+    },
+    {
+      "route": "/jogos/:jogoId/modalidades/:modalidadeId",
+      "component_name": "kQ",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_4_colocacao_palpite_valor",
+      "title": "ESCOLHA O VALOR / PREENCHA SEU PALPITE / COLOCAÇÕES",
+      "back_route": null,
+      "headings": [
+        "ESCOLHA O VALOR",
+        "PREENCHA SEU PALPITE",
+        "COLOCAÇÕES",
+        "OPÇÃO TODOS"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Ok",
+        "Surpresinha",
+        "Avançar",
+        "VER REGRAS DE ARREDONDAMENTO",
+        "Limpar",
+        "+5",
+        "+10",
+        "+20",
+        "+50",
+        "Todos",
+        "Cada"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Pesquisar...",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "Palpite...",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "0,00...",
+          "name": null
+        }
+      ],
+      "api_calls": [],
+      "navigates_to": [
+        "/jogos/:param/gerar-pule",
+        "/jogos/:param/modalidades?:param:param"
+      ]
+    },
+    {
+      "route": "/jogos/:jogoId/select-date",
+      "component_name": "qR",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_2_select_date",
+      "title": "SELECIONAR DATA",
+      "back_route": "/jogos",
+      "headings": [
+        "SELECIONAR DATA"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/bet/{param}",
+          "raw_path": "/dates/bet/{u}",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/bet/{param}"
+        }
+      ],
+      "navigates_to": [
+        "/jogos/:param/gerar-pule?category=:param",
+        "/jogos/:param/modalidades?data=:param&category=:param"
+      ]
+    },
+    {
+      "route": "/jogos/:jogoId/select-lotterys",
+      "component_name": "wQ",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_6_select_lotterys",
+      "title": "SELECIONAR LOTERIAS",
+      "back_route": null,
+      "headings": [
+        "SELECIONAR LOTERIAS",
+        "Confirmar aposta"
+      ],
+      "tabs": [],
+      "buttons": [
+        "DESTAQUE",
+        "A mais premiada ·",
+        "Limpar seleção",
+        "Selecionar todos",
+        "APOSTAR",
+        "Não",
+        "Sim"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/lotteries/{param}/{param}?category={param}",
+          "raw_path": "/lotteries/${B}/${r.pule.vale}?category=${r.pule.categoria||r.pule.jogoId}",
+          "full_url": "https://api.patrotech.net/api/v1/app/lotteries/{param}/{param}?category={param}"
+        }
+      ],
+      "navigates_to": [
+        "/jogos/:param/confirmar-pule"
+      ]
+    },
+    {
+      "route": "/jogos/:jogoId/select-lotterys-cef",
+      "component_name": "oP",
+      "auth_required": true,
+      "category": "betting_flow",
+      "flow_stage": "betting_step_6_select_lotterys_cef",
+      "title": "SELECIONAR DIAS",
+      "back_route": null,
+      "headings": [
+        "SELECIONAR DIAS",
+        "Sorte Extra"
+      ],
+      "tabs": [
+        "APOSTA NORMAL",
+        "SORTE EXTRA"
+      ],
+      "buttons": [
+        "Fechar",
+        "SORTE EXTRA?",
+        "APOSTAR"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/lotteries/{param}",
+          "raw_path": "/lotteries/${A}",
+          "full_url": "https://api.patrotech.net/api/v1/app/lotteries/{param}"
+        }
+      ],
+      "navigates_to": [
+        "/jogos/:param/confirmar-pule-cef"
+      ]
+    },
+    {
+      "route": "/jogos/URUGUAIA",
+      "component_name": "IQ",
+      "auth_required": true,
+      "category": "special_games",
+      "flow_stage": "game_uruguaia",
+      "title": "/jogos/URUGUAIA",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "APOSTAR"
+      ],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/jogos/:param/modalidades?data=:param&loterias=:param"
+      ]
+    },
+    {
+      "route": "/notificacoes",
+      "component_name": "mP",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/notificacoes",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Ativado ✅",
+        "Ativar Notificações 🔔"
+      ],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/premiadas",
+      "component_name": "p_",
+      "auth_required": true,
+      "category": "results_prizes",
+      "flow_stage": "premiadas",
+      "title": "{} / PREMIADAS",
+      "back_route": null,
+      "headings": [
+        "{}",
+        "PREMIADAS"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/home",
+        "/premiadas/consultar?data=:param"
+      ]
+    },
+    {
+      "route": "/premiadas/consultar",
+      "component_name": "m_",
+      "auth_required": true,
+      "category": "results_prizes",
+      "flow_stage": "premiadas",
+      "title": "CONSULTAR POR PREMIADAS",
+      "back_route": null,
+      "headings": [
+        "CONSULTAR POR PREMIADAS"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/relatorios/premiadas?data={param}",
+          "raw_path": "/relatorios/premiadas?data=${u}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/premiadas?data={param}"
+        }
+      ],
+      "navigates_to": [
+        "/premiadas"
+      ]
+    },
+    {
+      "route": "/raspadinha",
+      "component_name": "xM",
+      "auth_required": true,
+      "category": "casino_instant",
+      "flow_stage": "game_raspadinha",
+      "title": "Raspadinha da sorte",
+      "back_route": null,
+      "headings": [
+        "Raspadinha da sorte",
+        "R$"
+      ],
+      "tabs": [],
+      "buttons": [
+        "PRÊMIOS",
+        "Raspar agora!",
+        "RASPADINHA",
+        "RASPADINHAS",
+        "R$",
+        "Comprar tentativas!"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/scratch/player",
+          "raw_path": "/scratch/player",
+          "full_url": "https://api.patrotech.net/api/v1/app/scratch/player"
+        },
+        {
+          "method": "POST",
+          "path": "/scratch/bet",
+          "raw_path": "/scratch/bet",
+          "full_url": "https://api.patrotech.net/api/v1/app/scratch/bet"
+        },
+        {
+          "method": "POST",
+          "path": "/scratch/purchase",
+          "raw_path": "/scratch/purchase",
+          "full_url": "https://api.patrotech.net/api/v1/app/scratch/purchase"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/recarga-pix",
+      "component_name": "OR",
+      "auth_required": true,
+      "category": "wallet",
+      "flow_stage": "wallet_pix",
+      "title": "/recarga-pix",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Loterias",
+        "Apenas Cassino",
+        "Bônus indisponível",
+        "Limpar",
+        "+5",
+        "+10",
+        "+20",
+        "+50",
+        "Gerar Pagamento"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": null,
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "0,00",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/recharge/minimum",
+          "raw_path": "/recharge/minimum",
+          "full_url": "https://api.patrotech.net/api/v1/app/recharge/minimum"
+        },
+        {
+          "method": "POST",
+          "path": "/recharge",
+          "raw_path": "/recharge",
+          "full_url": "https://api.patrotech.net/api/v1/app/recharge"
+        }
+      ],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/regras",
+      "component_name": "sP",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "Saques:",
+      "back_route": null,
+      "headings": [
+        "Saques:",
+        "Apostas de 10 prêmios:"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/relatorios",
+      "component_name": "DQ",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "RELATÓRIOS",
+      "back_route": null,
+      "headings": [
+        "RELATÓRIOS"
+      ],
+      "tabs": [],
+      "buttons": [
+        "SALDO",
+        "PULES",
+        "FAZENDINHA",
+        "ROLETINHA",
+        "RASPADINHA",
+        "CASSINO",
+        "AÇÕES",
+        "MOVIMENTO LOTERIAS",
+        "COTAÇÕES"
+      ],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/relatorios/consultar-saldo",
+        "/relatorios/pule",
+        "/relatorios/consultar-fazendinha",
+        "/relatorios/consultar-roletinha",
+        "/relatorios/consultar-raspadinha",
+        "/relatorios/consultar-cassino",
+        "/relatorios/consultar-rifinha",
+        "/relatorios/movimento-loterias",
+        "/relatorios/cotacoes"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-cassino",
+      "component_name": "EP",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "CONSULTAR CASSINO",
+      "back_route": null,
+      "headings": [
+        "CONSULTAR CASSINO"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios",
+        "/relatorios/consultar-cassino/cassino-pule?data=:param"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-cassino/cassino-pule",
+      "component_name": "SP",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "CASSINO",
+      "back_route": null,
+      "headings": [
+        "CASSINO"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/relatorios/cassino?data={param}",
+          "raw_path": "/relatorios/cassino?data=${u}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/cassino?data={param}"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/consultar-cassino"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-fazendinha",
+      "component_name": "V_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "CONSULTAR FAZENDINHA",
+      "back_route": null,
+      "headings": [
+        "CONSULTAR FAZENDINHA"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios",
+        "/relatorios/consultar-fazendinha/fazendinha-pule?data=:param"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-fazendinha/fazendinha-pule",
+      "component_name": "W_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "CONSULTAR FAZENDINHA",
+      "back_route": null,
+      "headings": [
+        "CONSULTAR FAZENDINHA"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar",
+        "PULE #",
+        "Vale",
+        "R$"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/farm?{param}",
+          "raw_path": "/farm?${e}",
+          "full_url": "https://api.patrotech.net/api/v1/app/farm?{param}"
+        },
+        {
+          "method": "GET",
+          "path": "/farm/{param}",
+          "raw_path": "/farm/${e}",
+          "full_url": "https://api.patrotech.net/api/v1/app/farm/{param}"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/consultar-fazendinha"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-raspadinha",
+      "component_name": "BM",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "CONSULTAR RASPADINHA",
+      "back_route": null,
+      "headings": [
+        "CONSULTAR RASPADINHA"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios",
+        "/relatorios/consultar-raspadinha/raspadinha-pule?data=:param"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-raspadinha/raspadinha-pule",
+      "component_name": "CM",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "RASPADINHA",
+      "back_route": null,
+      "headings": [
+        "RASPADINHA"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/relatorios/raspadinha?data={param}",
+          "raw_path": "/relatorios/raspadinha?data=${u}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/raspadinha?data={param}"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/consultar-raspadinha"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-rifinha",
+      "component_name": "KP",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "RIFINHA",
+      "back_route": null,
+      "headings": [
+        "RIFINHA"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/raffles",
+          "raw_path": "/raffles",
+          "full_url": "https://api.patrotech.net/api/v1/app/raffles"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios",
+        "/relatorios/consultar-rifinha/:param"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-rifinha/:idRaffle",
+      "component_name": "WP",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "AÇÕES",
+      "back_route": null,
+      "headings": [
+        "AÇÕES"
+      ],
+      "tabs": [],
+      "buttons": [
+        "TOTAL:",
+        "R$",
+        "Adquira já"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/raffles/{param}/tickets?size={param}&page={param}",
+          "raw_path": "/raffles/{g}/tickets?size={t}&page={c}",
+          "full_url": "https://api.patrotech.net/api/v1/app/raffles/{param}/tickets?size={param}&page={param}"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/consultar-rifinha",
+        "/relatorios/consultar-rifinha/:param/ticket/:param",
+        "/teste-loterias/rifinha"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-rifinha/:idRaffle/ticket/:idRaffleGame",
+      "component_name": "qP",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "AÇÕES",
+      "back_route": null,
+      "headings": [
+        "AÇÕES"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/raffles/tickets/{param}",
+          "raw_path": "/raffles/tickets/${c}",
+          "full_url": "https://api.patrotech.net/api/v1/app/raffles/tickets/{param}"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/consultar-rifinha/:param"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-roletinha",
+      "component_name": "BP",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "CONSULTAR ROLETINHA",
+      "back_route": null,
+      "headings": [
+        "CONSULTAR ROLETINHA"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios",
+        "/relatorios/consultar-roletinha/roletinha-pule?data=:param"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-roletinha/roletinha-pule",
+      "component_name": "CP",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "ROLETINHA",
+      "back_route": null,
+      "headings": [
+        "ROLETINHA"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/relatorios/roletinha?data={param}",
+          "raw_path": "/relatorios/roletinha?data=${u}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/roletinha?data={param}"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/consultar-roletinha"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-saldo",
+      "component_name": "h_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "CONSULTAR SALDO",
+      "back_route": null,
+      "headings": [
+        "CONSULTAR SALDO"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios",
+        "/relatorios/consultar-saldo/saldo?data=:param"
+      ]
+    },
+    {
+      "route": "/relatorios/consultar-saldo/saldo",
+      "component_name": "f_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "SALDO",
+      "back_route": null,
+      "headings": [
+        "SALDO"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/relatorios/saldo?data={param}",
+          "raw_path": "/relatorios/saldo?data=${g}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/saldo?data={param}"
+        },
+        {
+          "method": "GET",
+          "path": "/relatorios/premiadas?data={param}",
+          "raw_path": "/relatorios/premiadas?data=${g}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/premiadas?data={param}"
+        },
+        {
+          "method": "GET",
+          "path": "/relatorios/showball?data={param}",
+          "raw_path": "/relatorios/showball?data=${g}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/showball?data={param}"
+        },
+        {
+          "method": "GET",
+          "path": "/relatorios/cassino/totais?data={param}",
+          "raw_path": "/relatorios/cassino/totais?data=${g}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/cassino/totais?data={param}"
+        }
+      ],
+      "navigates_to": [
+        "/:param/relatorios/consultar-saldo"
+      ]
+    },
+    {
+      "route": "/relatorios/cotacoes",
+      "component_name": "s_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "COTAÇÃO: {} / COTAÇÕES",
+      "back_route": null,
+      "headings": [
+        "COTAÇÃO: {}",
+        "COTAÇÕES"
+      ],
+      "tabs": [
+        "PADRÃO",
+        "SORTE EXTRA"
+      ],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/payment-table",
+          "raw_path": "/payment-table",
+          "full_url": "https://api.patrotech.net/api/v1/app/payment-table"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios"
+      ]
+    },
+    {
+      "route": "/relatorios/movimento-loterias",
+      "component_name": "l_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "MOVIMENTO LOTERIAS",
+      "back_route": null,
+      "headings": [
+        "MOVIMENTO LOTERIAS"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios",
+        "/relatorios/movimento-loterias/movimento?data=:param"
+      ]
+    },
+    {
+      "route": "/relatorios/movimento-loterias/movimento",
+      "component_name": "d_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "Movimento",
+      "back_route": null,
+      "headings": [
+        "Movimento"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/relatorios/movimento?data={param}",
+          "raw_path": "/relatorios/movimento?data=${u}",
+          "full_url": "https://api.patrotech.net/api/v1/app/relatorios/movimento?data={param}"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/movimento-loterias"
+      ]
+    },
+    {
+      "route": "/relatorios/pule",
+      "component_name": "c_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "{} / CONSULTAR PULE",
+      "back_route": null,
+      "headings": [
+        "{}",
+        "CONSULTAR PULE"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Avançar"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Código da pule",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/pule/consultar?:param=:param",
+        "/relatorios"
+      ]
+    },
+    {
+      "route": "/relatorios/pule/consultar",
+      "component_name": "u_",
+      "auth_required": true,
+      "category": "reports",
+      "flow_stage": "reports",
+      "title": "/relatorios/pule/consultar",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Repetir pule",
+        "Imprimir",
+        "Cancelar Pule",
+        "Compartilhar",
+        "PULE #",
+        "Vale",
+        "Cancelada",
+        "Registrada",
+        "R$"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/pules?{param}",
+          "raw_path": "/pules?${e}",
+          "full_url": "https://api.patrotech.net/api/v1/app/pules?{param}"
+        },
+        {
+          "method": "POST",
+          "path": "/pules/cancel",
+          "raw_path": "/pules/cancel",
+          "full_url": "https://api.patrotech.net/api/v1/app/pules/cancel"
+        },
+        {
+          "method": "GET",
+          "path": "/pules/{param}",
+          "raw_path": "/pules/${u.idPule}",
+          "full_url": "https://api.patrotech.net/api/v1/app/pules/{param}"
+        },
+        {
+          "method": "GET",
+          "path": "/pules/{param}?idPuleLottery={param}",
+          "raw_path": "/pules/${e}?idPuleLottery=${t}",
+          "full_url": "https://api.patrotech.net/api/v1/app/pules/{param}?idPuleLottery={param}"
+        }
+      ],
+      "navigates_to": [
+        "/relatorios/pule",
+        "/relatorios/pule?hasSelectedOption={s?\"CONSULTAR POR CÓDIGO\":\"CONSULTAR POR DATA\"}",
+        "/jogos/:param/gerar-pule",
+        "/jogos/:param/select-date"
+      ]
+    },
+    {
+      "route": "/resultados",
+      "component_name": "g_",
+      "auth_required": true,
+      "category": "results_prizes",
+      "flow_stage": "results",
+      "title": "CONSULTAR RESULTADOS",
+      "back_route": null,
+      "headings": [
+        "CONSULTAR RESULTADOS"
+      ],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/dates/report",
+          "raw_path": "/dates/report",
+          "full_url": "https://api.patrotech.net/api/v1/app/dates/report"
+        }
+      ],
+      "navigates_to": [
+        "/resultados/selecionar-loteria?data=:param"
+      ]
+    },
+    {
+      "route": "/resultados/selecionar-loteria",
+      "component_name": "v_",
+      "auth_required": true,
+      "category": "results_prizes",
+      "flow_stage": "results",
+      "title": "SELECIONE A LOTERIA",
+      "back_route": null,
+      "headings": [
+        "SELECIONE A LOTERIA"
+      ],
+      "tabs": [],
+      "buttons": [
+        "AVANÇAR"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/resultados/LOTERIAS/{param}",
+          "raw_path": "/resultados/LOTERIAS/${l}",
+          "full_url": "https://api.patrotech.net/api/v1/app/resultados/LOTERIAS/{param}"
+        }
+      ],
+      "navigates_to": [
+        "/resultados",
+        "/resultados/selecionar-loteria/resultado?data=:param"
+      ]
+    },
+    {
+      "route": "/resultados/selecionar-loteria/resultado",
+      "component_name": "b_",
+      "auth_required": true,
+      "category": "results_prizes",
+      "flow_stage": "results",
+      "title": "RESULTADO",
+      "back_route": null,
+      "headings": [
+        "RESULTADO"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Imprimir",
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/resultados/lotteries?data={param}",
+          "raw_path": "/resultados/lotteries?data=${c}",
+          "full_url": "https://api.patrotech.net/api/v1/app/resultados/lotteries?data={param}"
+        }
+      ],
+      "navigates_to": [
+        "/resultados/selecionar-loteria?data=:param"
+      ]
+    },
+    {
+      "route": "/rifinha",
+      "component_name": "kP",
+      "auth_required": true,
+      "category": "special_games",
+      "flow_stage": "game_rifinha",
+      "title": "/rifinha",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Corre que está acabando!",
+        "COTA: R$"
+      ],
+      "inputs": [],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/raffles",
+          "raw_path": "/raffles",
+          "full_url": "https://api.patrotech.net/api/v1/app/raffles"
+        }
+      ],
+      "navigates_to": [
+        "/rifinha-selecionada"
+      ]
+    },
+    {
+      "route": "/rifinha-selecionada",
+      "component_name": "IP",
+      "auth_required": true,
+      "category": "special_games",
+      "flow_stage": "game_rifinha",
+      "title": "Informações da Ação",
+      "back_route": null,
+      "headings": [
+        "Informações da Ação"
+      ],
+      "tabs": [],
+      "buttons": [
+        "INFO",
+        "+10",
+        "+15",
+        "+20",
+        "+25",
+        "Comprar agora!",
+        "Imprimir",
+        "Compartilhar",
+        "Quero comprar!"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": null,
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/raffles/{param}",
+          "raw_path": "/raffles/{t?.raffle}",
+          "full_url": "https://api.patrotech.net/api/v1/app/raffles/{param}"
+        },
+        {
+          "method": "POST",
+          "path": "/raffles",
+          "raw_path": "/raffles",
+          "full_url": "https://api.patrotech.net/api/v1/app/raffles"
+        }
+      ],
+      "navigates_to": [
+        "/rifinha"
+      ]
+    },
+    {
+      "route": "/roleta",
+      "component_name": "xP",
+      "auth_required": true,
+      "category": "casino_instant",
+      "flow_stage": "game_roleta",
+      "title": "Como jogar",
+      "back_route": null,
+      "headings": [
+        "Como jogar",
+        "Roleta da sorte"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Bora jogar",
+        "Fechar",
+        "TABELA",
+        "PAR",
+        "IMPAR",
+        "ZEBRA!!!",
+        "R$ 0,50",
+        "R$ 1,00",
+        "R$ 2,00",
+        "R$ 5,00",
+        "Quero apostar!"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "0,00...",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        },
+        {
+          "method": "POST",
+          "path": "/roulette/bet",
+          "raw_path": "/roulette/bet",
+          "full_url": "https://api.patrotech.net/api/v1/app/roulette/bet"
+        }
+      ],
+      "navigates_to": [
+        "/home"
+      ]
+    },
+    {
+      "route": "/saque-configurar",
+      "component_name": "U_",
+      "auth_required": true,
+      "category": "wallet",
+      "flow_stage": "wallet_pix",
+      "title": "Novo Saque",
+      "back_route": null,
+      "headings": [
+        "Novo Saque"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Avançar"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Selecione a chave PIX",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": "CPF",
+          "name": null
+        },
+        {
+          "type": "text",
+          "placeholder": null,
+          "name": null
+        }
+      ],
+      "api_calls": [],
+      "navigates_to": [
+        "/saque-listar",
+        "/saque-valor"
+      ]
+    },
+    {
+      "route": "/saque-enviado",
+      "component_name": "N_",
+      "auth_required": true,
+      "category": "wallet",
+      "flow_stage": "wallet_pix",
+      "title": "Solicitação de saque enviada",
+      "back_route": null,
+      "headings": [
+        "Solicitação de saque enviada"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Menu",
+        "Saques"
+      ],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/home",
+        "/saque-listar"
+      ]
+    },
+    {
+      "route": "/saque-listar",
+      "component_name": "w_",
+      "auth_required": true,
+      "category": "wallet",
+      "flow_stage": "wallet_pix",
+      "title": "SAQUES",
+      "back_route": null,
+      "headings": [
+        "SAQUES",
+        "Complete seu perfil",
+        "Confirme seu e-mail"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Complete seu cadastro para sacar",
+        "Sacar",
+        "Complete seu perfil",
+        "Precisamos validar seus dados para manter sua conta ativa.",
+        "SAIR",
+        "ENTENDI",
+        "VALIDAR",
+        "Confirme seu e-mail",
+        "Enviamos um link para o seu e-mail. Toque nele para liberar seus saques.",
+        "É necessário para liberar seus saques.",
+        "ABRIR MEU E-MAIL",
+        "REENVIAR EM {}",
+        "REENVIAR LINK",
+        "ENVIAR LINK",
+        "Trocar e-mail"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Data de nascimento (dd/mm/aaaa)",
+          "name": null
+        },
+        {
+          "type": "email",
+          "placeholder": "E-mail (opcional)",
+          "name": null
+        },
+        {
+          "type": "email",
+          "placeholder": "Seu e-mail",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "GET",
+          "path": "/withdraw",
+          "raw_path": "/withdraw",
+          "full_url": "https://api.patrotech.net/api/v1/app/withdraw"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/saque-configurar",
+        "/?p={w?.collector?.slug}"
+      ]
+    },
+    {
+      "route": "/saque-valor",
+      "component_name": "x_",
+      "auth_required": true,
+      "category": "wallet",
+      "flow_stage": "wallet_pix",
+      "title": "Valor do saque",
+      "back_route": null,
+      "headings": [
+        "Valor do saque"
+      ],
+      "tabs": [],
+      "buttons": [
+        "Selecionar valor máximo",
+        "Avançar",
+        "Entenda o saldo"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "0,00...",
+          "name": null
+        }
+      ],
+      "api_calls": [
+        {
+          "method": "POST",
+          "path": "/withdraw",
+          "raw_path": "/withdraw",
+          "full_url": "https://api.patrotech.net/api/v1/app/withdraw"
+        },
+        {
+          "method": "GET",
+          "path": "/unit-auth?slug={param}",
+          "raw_path": "/unit-auth?slug=${ts()}",
+          "full_url": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}"
+        }
+      ],
+      "navigates_to": [
+        "/saque-listar",
+        "/saque-configurar"
+      ]
+    },
+    {
+      "route": "/sonhos",
+      "component_name": "UQ",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/sonhos",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [
+        "Compartilhar"
+      ],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/jogos"
+      ]
+    },
+    {
+      "route": "/tabela-bichos",
+      "component_name": "EM",
+      "auth_required": true,
+      "category": "utilities",
+      "flow_stage": "utilities_info",
+      "title": "/tabela-bichos",
+      "back_route": null,
+      "headings": [],
+      "tabs": [],
+      "buttons": [],
+      "inputs": [],
+      "api_calls": [],
+      "navigates_to": [
+        "/jogos"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/relatorios/cotacoes",
+  "pathname": "/relatorios/cotacoes",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [],
+  "text_sample": "COTAÇÕES\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nLOTERIAS\nQUININHA\nSENINHA\nLOTINHA",
+  "html_length": 17308,
+  "requested_route": "/relatorios/cotacoes",
+  "captured_at": "2026-11-17T13:33:19.382253+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/megabixo/bingo",
+  "pathname": "/megabixo/bingo",
+  "headings": [],
+  "buttons": [
+    "Show value",
+    "Home",
+    "Close"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": null
+    }
+  ],
+  "text_sample": "Loading...\n\nCarregando\n\nSAIR",
+  "html_length": 16589,
+  "requested_route": "/megabixo/bingo",
+  "captured_at": "2026-11-17T13:32:36.344929+00:00"
+}

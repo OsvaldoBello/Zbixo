@@ -1,0 +1,18 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/fazendinha/selecionar",
+  "pathname": "/fazendinha/selecionar",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "Close"
+  ],
+  "inputs": [],
+  "text_sample": "FAZENDINHA\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nNo momento não existem fazendinhas disponíveis para aposta.\n\n\n\n\nConsulte o seu promotor.\n\nE_ROUTE_NOT_FOUND: Route not found GET /api/v1/app/farms/",
+  "html_length": 17609,
+  "requested_route": "/fazendinha/selecionar",
+  "captured_at": "2026-11-17T13:32:21.673080+00:00"
+}

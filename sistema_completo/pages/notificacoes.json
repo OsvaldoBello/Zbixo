@@ -1,0 +1,18 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/notificacoes",
+  "pathname": "/notificacoes",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "Ativar Notificações 🔔"
+  ],
+  "inputs": [],
+  "text_sample": "MEGABIXO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nNotificações\n\nPara receber alertas importantes, como notificações de premiações, palpites, saques e outros eventos, clique no botão abaixo.\n\nClique no botão abaixo para ativar as notificações.\n\nAtivar Notificações 🔔",
+  "html_length": 16261,
+  "requested_route": "/notificacoes",
+  "captured_at": "2026-11-17T13:33:07.037026+00:00"
+}

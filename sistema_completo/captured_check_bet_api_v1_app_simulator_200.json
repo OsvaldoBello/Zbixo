@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-11-17T13:34:07.931299+00:00",
+  "method": "POST",
+  "url": "https://api.patrotech.net/api/v1/app/simulator",
+  "path": "/api/v1/app/simulator",
+  "query_params": {},
+  "request_post_data": {
+    "amount": 1,
+    "name": "LOTINHA 16D",
+    "colocation": "1 PRÊMIO"
+  },
+  "status": 200,
+  "response": {
+    "cotation": 5000,
+    "award": 5000
+  }
+}

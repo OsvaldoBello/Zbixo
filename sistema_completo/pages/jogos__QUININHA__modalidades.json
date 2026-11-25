@@ -1,0 +1,24 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/jogos/QUININHA/modalidades",
+  "pathname": "/jogos/QUININHA/modalidades",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": "Pesquisar..."
+    }
+  ],
+  "text_sample": "MODALIDADE\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nQUININHA 13D\n\n5.000x\n\nQUININHA 14D\n\n3.900x\n\nQUININHA 15D\n\n2.700x\n\nQUININHA 16D\n\n2.200x\n\nQUININHA 17D\n\n1.600x\n\nQUININHA 18D\n\n1.100x\n\nQUININHA 19D\n\n800x\n\nQUININHA 20D\n\n700x\n\nQUININHA 25D\n\n180x\n\nQUININHA 30D\n\n65x\n\nQUININHA 35D\n\n29x\n\nQUININHA 40D\n\n10x\n\nQUININHA 45D\n\n7x",
+  "html_length": 21935,
+  "requested_route": "/jogos/QUININHA/modalidades",
+  "captured_at": "2026-11-17T13:33:46.769057+00:00"
+}

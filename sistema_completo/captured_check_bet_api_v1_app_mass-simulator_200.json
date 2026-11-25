@@ -1,0 +1,154 @@
+{
+  "captured_at": "2026-11-17T13:34:08.013542+00:00",
+  "method": "POST",
+  "url": "https://api.patrotech.net/api/v1/app/mass-simulator",
+  "path": "/api/v1/app/mass-simulator",
+  "query_params": {},
+  "request_post_data": {
+    "items": [
+      {
+        "id": "sim-1",
+        "amount": 1,
+        "name": "CENTENA",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "123"
+        ]
+      },
+      {
+        "id": "sim-2",
+        "amount": 1,
+        "name": "CENTENA INV",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "123"
+        ]
+      },
+      {
+        "id": "sim-3",
+        "amount": 1,
+        "name": "CENTENA ESQUERDA",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "123"
+        ]
+      },
+      {
+        "id": "sim-4",
+        "amount": 1,
+        "name": "CENTENA INV 4D",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "1234"
+        ]
+      },
+      {
+        "id": "sim-5",
+        "amount": 1,
+        "name": "CENTENA INV 5D",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "1234"
+        ]
+      },
+      {
+        "id": "sim-6",
+        "amount": 1,
+        "name": "CENTENA INV 6D",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "1234"
+        ]
+      },
+      {
+        "id": "sim-7",
+        "amount": 1,
+        "name": "CENTENA INV 7D",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "1234"
+        ]
+      },
+      {
+        "id": "sim-8",
+        "amount": 1,
+        "name": "CENTENA INV 8D",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "1234"
+        ]
+      },
+      {
+        "id": "sim-9",
+        "amount": 1,
+        "name": "CENTENA INV ESQ",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "123"
+        ]
+      },
+      {
+        "id": "sim-10",
+        "amount": 1,
+        "name": "CENTENA INV ESQ 4D",
+        "colocation": "1 PRÊMIO",
+        "hungs": [
+          "1234"
+        ]
+      }
+    ]
+  },
+  "status": 200,
+  "response": [
+    {
+      "id": "sim-1",
+      "award": 800,
+      "cotation": 800
+    },
+    {
+      "id": "sim-2",
+      "award": null,
+      "cotation": null
+    },
+    {
+      "id": "sim-3",
+      "award": 800,
+      "cotation": 800
+    },
+    {
+      "id": "sim-4",
+      "award": null,
+      "cotation": null
+    },
+    {
+      "id": "sim-5",
+      "award": null,
+      "cotation": null
+    },
+    {
+      "id": "sim-6",
+      "award": null,
+      "cotation": null
+    },
+    {
+      "id": "sim-7",
+      "award": null,
+      "cotation": null
+    },
+    {
+      "id": "sim-8",
+      "award": null,
+      "cotation": null
+    },
+    {
+      "id": "sim-9",
+      "award": null,
+      "cotation": null
+    },
+    {
+      "id": "sim-10",
+      "award": null,
+      "cotation": null
+    }
+  ]
+}

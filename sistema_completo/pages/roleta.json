@@ -1,0 +1,34 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/roleta",
+  "pathname": "/roleta",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "PAR",
+    "IMPAR",
+    "ZEBRA!!!",
+    "R$ 0,50",
+    "R$ 1,00",
+    "R$ 2,00",
+    "R$ 5,00",
+    "Quero apostar!",
+    "Close",
+    "Bora jogar"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "name": null,
+      "placeholder": "0,00..."
+    }
+  ],
+  "text_sample": "Loading...\n\nCarregando\n\nMEGABIXO\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nRoletinha da sorte\n\nTABELA\n\nPAR\n\n2x\n\nIMPAR\n\n2x\n\nZEBRA!!!\n\n20x\n\n50x\n\nValor da aposta:\n\nNADA\n\nR$\n\nMínimo: R$ 0,10 | Máximo: R$ 1.000,00\n\nR$ 0,50\nR$ 1,00\nR$ 2,00\nR$ 5,00\nQuero apostar!\nComo jogar\n\nPAR/IMPAR: Paga 2X - Ou seja, se você apostar R$10 e ganhar, você receberá R$20 (os R$ 10 apostados devolvido e R$ 10 de lucro).\n\nBRASÃO/LOGO: Paga 50X - Ou seja, se você apostar R$10 e ganhar, você receberá R$500 (os R$ 10 apostados devolvido e R$ 490 de lucro).\n\nZEBRA: Paga 20X - Ou seja, se você apostar R$10 e ganhar, você receberá R$200 (os R$ 10 apostados devolvido e R$ 190 de lucro).\n* 2x mais chances que a logo/brasão.\n\nBora jogar",
+  "html_length": 92966,
+  "requested_route": "/roleta",
+  "captured_at": "2026-11-17T13:32:30.029923+00:00"
+}

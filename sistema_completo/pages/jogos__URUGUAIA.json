@@ -1,0 +1,32 @@
+{
+  "title": "MEGABIXO",
+  "href": "https://app.mega-bixo.com/jogos/URUGUAIA",
+  "pathname": "/jogos/URUGUAIA",
+  "headings": [],
+  "buttons": [
+    "Home",
+    "PIX",
+    "Toggle Navigation",
+    "Saldo",
+    "URUGUAI",
+    "APOSTAR"
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": null,
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "name": null,
+      "placeholder": null
+    }
+  ],
+  "text_sample": "URUGUAIA\n\nPIX\n\nR$ *****,**\n\n|\n\n*****,**\n\nURUGUAIA\n\nAté o 10º Prêmio\n\nURUGUAI\nLT URUGUAI 15HS\nLT URUGUAI 21HS\nAPOSTAR",
+  "html_length": 17953,
+  "requested_route": "/jogos/URUGUAIA",
+  "captured_at": "2026-11-17T13:32:17.550690+00:00"
+}

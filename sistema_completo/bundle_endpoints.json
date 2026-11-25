@@ -1,0 +1,932 @@
+{
+  "extracted_at": "2026-11-18T12:09:16.950Z",
+  "api_base_url": "https://api.patrotech.net/api/v1/app",
+  "spa_routes": [
+    "*",
+    "/",
+    "/:slug/bingo",
+    "/:slug/casino-games",
+    "/:slug/casino-games/:gameCode",
+    "/:slug/sportsbook",
+    "/amigos",
+    "/atrasados",
+    "/baixar",
+    "/bichos",
+    "/calculadora",
+    "/cassino",
+    "/como-jogar",
+    "/confirmar-email",
+    "/fazendinha",
+    "/fazendinha/selecionar",
+    "/fazendinha/selecionar/pule",
+    "/home",
+    "/horoscopo",
+    "/jogos",
+    "/jogos/:jogoId/confirmar-pule",
+    "/jogos/:jogoId/confirmar-pule-cef",
+    "/jogos/:jogoId/gerar-pule",
+    "/jogos/:jogoId/modalidades",
+    "/jogos/:jogoId/modalidades/:modalidadeId",
+    "/jogos/:jogoId/select-date",
+    "/jogos/:jogoId/select-lotterys",
+    "/jogos/:jogoId/select-lotterys-cef",
+    "/jogos/URUGUAIA",
+    "/notificacoes",
+    "/premiadas",
+    "/premiadas/consultar",
+    "/raspadinha",
+    "/recarga-pix",
+    "/regras",
+    "/relatorios",
+    "/relatorios/consultar-cassino",
+    "/relatorios/consultar-cassino/cassino-pule",
+    "/relatorios/consultar-fazendinha",
+    "/relatorios/consultar-fazendinha/fazendinha-pule",
+    "/relatorios/consultar-raspadinha",
+    "/relatorios/consultar-raspadinha/raspadinha-pule",
+    "/relatorios/consultar-rifinha",
+    "/relatorios/consultar-rifinha/:idRaffle",
+    "/relatorios/consultar-rifinha/:idRaffle/ticket/:idRaffleGame",
+    "/relatorios/consultar-roletinha",
+    "/relatorios/consultar-roletinha/roletinha-pule",
+    "/relatorios/consultar-saldo",
+    "/relatorios/consultar-saldo/saldo",
+    "/relatorios/cotacoes",
+    "/relatorios/movimento-loterias",
+    "/relatorios/movimento-loterias/movimento",
+    "/relatorios/pule",
+    "/relatorios/pule/consultar",
+    "/resultados",
+    "/resultados/selecionar-loteria",
+    "/resultados/selecionar-loteria/resultado",
+    "/rifinha",
+    "/rifinha-selecionada",
+    "/roleta",
+    "/saque-configurar",
+    "/saque-enviado",
+    "/saque-listar",
+    "/saque-valor",
+    "/sonhos",
+    "/tabela-bichos"
+  ],
+  "endpoint_count": 72,
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/balance/change",
+      "raw_expressions": [
+        "/balance/change"
+      ],
+      "category": "wallet_pix",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/balance/change",
+      "payload_examples": [
+        "{jb:v,cassino:y}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/base/domain/{param}",
+      "raw_expressions": [
+        "/base/domain/${e}"
+      ],
+      "category": "tenant_config",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/base/domain/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/base/slug/{param}",
+      "raw_expressions": [
+        "/base/slug/${e}"
+      ],
+      "category": "tenant_config",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/base/slug/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/casino/game-launch",
+      "raw_expressions": [
+        "/casino/game-launch"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/casino/game-launch",
+      "payload_examples": [
+        "{gameCode:e,platform:t,lobbyUrl:n}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/casino/games",
+      "raw_expressions": [
+        "/casino/games"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/casino/games",
+      "payload_examples": [
+        "{params:{vendorCode:e,search:t,page:n}}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/casino/terminate",
+      "raw_expressions": [
+        "/casino/terminate"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/casino/terminate",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/cassino",
+      "raw_expressions": [
+        "/cassino"
+      ],
+      "category": "other",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/cassino",
+      "payload_examples": [
+        "{device:C?\"android\":\"ios\"}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/collector-data/{param}/base/{param}",
+      "raw_expressions": [
+        "/collector-data/{l}/base/{s}"
+      ],
+      "category": "tenant_config",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/collector-data/{param}/base/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet",
+      "raw_expressions": [
+        "/dates/bet"
+      ],
+      "category": "lotteries_schedules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/dates/bet",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/dates/bet/{param}",
+      "raw_expressions": [
+        "/dates/bet/{u}"
+      ],
+      "category": "lotteries_schedules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/dates/bet/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/dates/report",
+      "raw_expressions": [
+        "/dates/report"
+      ],
+      "category": "lotteries_schedules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/dates/report",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/farm",
+      "raw_expressions": [
+        "/farm"
+      ],
+      "category": "fazendinha",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/farm",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/farm?{param}",
+      "raw_expressions": [
+        "/farm?${e}"
+      ],
+      "category": "fazendinha",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/farm?{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/farm/{param}",
+      "raw_expressions": [
+        "/farm/${e}"
+      ],
+      "category": "fazendinha",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/farm/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/farms/{param}",
+      "raw_expressions": [
+        "/farms/${h}"
+      ],
+      "category": "fazendinha",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/farms/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/farms/{param}?idFarm={param}",
+      "raw_expressions": [
+        "/farms/${g}?idFarm=${e}"
+      ],
+      "category": "fazendinha",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/farms/{param}?idFarm={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/friends",
+      "raw_expressions": [
+        "/friends"
+      ],
+      "category": "raffles_social",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/friends",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/horoscope/{param}",
+      "raw_expressions": [
+        "/horoscope/${t?.get}"
+      ],
+      "category": "auxiliary_games",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/horoscope/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/lates/animals",
+      "raw_expressions": [
+        "/lates/animals"
+      ],
+      "category": "auxiliary_games",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/lates/animals",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/lates/list",
+      "raw_expressions": [
+        "/lates/list"
+      ],
+      "category": "auxiliary_games",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/lates/list",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/logo",
+      "raw_expressions": [
+        "/logo"
+      ],
+      "category": "tenant_config",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/logo",
+      "payload_examples": [
+        "{logo:e}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/{param}",
+      "raw_expressions": [
+        "/lotteries/${A}"
+      ],
+      "category": "lotteries_schedules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/lotteries/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/lotteries/{param}/{param}?category={param}",
+      "raw_expressions": [
+        "/lotteries/${wD}/${l}?category=${wD}",
+        "/lotteries/${B}/${r.pule.vale}?category=${r.pule.categoria||r.pule.jogoId}"
+      ],
+      "category": "lotteries_schedules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/lotteries/{param}/{param}?category={param}",
+      "payload_examples": [],
+      "occurrences": 2
+    },
+    {
+      "method": "POST",
+      "path": "/mass-simulator",
+      "raw_expressions": [
+        "/mass-simulator"
+      ],
+      "category": "check_bet_simulator",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/mass-simulator",
+      "payload_examples": [
+        "n"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/modalities",
+      "raw_expressions": [
+        "/modalities"
+      ],
+      "category": "modalities_cotations",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/modalities",
+      "payload_examples": [],
+      "occurrences": 3
+    },
+    {
+      "method": "GET",
+      "path": "/payment-table",
+      "raw_expressions": [
+        "/payment-table"
+      ],
+      "category": "modalities_cotations",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/payment-table",
+      "payload_examples": [],
+      "occurrences": 2
+    },
+    {
+      "method": "POST",
+      "path": "/pule",
+      "raw_expressions": [
+        "/pule"
+      ],
+      "category": "bets_pules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/pule",
+      "payload_examples": [
+        "o"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/pule-out",
+      "raw_expressions": [
+        "/pule-out"
+      ],
+      "category": "bets_pules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/pule-out",
+      "payload_examples": [
+        "o"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/pules?{param}",
+      "raw_expressions": [
+        "/pules?${e}"
+      ],
+      "category": "bets_pules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/pules?{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/pules/{param}",
+      "raw_expressions": [
+        "/pules/${c}",
+        "/pules/${u.idPule}"
+      ],
+      "category": "bets_pules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/pules/{param}",
+      "payload_examples": [],
+      "occurrences": 2
+    },
+    {
+      "method": "GET",
+      "path": "/pules/{param}?idPuleLottery={param}",
+      "raw_expressions": [
+        "/pules/${e}?idPuleLottery=${t}"
+      ],
+      "category": "bets_pules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/pules/{param}?idPuleLottery={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/pules/cancel",
+      "raw_expressions": [
+        "/pules/cancel"
+      ],
+      "category": "bets_pules",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/pules/cancel",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/push/subscription",
+      "raw_expressions": [
+        "/push/subscription"
+      ],
+      "category": "other",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/push/subscription",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/raffles",
+      "raw_expressions": [
+        "/raffles"
+      ],
+      "category": "raffles_social",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/raffles",
+      "payload_examples": [],
+      "occurrences": 2
+    },
+    {
+      "method": "POST",
+      "path": "/raffles",
+      "raw_expressions": [
+        "/raffles"
+      ],
+      "category": "raffles_social",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/raffles",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/raffles/{param}",
+      "raw_expressions": [
+        "/raffles/{t?.raffle}"
+      ],
+      "category": "raffles_social",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/raffles/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/raffles/{param}/tickets?size={param}&page={param}",
+      "raw_expressions": [
+        "/raffles/{g}/tickets?size={t}&page={c}"
+      ],
+      "category": "raffles_social",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/raffles/{param}/tickets?size={param}&page={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/raffles/tickets/{param}",
+      "raw_expressions": [
+        "/raffles/tickets/${c}"
+      ],
+      "category": "raffles_social",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/raffles/tickets/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/random-prize",
+      "raw_expressions": [
+        "/random-prize"
+      ],
+      "category": "auxiliary_games",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/random-prize",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/recharge",
+      "raw_expressions": [
+        "/recharge"
+      ],
+      "category": "wallet_pix",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/recharge",
+      "payload_examples": [
+        "t"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/recharge/minimum",
+      "raw_expressions": [
+        "/recharge/minimum"
+      ],
+      "category": "wallet_pix",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/recharge/minimum",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/cassino?data={param}",
+      "raw_expressions": [
+        "/relatorios/cassino?data=${u}"
+      ],
+      "category": "reports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/cassino?data={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/cassino/totais?data={param}",
+      "raw_expressions": [
+        "/relatorios/cassino/totais?data=${g}"
+      ],
+      "category": "reports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/cassino/totais?data={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/movimento?data={param}",
+      "raw_expressions": [
+        "/relatorios/movimento?data=${u}"
+      ],
+      "category": "reports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/movimento?data={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/premiadas?data={param}",
+      "raw_expressions": [
+        "/relatorios/premiadas?data=${g}",
+        "/relatorios/premiadas?data=${u}"
+      ],
+      "category": "reports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/premiadas?data={param}",
+      "payload_examples": [],
+      "occurrences": 2
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/raspadinha?data={param}",
+      "raw_expressions": [
+        "/relatorios/raspadinha?data=${u}"
+      ],
+      "category": "reports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/raspadinha?data={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/roletinha?data={param}",
+      "raw_expressions": [
+        "/relatorios/roletinha?data=${u}"
+      ],
+      "category": "reports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/roletinha?data={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/saldo?data={param}",
+      "raw_expressions": [
+        "/relatorios/saldo?data=${g}"
+      ],
+      "category": "reports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/saldo?data={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/relatorios/showball?data={param}",
+      "raw_expressions": [
+        "/relatorios/showball?data=${g}"
+      ],
+      "category": "reports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/relatorios/showball?data={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/resultados/LOTERIAS/{param}",
+      "raw_expressions": [
+        "/resultados/LOTERIAS/${l}"
+      ],
+      "category": "results",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/resultados/LOTERIAS/{param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/resultados/lotteries?data={param}",
+      "raw_expressions": [
+        "/resultados/lotteries?data=${c}"
+      ],
+      "category": "results",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/resultados/lotteries?data={param}",
+      "payload_examples": [
+        "{lotteries:n.lotterys.map((e=>e.idLotteryHour))}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/roulette/bet",
+      "raw_expressions": [
+        "/roulette/bet"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/roulette/bet",
+      "payload_examples": [
+        "{value:e,type:p}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/scratch/bet",
+      "raw_expressions": [
+        "/scratch/bet"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/scratch/bet",
+      "payload_examples": [
+        "{}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/scratch/player",
+      "raw_expressions": [
+        "/scratch/player"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/scratch/player",
+      "payload_examples": [
+        "{}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/scratch/purchase",
+      "raw_expressions": [
+        "/scratch/purchase"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/scratch/purchase",
+      "payload_examples": [
+        "{quantity:Number(w.value)}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/showball/game-launch",
+      "raw_expressions": [
+        "/showball/game-launch"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/showball/game-launch",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/simulator",
+      "raw_expressions": [
+        "/simulator"
+      ],
+      "category": "check_bet_simulator",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/simulator",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/sports/game-launch",
+      "raw_expressions": [
+        "/sports/game-launch"
+      ],
+      "category": "casino_sports",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/sports/game-launch",
+      "payload_examples": [
+        "{live:!0,language:\"pt\"}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit",
+      "raw_expressions": [
+        "/unit"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/unit-auth?slug={param}",
+      "raw_expressions": [
+        "/unit-auth?slug=${n}"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth?slug={param}",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit-auth/login",
+      "raw_expressions": [
+        "/unit-auth/login"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth/login",
+      "payload_examples": [
+        "A"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit-auth/password",
+      "raw_expressions": [
+        "/unit-auth/password"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth/password",
+      "payload_examples": [
+        "{tenant:ts(),currentPassword:i,password:c,confirmPassword:f}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit-auth/recover-password",
+      "raw_expressions": [
+        "/unit-auth/recover-password"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth/recover-password",
+      "payload_examples": [
+        "n"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit-auth/refresh-token",
+      "raw_expressions": [
+        "/unit-auth/refresh-token"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit-auth/refresh-token",
+      "payload_examples": [
+        "null"
+      ],
+      "occurrences": 3
+    },
+    {
+      "method": "GET",
+      "path": "/unit/email",
+      "raw_expressions": [
+        "/unit/email"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit/email",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit/email/confirmacao",
+      "raw_expressions": [
+        "/unit/email/confirmacao"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit/email/confirmacao",
+      "payload_examples": [
+        "{token:e}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit/email/verificacao",
+      "raw_expressions": [
+        "/unit/email/verificacao"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit/email/verificacao",
+      "payload_examples": [
+        "{email:e}"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit/kyc/contact-check",
+      "raw_expressions": [
+        "/unit/kyc/contact-check"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit/kyc/contact-check",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/unit/kyc/validate",
+      "raw_expressions": [
+        "/unit/kyc/validate"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit/kyc/validate",
+      "payload_examples": [
+        "e"
+      ],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/unit/promocoes/ofertas",
+      "raw_expressions": [
+        "/unit/promocoes/ofertas"
+      ],
+      "category": "auth_kyc",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/unit/promocoes/ofertas",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "GET",
+      "path": "/withdraw",
+      "raw_expressions": [
+        "/withdraw"
+      ],
+      "category": "wallet_pix",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/withdraw",
+      "payload_examples": [],
+      "occurrences": 1
+    },
+    {
+      "method": "POST",
+      "path": "/withdraw",
+      "raw_expressions": [
+        "/withdraw"
+      ],
+      "category": "wallet_pix",
+      "full_url_example": "https://api.patrotech.net/api/v1/app/withdraw",
+      "payload_examples": [
+        "t"
+      ],
+      "occurrences": 1
+    }
+  ]
+}

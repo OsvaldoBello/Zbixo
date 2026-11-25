@@ -1,0 +1,105 @@
+{
+  "captured_at": "2026-11-17T13:33:53.819676+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/lotteries/LOTINHA",
+  "path": "/api/v1/app/lotteries/LOTINHA",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": [
+    {
+      "idCategory": 15,
+      "title": "LOTINHA",
+      "alert": "",
+      "order": 0,
+      "disabled": 0,
+      "createdAt": "2023-12-24 20:19:45",
+      "lotteries": [
+        {
+          "idLottery": 77,
+          "idCategory": 15,
+          "code": "LOTO-2026-11-17",
+          "title": "LOTO FACIL",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"monday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 1,
+          "executionDate": "2026-11-17",
+          "formatedDate": "17/11/2026"
+        },
+        {
+          "idLottery": 77,
+          "idCategory": 15,
+          "code": "LOTO-2026-11-18",
+          "title": "LOTO FACIL",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"monday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 2,
+          "executionDate": "2026-11-18",
+          "formatedDate": "18/11/2026"
+        },
+        {
+          "idLottery": 77,
+          "idCategory": 15,
+          "code": "LOTO-2026-11-19",
+          "title": "LOTO FACIL",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"monday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 3,
+          "executionDate": "2026-11-19",
+          "formatedDate": "19/11/2026"
+        },
+        {
+          "idLottery": 77,
+          "idCategory": 15,
+          "code": "LOTO-2026-11-20",
+          "title": "LOTO FACIL",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"monday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 4,
+          "executionDate": "2026-11-20",
+          "formatedDate": "20/11/2026"
+        },
+        {
+          "idLottery": 77,
+          "idCategory": 15,
+          "code": "LOTO-2026-11-22",
+          "title": "LOTO FACIL",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"monday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 6,
+          "executionDate": "2026-11-22",
+          "formatedDate": "22/11/2026"
+        },
+        {
+          "idLottery": 77,
+          "idCategory": 15,
+          "code": "LOTO-2026-11-23",
+          "title": "LOTO FACIL",
+          "crazy": 0,
+          "betLockTime": "20:45:00",
+          "executionAt": "[\"tuesday\",\"wednesday\",\"thursday\",\"friday\",\"monday\",\"sunday\"]",
+          "disabled": 0,
+          "createdAt": "2023-12-24 20:19:45",
+          "index": 7,
+          "executionDate": "2026-11-23",
+          "formatedDate": "23/11/2026"
+        }
+      ]
+    }
+  ]
+}

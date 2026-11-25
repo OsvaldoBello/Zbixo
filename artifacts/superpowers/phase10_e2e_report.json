@@ -1,0 +1,425 @@
+{
+  "timestamp": "2026-11-25T12:43:26.535940+00:00",
+  "backend_url": "http://127.0.0.1:3001",
+  "frontend_url": "http://127.0.0.1:5173",
+  "api_tests": [
+    {
+      "test": "GET /api/health",
+      "passed": true,
+      "detail": "status=200"
+    },
+    {
+      "test": "GET /api/v1/app/base/slug/megabixo",
+      "passed": true,
+      "detail": "cashout_tax=0"
+    },
+    {
+      "test": "GET /api/v1/app/base/domain/mega-bixo.com",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/collector-data/ref/base/megabixo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/jogos/payment-table",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/jogos/rules",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/jogos/limits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/jogos/loterias (14 loterias)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/jogos/loterias?category=FEDERAL",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/jogos/simulator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/apostas/mass-simulator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/jogos/atrasados (25 bichos)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/jogos/horoscopo/aries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/auth/register",
+      "passed": true,
+      "detail": "st=201 body={'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjlkYzRmMTU1LWVlYWItNDhlMi1iY2M3LTBjN2MxMGJiOWQ4ZSIsImNwZiI6Ijc2ODc3NDg2MTEwIiwiaWF0IjoxNzk1NjEwNjE5LCJleHAiOjE3OTYyMTU0MTl9.pZcfzbsB3kH6Cd2yNNmiUoIdtQNTffEtPb3Ex_gFFA0', 'refreshToken': '599d377a383ed9d27241a18f919e72daa192d63e4e924386067c4d95a0b8bddd', 'user': {'id': '9dc4f155-eeab-48e2-bcc7-0c7c10bb9d8e', 'idUnit': 1031500, 'nome': 'Jogador E2E API', 'cpf': '76877486110', 'unidade': '#204124', 'codigo': '77205DF', 'slug_friend': '77205DF7', 'saldo': 0}}"
+    },
+    {
+      "test": "POST /api/v1/app/unit (Indicação Amigo)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/unit-auth/login",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/unit-auth/refresh-token",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/unit-auth",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/unit/email/verificacao",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/unit/email/confirmacao",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/unit/kyc/validate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/friends",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/pagamentos/deposito",
+      "passed": true,
+      "detail": "st=200 body={'id': 'c2cd7d6f-e917-4849-b07b-942bdb8cca08', 'paymentIntentId': 'pi_sandbox_c2cd7d6f-e91', 'externalId': 'pi_sandbox_c2cd7d6f-e91', 'qrCode': 'data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%3Crect%20width%3D%22180%22%20height%3D%22180%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%2216%22%20width%3D%2244%22%20height%3D%2244%22%20fill%3D%22%23111%22%2F%3E%3Crect%20x%3D%22120%22%20y%3D%2216%22%20width%3D%2244%22%20height%3D%2244%22%20fill%3D%22%23111%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%22120%22%20width%3D%2244%22%20height%3D%2244%22%20fill%3D%22%23111%22%2F%3E%3Crect%20x%3D%2274%22%20y%3D%2274%22%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%23c9a058%22%2F%3E%3Ctext%20x%3D%2290%22%20y%3D%22172%22%20font-size%3D%228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23333%22%3E00020126580014BR.GOV.BCB.PIX%3C%2Ftext%3E%3C%2Fsvg%3E', 'copiaCola': '00020126580014BR.GOV.BCB.PIX0136zbixo-C2CD7D6FE9174849@pix.sandbox5204000053039865406150.005802BR5913ZBIXO LOTERIAS6009SAO PAULO62070503***6304ZBIX', 'valor': 150, 'amount': 150, 'status': 'PENDING', 'expiresAt': '2026-11-25T13:13:39.923Z', 'expiracao': '2026-11-25T13:13:39.923Z'}"
+    },
+    {
+      "test": "POST /api/pagamentos/sandbox-confirm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/pule (criação)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/pules/cancel (estorno)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/pule (aposta vencedora Grupo 01)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/pule-out (CEF Sorte Extra)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/farms/:date",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/farm (compra Fazendinha)",
+      "passed": true,
+      "detail": "pick=01"
+    },
+    {
+      "test": "POST /api/v1/app/raffles (compra Rifinha)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/scratch/purchase (Raspadinha)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/scratch/bet (Raspadinha 3x3)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/roulette/bet (Roletinha)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/casino/games (24 jogos)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/casino/game-launch (Tigrinho)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/casino/play",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/showball/play (Showball Bingo)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/sports/events",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/sports/bet (Sportsbook)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/resultados (liquidação automática)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/balance/change (PREMIO -> SALDO)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "POST /api/v1/app/withdraw (Saque PIX R$20)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/saldo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/pules",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/premiadas",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/fazendinha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/rifinha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/raspadinha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/roletinha",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/cassino",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/showball",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "GET /api/v1/app/relatorios/esportes",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "ui_steps": [
+    {
+      "screen": "1. RecoveryView",
+      "status": "PASS",
+      "detail": "Tela de recuperação de senha renderizada"
+    },
+    {
+      "screen": "2. RegisterView",
+      "status": "PASS",
+      "detail": "Cadastro concluído com CPF 74990582802"
+    },
+    {
+      "screen": "3. TelaLogin",
+      "status": "PASS",
+      "detail": "Login autenticado com JWT + RefreshToken no localStorage"
+    },
+    {
+      "screen": "4. DashboardView",
+      "status": "PASS",
+      "detail": "Dashboard, saldo e modal Promotora Mariane validados"
+    },
+    {
+      "screen": "5. RecargaPix",
+      "status": "PASS",
+      "detail": "QR Code PIX R$ 200,00 gerado e confirmado no sandbox"
+    },
+    {
+      "screen": "6. PerfilSegurancaView",
+      "status": "PASS",
+      "detail": "Verificação de e-mail e validação KYC concluídas"
+    },
+    {
+      "screen": "7. TipoDeJogoView",
+      "status": "PASS",
+      "detail": "Hub Tipo de Jogo carregado"
+    },
+    {
+      "screen": "8. LoteriasFlow",
+      "status": "PASS",
+      "detail": "Aposta Milhar 1º Prêmio realizada de ponta a ponta"
+    },
+    {
+      "screen": "9. FederalFlow",
+      "status": "PASS",
+      "detail": "Calendário Federal (Quartas e Domingos) validado"
+    },
+    {
+      "screen": "10. QuininhaFlow",
+      "status": "PASS",
+      "detail": "Pule Quininha 13D emitida com sucesso"
+    },
+    {
+      "screen": "11. SeninhaFlow",
+      "status": "PASS",
+      "detail": "Pule Seninha 14D emitida com sucesso"
+    },
+    {
+      "screen": "12. LotinhaFlow",
+      "status": "PASS",
+      "detail": "Pule Lotinha 16D emitida com sucesso"
+    },
+    {
+      "screen": "13. UruguaiaFlow",
+      "status": "PASS",
+      "detail": "Fluxo Uruguaia renderizado"
+    },
+    {
+      "screen": "14. FazendinhaFlow",
+      "status": "PASS",
+      "detail": "Aposta Fazendinha Grupo confirmada"
+    },
+    {
+      "screen": "15. RifinhaView",
+      "status": "PASS",
+      "detail": "Compra de cota da Rifinha e listagem de bilhetes validadas"
+    },
+    {
+      "screen": "16. RaspadinhaFlow",
+      "status": "PASS",
+      "detail": "Compra e raspagem completa de cartela 3x3"
+    },
+    {
+      "screen": "17. RoletinhaFlow",
+      "status": "PASS",
+      "detail": "Giro de Roletinha PAR (MegaBixo) executado"
+    },
+    {
+      "screen": "18. CassinoView",
+      "status": "PASS",
+      "detail": "Jogos de Cassino, Showball Bingo e Sportsbook validados"
+    },
+    {
+      "screen": "19. SonhosView",
+      "status": "PASS",
+      "detail": "Livro dos Sonhos validado"
+    },
+    {
+      "screen": "20. HoroscopoView",
+      "status": "PASS",
+      "detail": "Horóscopo do dia validado"
+    },
+    {
+      "screen": "21. TabelaBichosView",
+      "status": "PASS",
+      "detail": "Tabela dos 25 Bichos validada"
+    },
+    {
+      "screen": "22. CalculadoraView",
+      "status": "PASS",
+      "detail": "Simulador/Calculadora de cotações validado"
+    },
+    {
+      "screen": "23. AtrasadosView",
+      "status": "PASS",
+      "detail": "Ranking de bichos atrasados validado"
+    },
+    {
+      "screen": "24. ResultadosView",
+      "status": "PASS",
+      "detail": "Tela de resultados de extrações validada"
+    },
+    {
+      "screen": "25. PremiadasView",
+      "status": "PASS",
+      "detail": "Tela de pules premiadas validada"
+    },
+    {
+      "screen": "26. CotacoesView & LoteriasCotacaoView",
+      "status": "PASS",
+      "detail": "Tabelas de cotações live validadas"
+    },
+    {
+      "screen": "27. AmigosView",
+      "status": "PASS",
+      "detail": "Tela de indicações e link de convite validada"
+    },
+    {
+      "screen": "28. RelatoriosView",
+      "status": "PASS",
+      "detail": "Relatórios de Saldo, Pules e Jogos validados"
+    },
+    {
+      "screen": "29. SaqueView",
+      "status": "PASS",
+      "detail": "Solicitação de saque PIX R$ 20,00 (taxa 0%) concluída"
+    },
+    {
+      "screen": "30. Logout",
+      "status": "PASS",
+      "detail": "Encerramento de sessão e limpeza de tokens validados"
+    }
+  ],
+  "page_errors": []
+}

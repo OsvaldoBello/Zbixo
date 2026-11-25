@@ -1,0 +1,509 @@
+{
+  "extracted_at": "2026-11-18T12:09:16.952Z",
+  "special_payout_tables": {
+    "LOTINHA": [
+      {
+        "code": "LOT16",
+        "qtd": 16,
+        "normal": 5000,
+        "special": []
+      },
+      {
+        "code": "LOT17",
+        "qtd": 17,
+        "normal": 200,
+        "special": []
+      },
+      {
+        "code": "LOT18",
+        "qtd": 18,
+        "normal": 100,
+        "special": []
+      },
+      {
+        "code": "LOT19",
+        "qtd": 19,
+        "normal": 50,
+        "special": []
+      },
+      {
+        "code": "LOT20",
+        "qtd": 20,
+        "normal": 25,
+        "special": []
+      },
+      {
+        "code": "LOT21",
+        "qtd": 21,
+        "normal": 15,
+        "special": []
+      },
+      {
+        "code": "LOT22",
+        "qtd": 22,
+        "normal": 8,
+        "special": []
+      }
+    ],
+    "SENINHA": [
+      {
+        "code": "SEN14",
+        "qtd": 14,
+        "normal": 5000,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 12
+          },
+          {
+            "hunts": 5,
+            "value": 130
+          },
+          {
+            "hunts": 6,
+            "value": 2500
+          }
+        ]
+      },
+      {
+        "code": "SEN15",
+        "qtd": 15,
+        "normal": 3500,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 8.4
+          },
+          {
+            "hunts": 5,
+            "value": 91
+          },
+          {
+            "hunts": 6,
+            "value": 1750
+          }
+        ]
+      },
+      {
+        "code": "SEN16",
+        "qtd": 16,
+        "normal": 2000,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 4.8
+          },
+          {
+            "hunts": 5,
+            "value": 52
+          },
+          {
+            "hunts": 6,
+            "value": 1000
+          }
+        ]
+      },
+      {
+        "code": "SEN17",
+        "qtd": 17,
+        "normal": 1500,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 3.6
+          },
+          {
+            "hunts": 5,
+            "value": 39
+          },
+          {
+            "hunts": 6,
+            "value": 750
+          }
+        ]
+      },
+      {
+        "code": "SEN18",
+        "qtd": 18,
+        "normal": 850,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 2.04
+          },
+          {
+            "hunts": 5,
+            "value": 22.1
+          },
+          {
+            "hunts": 6,
+            "value": 425
+          }
+        ]
+      },
+      {
+        "code": "SEN19",
+        "qtd": 19,
+        "normal": 650,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 1.56
+          },
+          {
+            "hunts": 5,
+            "value": 16.9
+          },
+          {
+            "hunts": 6,
+            "value": 325
+          }
+        ]
+      },
+      {
+        "code": "SEN20",
+        "qtd": 20,
+        "normal": 500,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 1.2
+          },
+          {
+            "hunts": 5,
+            "value": 13
+          },
+          {
+            "hunts": 6,
+            "value": 250
+          }
+        ]
+      },
+      {
+        "code": "SEN25",
+        "qtd": 25,
+        "normal": 110,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 0.26
+          },
+          {
+            "hunts": 5,
+            "value": 2.86
+          },
+          {
+            "hunts": 6,
+            "value": 55
+          }
+        ]
+      },
+      {
+        "code": "SEN30",
+        "qtd": 30,
+        "normal": 28,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 0.07
+          },
+          {
+            "hunts": 5,
+            "value": 0.73
+          },
+          {
+            "hunts": 6,
+            "value": 14
+          }
+        ]
+      },
+      {
+        "code": "SEN35",
+        "qtd": 35,
+        "normal": 8,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 0.04
+          },
+          {
+            "hunts": 5,
+            "value": 0.21
+          },
+          {
+            "hunts": 6,
+            "value": 4
+          }
+        ]
+      },
+      {
+        "code": "SEN40",
+        "qtd": 40,
+        "normal": 5,
+        "special": [
+          {
+            "hunts": 4,
+            "value": 0.01
+          },
+          {
+            "hunts": 5,
+            "value": 0.13
+          },
+          {
+            "hunts": 6,
+            "value": 2.5
+          }
+        ]
+      }
+    ],
+    "QUININHA": [
+      {
+        "code": "QUI13",
+        "qtd": 13,
+        "normal": 5000,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 10
+          },
+          {
+            "hunts": 4,
+            "value": 129.5
+          },
+          {
+            "hunts": 5,
+            "value": 3250
+          }
+        ]
+      },
+      {
+        "code": "QUI14",
+        "qtd": 14,
+        "normal": 3900,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 7.8
+          },
+          {
+            "hunts": 4,
+            "value": 101.01
+          },
+          {
+            "hunts": 5,
+            "value": 2535
+          }
+        ]
+      },
+      {
+        "code": "QUI15",
+        "qtd": 15,
+        "normal": 2700,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 5.4
+          },
+          {
+            "hunts": 4,
+            "value": 69.93
+          },
+          {
+            "hunts": 5,
+            "value": 1755
+          }
+        ]
+      },
+      {
+        "code": "QUI16",
+        "qtd": 16,
+        "normal": 2200,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 4.4
+          },
+          {
+            "hunts": 4,
+            "value": 56.98
+          },
+          {
+            "hunts": 5,
+            "value": 1430
+          }
+        ]
+      },
+      {
+        "code": "QUI17",
+        "qtd": 17,
+        "normal": 1600,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 3.2
+          },
+          {
+            "hunts": 4,
+            "value": 41.44
+          },
+          {
+            "hunts": 5,
+            "value": 1040
+          }
+        ]
+      },
+      {
+        "code": "QUI18",
+        "qtd": 18,
+        "normal": 1100,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 2.2
+          },
+          {
+            "hunts": 4,
+            "value": 28.49
+          },
+          {
+            "hunts": 5,
+            "value": 715
+          }
+        ]
+      },
+      {
+        "code": "QUI19",
+        "qtd": 19,
+        "normal": 800,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 1.6
+          },
+          {
+            "hunts": 4,
+            "value": 20.72
+          },
+          {
+            "hunts": 5,
+            "value": 520
+          }
+        ]
+      },
+      {
+        "code": "QUI20",
+        "qtd": 20,
+        "normal": 700,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 1.4
+          },
+          {
+            "hunts": 4,
+            "value": 18.13
+          },
+          {
+            "hunts": 5,
+            "value": 455
+          }
+        ]
+      },
+      {
+        "code": "QUI25",
+        "qtd": 25,
+        "normal": 180,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 0.36
+          },
+          {
+            "hunts": 4,
+            "value": 4.66
+          },
+          {
+            "hunts": 5,
+            "value": 117
+          }
+        ]
+      },
+      {
+        "code": "QUI30",
+        "qtd": 30,
+        "normal": 65,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 0.13
+          },
+          {
+            "hunts": 4,
+            "value": 1.68
+          },
+          {
+            "hunts": 5,
+            "value": 42.25
+          }
+        ]
+      },
+      {
+        "code": "QUI35",
+        "qtd": 35,
+        "normal": 29,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 0.06
+          },
+          {
+            "hunts": 4,
+            "value": 0.75
+          },
+          {
+            "hunts": 5,
+            "value": 18.85
+          }
+        ]
+      },
+      {
+        "code": "QUI40",
+        "qtd": 40,
+        "normal": 10,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 0.02
+          },
+          {
+            "hunts": 4,
+            "value": 0.26
+          },
+          {
+            "hunts": 5,
+            "value": 6.5
+          }
+        ]
+      },
+      {
+        "code": "QUI45",
+        "qtd": 45,
+        "normal": 7,
+        "special": [
+          {
+            "hunts": 3,
+            "value": 0.01
+          },
+          {
+            "hunts": 4,
+            "value": 0.18
+          },
+          {
+            "hunts": 5,
+            "value": 4.55
+          }
+        ]
+      }
+    ]
+  }
+}

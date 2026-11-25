@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-11-17T13:33:56.578577+00:00",
+  "method": "GET",
+  "url": "https://api.patrotech.net/api/v1/app/horoscope/capricornio",
+  "path": "/api/v1/app/horoscope/capricornio",
+  "query_params": {},
+  "request_post_data": null,
+  "status": 200,
+  "response": {
+    "idHoroscope": 12653,
+    "sign": "capricornio",
+    "description": "Um combinado bom também respeita o seu limite, tá? A conjunção de Marte e Júpiter pode dar coragem pra assumir compromissos, mas você não precisa carregar tudo. Antes de dizer sim, esclareça o que cabe a cada pessoa, porque confiança também se constrói com reciprocidade. Pergunte qual apoio você pode receber.",
+    "grupo": "21",
+    "dezena": "82",
+    "centena": "682",
+    "milhar": "1682",
+    "bicho": "Touro",
+    "createdAt": "2026-11-17 00:00:45",
+    "updatedAt": "2026-11-17 00:00:45"
+  }
+}
