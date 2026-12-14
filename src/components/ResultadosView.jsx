@@ -164,7 +164,8 @@ function buildLocalFallbackResultados(dateISO) {
 
 function normalizeResultItem(item, dateFallback) {
   const lotSlug = String(item.loteria || item.loteria_slug || 'rio_federal').toLowerCase();
-  const lotObj = LOTERIAS.find(l => l.slug === lotSlug || l.id === lotSlug || lotSlug.includes(l.id));
+  const lotObj = LOTERIAS.find(l => l.slug === lotSlug || l.id === lotSlug)
+    || LOTERIAS.find(l => lotSlug.includes(l.id));
   const horObj = HORARIOS_EXTRACAO.find(h => h.codigo === item.horario_codigo || h.id === item.horario_codigo);
   const premios = expandTo10Prizes(item.premios, item.numeros);
   const numeroGanhador = item.numero_ganhador || item.numeroGanhador || premios[0]?.milhar || '';
@@ -173,6 +174,8 @@ function normalizeResultItem(item, dateFallback) {
     : Array.isArray(item.dezenasSorteadas)
       ? item.dezenasSorteadas
       : [];
+  const rawDate = item.data || dateFallback || '';
+  const cleanDate = String(rawDate).slice(0, 10);
 
   return {
     id: item.id || `${lotSlug}-${item.horario_codigo || item.hora}`,
@@ -180,7 +183,7 @@ function normalizeResultItem(item, dateFallback) {
     loteriaNome: item.loteriaNome || lotObj?.nome || lotSlug.toUpperCase(),
     horario_codigo: item.horario_codigo || horObj?.codigo || '',
     horarioNome: item.horarioNome || horObj?.nome || `${(lotObj?.nome || lotSlug).toUpperCase()} ${item.hora || ''}`,
-    data: item.data || dateFallback,
+    data: cleanDate,
     hora: item.hora || horObj?.hora || '',
     fonte: item.fonte || 'simulador',
     concurso: item.concurso ?? null,
@@ -216,6 +219,7 @@ function ResultadosView({ onBack, onMenuOpen, currentUser, setAppView, refreshUs
   const [syncingLive, setSyncingLive] = useState(false);
   const [sseConnected, setSseConnected] = useState(false);
   const [sourceLabel, setSourceLabel] = useState('api');
+  const [realtimeStatus, setRealtimeStatus] = useState(null);
 
   const toast = useToast();
   const saldo = currentUser?.saldo || 0;
@@ -227,15 +231,14 @@ function ResultadosView({ onBack, onMenuOpen, currentUser, setAppView, refreshUs
         data: dateVal,
         loteria: lotVal || undefined,
       });
+      if (res?.realtime) setRealtimeStatus(res.realtime);
       const rows = Array.isArray(res) ? res : (res?.resultados || res?.data || []);
       if (rows.length > 0) {
         setResultados(rows.map(r => normalizeResultItem(r, dateVal)));
         setSourceLabel(res?.source === 'db' ? 'oficial' : 'api');
       } else {
-        let fb = buildLocalFallbackResultados(dateVal);
-        if (lotVal) fb = fb.filter(r => r.loteria === lotVal);
-        setResultados(fb);
-        setSourceLabel('local');
+        setResultados([]);
+        setSourceLabel(res?.source || 'api');
       }
     } catch {
       let fb = buildLocalFallbackResultados(dateVal);
@@ -279,6 +282,7 @@ function ResultadosView({ onBack, onMenuOpen, currentUser, setAppView, refreshUs
     setSyncingLive(true);
     try {
       const resp = await api.syncResultadosLive({ data: selectedDate, force: true });
+      if (resp?.providers || resp?.sla) setRealtimeStatus(resp);
       await carregarResultados(selectedDate, selectedLoteria);
       await refreshUserBalance?.();
       toast({
@@ -341,7 +345,7 @@ function ResultadosView({ onBack, onMenuOpen, currentUser, setAppView, refreshUs
   }, [resultados]);
 
   const resultadosFiltrados = useMemo(() => {
-    const isReal = (f) => ['caixa_oficial', 'caixa_guidi', 'caixa_mirror', 'resultadofacil', 'deunoposte'].includes(String(f || '').toLowerCase());
+    const isReal = (f) => ['caixa_oficial', 'caixa_guidi', 'caixa_mirror', 'zbixo_oficial', 'resultadofacil', 'deunoposte', 'bichors'].includes(String(f || '').toLowerCase());
     const base = selectedHorario
       ? resultados.filter(r => (r.horario_codigo || r.horarioNome) === selectedHorario)
       : resultados;
@@ -372,12 +376,27 @@ function ResultadosView({ onBack, onMenuOpen, currentUser, setAppView, refreshUs
 
       <Box bg="white" p={4} borderBottom="1px solid" borderColor="gray.200">
         <Flex justify="space-between" align="center" mb={3} gap={2} flexWrap="wrap">
-          <HStack spacing={2}>
+          <HStack spacing={2} flexWrap="wrap">
             <Icon as={FaCalendarDays} color="#000080" />
             <Text fontWeight="bold" fontSize="sm">Filtrar Extrações</Text>
             <Badge colorScheme={sseConnected ? 'green' : 'teal'} fontSize="9px">
               {sseConnected ? 'Tempo Real (SSE)' : 'Ao vivo'}
             </Badge>
+            {realtimeStatus && (
+              <HStack spacing={1.5}>
+                <Badge
+                  colorScheme={realtimeStatus.sla?.slaCompliant ? 'green' : 'orange'}
+                  fontSize="9px"
+                >
+                  SLA ≤ 10 min
+                </Badge>
+                <Text fontSize="10px" color="gray.500">
+                  {realtimeStatus.lastSyncAt || realtimeStatus.syncedAt
+                    ? `Última sync: ${new Date(realtimeStatus.lastSyncAt || realtimeStatus.syncedAt).toLocaleTimeString('pt-BR', { timeZone: 'America/Sao_Paulo' })}`
+                    : 'Sincronizando...'}
+                </Text>
+              </HStack>
+            )}
           </HStack>
           <HStack spacing={2} flexWrap="wrap">
             <Button
@@ -483,7 +502,17 @@ function ResultadosView({ onBack, onMenuOpen, currentUser, setAppView, refreshUs
         </Flex>
       ) : resultadosFiltrados.length === 0 ? (
         <Box p={8} textAlign="center">
-          <Text color="gray.500" fontSize="sm">Nenhum resultado encontrado para os filtros selecionados.</Text>
+          <Text color="gray.600" fontSize="sm" mb={3}>
+            Sorteio oficial para a data/loteria selecionada ainda não foi divulgado.
+          </Text>
+          <Button
+            size="sm"
+            colorScheme="blue"
+            onClick={handleSyncLive}
+            isLoading={syncingLive}
+          >
+            Sincronizar Real Agora
+          </Button>
         </Box>
       ) : (
         <VStack spacing={4} p={3} align="stretch">
@@ -515,24 +544,30 @@ function ResultadosView({ onBack, onMenuOpen, currentUser, setAppView, refreshUs
                   colorScheme={
                     String(item.fonte || '').startsWith('caixa')
                       ? 'blue'
-                      : ['resultadofacil', 'deunoposte'].includes(String(item.fonte || ''))
-                        ? 'green'
-                        : sourceLabel === 'local'
-                          ? 'yellow'
-                          : 'gray'
+                      : item.fonte === 'zbixo_oficial'
+                        ? 'purple'
+                        : ['resultadofacil', 'deunoposte', 'bichors'].includes(String(item.fonte || ''))
+                          ? 'green'
+                          : sourceLabel === 'local'
+                            ? 'yellow'
+                            : 'gray'
                   }
                   mr={2}
                   fontSize="9px"
                 >
                   {item.fonte === 'caixa_oficial'
-                    ? 'CAIXA OFICIAL'
+                    ? 'CAIXA OFICIAL (BANCO)'
                     : String(item.fonte || '').startsWith('caixa')
                       ? 'CAIXA LIVE'
-                      : item.fonte === 'resultadofacil'
-                        ? 'RESULTADO FÁCIL'
-                        : item.fonte === 'deunoposte'
-                          ? 'DEU NO POSTE'
-                          : '1º ao 10º'}
+                      : item.fonte === 'zbixo_oficial'
+                        ? 'ZBIXO OFICIAL'
+                        : item.fonte === 'resultadofacil'
+                          ? 'RESULTADO FÁCIL'
+                          : item.fonte === 'deunoposte'
+                            ? 'DEU NO POSTE'
+                            : item.fonte === 'bichors'
+                              ? 'BICHO RS'
+                              : '1º ao 10º'}
                 </Badge>
                 <Icon as={FaCopy} cursor="pointer" onClick={() => copiarResultado(item)} title="Copiar resultado" />
               </Flex>

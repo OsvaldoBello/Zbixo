@@ -69,14 +69,14 @@ flowchart LR
 
 ---
 
-## 3. Tabela de Failover & Precedência
+## 3. Tabela de Failover, Prioridade de Fontes & SLA (≤ 10 min)
 
-| Domínio | Provedor Primário | Fallbacks | Cache TTL | Regra de Precedência |
+| Domínio | Provedor Primário | Fallbacks | Cache TTL | Prioridade & Precedência |
 |---|---|---|---|---|
-| **Caixa (Federal, Quina, Mega-Sena, Lotofácil)** | `servicebus2.caixa.gov.br/portaldeloterias/api/{mod}` | 1) `api.guidi.dev.br/loteria/{mod}`<br>2) `loteriascaixa-api.herokuapp.com/api/{mod}` | 120s | `caixa_*` sempre sobrescreve `simulador`; bilhetes da Federal usam últimos 4 dígitos como milhar |
-| **Jogo do Bicho (14 bancas)** | `resultadofacil.com.br/resultado-do-jogo-do-bicho/{UF}` | `deunoposte.com.br` (`/`, `/loteria-nacional`, `/lotep`) | 60s | Ignora linhas `Soma`/`Multiplicação`; `resultadofacil`/`deunoposte` nunca são sobrescritos pelo simulador |
+| **Caixa Direta (Federal, Quina, Mega-Sena, Lotofácil)** | `servicebus2.caixa.gov.br/portaldeloterias/api/{mod}[/{concurso}]` (headers oficiais + 2 retries + sonda `/{proximoConcurso}` + backfill 3 concursos) | 1) `api.guidi.dev.br/loteria/{mod}`<br>2) `loteriascaixa-api.herokuapp.com/api/{mod}` (desativáveis via `CAIXA_DIRECT_ONLY=true`) | 45s | `caixa_oficial` (100) > `caixa_guidi` (85) > `caixa_mirror` (80) > `resultadofacil`/`deunoposte` (60) > `simulador` (10); Federal usa últimos 4 dígitos como milhar e `horarioCodigo: lt_federal_20` |
+| **Jogo do Bicho (14 bancas)** | `resultadofacil.com.br/resultado-do-jogo-do-bicho/{UF}` | `deunoposte.com.br` (`/`, `/loteria-nacional`, `/lotep`) | 60s | Ignora linhas `Soma`/`Multiplicação`; `FEDERAL` mapeado apenas no RJ para não sobrescrever `caixa_oficial`; simulador nunca substitui feed real |
 | **Esportes Ao Vivo** | `site.api.espn.com/apis/site/v2/sports/soccer/{league}/scoreboard` | Fallback local estático quando offline/`NODE_ENV=test` | 90s | Partidas `state === 'post'` liquidam automaticamente bilhetes `OPEN` pelo placar oficial |
-| **Tempo Real (Push)** | `GET /api/resultados/stream` (SSE) | Polling 20s em `ResultadosView` se SSE cair | — | Heartbeat a cada 25s; broadcast imediato em `draw_published` e `sync_completed` |
+| **Tempo Real (Push & SLA)** | `GET /api/resultados/stream` (SSE) + Scheduler (120s normal, 60s burst 19:50–21:30 BRT) | Polling 20s em `ResultadosView` se SSE cair | — | **SLA máximo de 10 minutos (600s)**: `ZBIXO_SYNC_INTERVAL_MS` limitado a `[30s, 300s]`; `allowSimulatedFallback=false` impede liquidação prematura com simulador em produção |
 
 ---
 

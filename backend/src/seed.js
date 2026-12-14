@@ -5,7 +5,7 @@ const pool = require('./db');
 const LOTERIAS_SEED = [
   { slug: 'rio_federal', nome: 'RIO/FEDERAL', uf: 'RJ', tipo: 'tradicional', ordem: 1 },
   { slug: 'nacional', nome: 'NACIONAL', uf: 'BR', tipo: 'tradicional', ordem: 2 },
-  { slug: 'barao', nome: 'BARÃO', uf: 'BR', tipo: 'tradicional', ordem: 3 },
+  { slug: 'zbixo_24h', nome: 'ZBIXO 24H', uf: 'BR', tipo: 'propria', ordem: 3 },
   { slug: 'look', nome: 'LOOK/GOIAS', uf: 'GO', tipo: 'tradicional', ordem: 4 },
   { slug: 'lotep', nome: 'LOTEP', uf: 'PB', tipo: 'tradicional', ordem: 5 },
   { slug: 'bahia', nome: 'BAHIA', uf: 'BA', tipo: 'tradicional', ordem: 6 },
@@ -15,36 +15,36 @@ const LOTERIAS_SEED = [
   { slug: 'mg', nome: 'MINAS-GERAIS', uf: 'MG', tipo: 'tradicional', ordem: 10 },
   { slug: 'boasorte', nome: 'BOASORTE/GOIAS', uf: 'GO', tipo: 'tradicional', ordem: 11 },
   { slug: 'capital', nome: 'CAPITAL', uf: 'RJ', tipo: 'tradicional', ordem: 12 },
-  { slug: 'tradicional', nome: 'TRADICIONAL', uf: 'BR', tipo: 'tradicional', ordem: 13 },
-  { slug: 'trivo', nome: 'TRIVO', uf: 'BR', tipo: 'tradicional', ordem: 14 },
+  { slug: 'zbixo_prime', nome: 'ZBIXO PRIME', uf: 'BR', tipo: 'propria', ordem: 13 },
+  { slug: 'zbixo_turbo', nome: 'ZBIXO TURBO', uf: 'BR', tipo: 'propria', ordem: 14 },
 ];
 
 const ALL_DAYS = [0, 1, 2, 3, 4, 5, 6];
 const MON_SAT = [1, 2, 3, 4, 5, 6];
 const FEDERAL_DAYS = [0, 3]; // Domingo e Quarta (GET /dates/bet/FEDERAL)
 
-const BARAO_HOURS = Array.from({ length: 24 }, (_, idx) => {
+const ZBIXO_24H_HOURS = Array.from({ length: 24 }, (_, idx) => {
   const hour = (idx + 1) % 24;
   const hh = String(hour).padStart(2, '0');
   const closeHour = hour === 0 ? 23 : hour - 1;
   const chh = String(closeHour).padStart(2, '0');
   return {
-    loteria_slug: 'barao',
-    codigo: `lt_barao_${hh}`,
-    nome: `BARÃO ${hh}HS`,
+    loteria_slug: 'zbixo_24h',
+    codigo: `lt_zbixo24_${hh}`,
+    nome: `ZBIXO 24H ${hh}HS`,
     hora_sorteio: `${hh}:00`,
     hora_fechamento: `${chh}:55`,
     dias_semana: ALL_DAYS,
   };
 });
 
-const TRADICIONAL_HOURS = [9, 10, 11, 12, 13, 14, 18, 19, 20, 21, 22, 23].map((hour) => {
+const ZBIXO_PRIME_HOURS = [9, 10, 11, 12, 13, 14, 18, 19, 20, 21, 22, 23].map((hour) => {
   const hh = String(hour).padStart(2, '0');
   const chh = String(hour - 1).padStart(2, '0');
   return {
-    loteria_slug: 'tradicional',
-    codigo: `lt_tradicional_${hh}`,
-    nome: `TRADICIONAL ${hh}HS`,
+    loteria_slug: 'zbixo_prime',
+    codigo: `lt_zbixoprime_${hh}`,
+    nome: `ZBIXO PRIME ${hh}HS`,
     hora_sorteio: `${hh}:00`,
     hora_fechamento: `${chh}:55`,
     dias_semana: ALL_DAYS,
@@ -73,8 +73,8 @@ const HORARIOS_SEED = [
   { loteria_slug: 'nacional', codigo: 'lt_nacional_21', nome: 'LT NACIONAL 21HS', hora_sorteio: '21:00', hora_fechamento: '20:55', dias_semana: ALL_DAYS },
   { loteria_slug: 'nacional', codigo: 'lt_nacional_23', nome: 'LT NACIONAL 23HS', hora_sorteio: '23:00', hora_fechamento: '22:55', dias_semana: ALL_DAYS },
 
-  // BARÃO (01HS..23HS, 00HS)
-  ...BARAO_HOURS,
+  // ZBIXO 24H (01HS..23HS, 00HS)
+  ...ZBIXO_24H_HOURS,
 
   // LOOK/GOIAS (07HS, 09HS, 11HS, 14HS, 16HS, 18HS, 19HS, 21HS, 23HS)
   { loteria_slug: 'look', codigo: 'lt_look_07', nome: 'LT LOOK 07HS', hora_sorteio: '07:20', hora_fechamento: '07:15', dias_semana: ALL_DAYS },
@@ -147,20 +147,20 @@ const HORARIOS_SEED = [
   { loteria_slug: 'capital', codigo: 'lt_capital_14', nome: 'CAPITAL 14HS', hora_sorteio: '14:00', hora_fechamento: '13:55', dias_semana: ALL_DAYS },
   { loteria_slug: 'capital', codigo: 'lt_capital_18', nome: 'CAPITAL 18HS', hora_sorteio: '18:00', hora_fechamento: '17:55', dias_semana: ALL_DAYS },
 
-  // TRADICIONAL (09HS..14HS, 18HS..23HS)
-  ...TRADICIONAL_HOURS,
+  // ZBIXO PRIME (09HS..14HS, 18HS..23HS)
+  ...ZBIXO_PRIME_HOURS,
 
-  // TRIVO (01HS, 05HS, 07HS, 09HS, 11HS, 13HS, 15HS, 18HS, 20HS, 22HS)
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_01', nome: 'TRIVO 01HS', hora_sorteio: '01:00', hora_fechamento: '00:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_05', nome: 'TRIVO 05HS', hora_sorteio: '05:00', hora_fechamento: '04:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_07', nome: 'TRIVO 07HS', hora_sorteio: '07:00', hora_fechamento: '06:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_09', nome: 'TRIVO 09HS', hora_sorteio: '09:00', hora_fechamento: '08:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_11', nome: 'TRIVO 11HS', hora_sorteio: '11:00', hora_fechamento: '10:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_13', nome: 'TRIVO 13HS', hora_sorteio: '13:00', hora_fechamento: '12:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_15', nome: 'TRIVO 15HS', hora_sorteio: '15:00', hora_fechamento: '14:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_18', nome: 'TRIVO 18HS', hora_sorteio: '18:00', hora_fechamento: '17:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_20', nome: 'TRIVO 20HS', hora_sorteio: '20:00', hora_fechamento: '19:55', dias_semana: ALL_DAYS },
-  { loteria_slug: 'trivo', codigo: 'lt_trivo_22', nome: 'TRIVO 22HS', hora_sorteio: '22:00', hora_fechamento: '21:55', dias_semana: ALL_DAYS },
+  // ZBIXO TURBO (01HS, 05HS, 07HS, 09HS, 11HS, 13HS, 15HS, 18HS, 20HS, 22HS)
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_01', nome: 'ZBIXO TURBO 01HS', hora_sorteio: '01:00', hora_fechamento: '00:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_05', nome: 'ZBIXO TURBO 05HS', hora_sorteio: '05:00', hora_fechamento: '04:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_07', nome: 'ZBIXO TURBO 07HS', hora_sorteio: '07:00', hora_fechamento: '06:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_09', nome: 'ZBIXO TURBO 09HS', hora_sorteio: '09:00', hora_fechamento: '08:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_11', nome: 'ZBIXO TURBO 11HS', hora_sorteio: '11:00', hora_fechamento: '10:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_13', nome: 'ZBIXO TURBO 13HS', hora_sorteio: '13:00', hora_fechamento: '12:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_15', nome: 'ZBIXO TURBO 15HS', hora_sorteio: '15:00', hora_fechamento: '14:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_18', nome: 'ZBIXO TURBO 18HS', hora_sorteio: '18:00', hora_fechamento: '17:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_20', nome: 'ZBIXO TURBO 20HS', hora_sorteio: '20:00', hora_fechamento: '19:55', dias_semana: ALL_DAYS },
+  { loteria_slug: 'zbixo_turbo', codigo: 'lt_zbixoturbo_22', nome: 'ZBIXO TURBO 22HS', hora_sorteio: '22:00', hora_fechamento: '21:55', dias_semana: ALL_DAYS },
 ];
 
 const COLOCACOES_SEED = [
@@ -421,6 +421,14 @@ async function runSeed(customPool = pool) {
   const client = await customPool.connect();
   try {
     await client.query('BEGIN');
+
+    await client.query(
+      `UPDATE public.horarios_extracao SET ativo = FALSE
+       WHERE loteria_id IN (SELECT id FROM public.loterias WHERE slug IN ('barao', 'tradicional', 'trivo'))`
+    );
+    await client.query(
+      `UPDATE public.loterias SET ativo = FALSE WHERE slug IN ('barao', 'tradicional', 'trivo')`
+    );
 
     for (const l of LOTERIAS_SEED) {
       await client.query(

@@ -50,7 +50,10 @@ function mapHeadingToCanonical(uf, headingText) {
   const hh = time?.hh || '';
 
   if (upper.includes('FEDERAL')) {
-    return { loteria: 'rio_federal', horarioCodigo: 'lt_federal_20', hora: '20:00', horarioNome: 'FEDERAL 20HS' };
+    if (String(uf).toUpperCase() === 'RJ') {
+      return { loteria: 'rio_federal', horarioCodigo: 'lt_federal_20', hora: '20:00', horarioNome: 'FEDERAL 20HS' };
+    }
+    return null;
   }
 
   switch (String(uf).toUpperCase()) {
@@ -90,6 +93,9 @@ function mapHeadingToCanonical(uf, headingText) {
       return null;
     }
     case 'PB': {
+      if (upper.includes('CAMPINA') || (upper.includes('PB') && !upper.includes('LOTEP'))) {
+        return null;
+      }
       if (['09', '10', '12', '15', '18', '20'].includes(hh)) {
         return { loteria: 'lotep', horarioCodigo: `lt_lotep_${hh}`, hora: time?.hhmm || `${hh}:00`, horarioNome: `LT LOTEP ${hh}HS` };
       }
@@ -111,6 +117,8 @@ function mapHeadingToCanonical(uf, headingText) {
       return null;
     }
     case 'RS': {
+      if (hh === '09') return { loteria: 'sorte', horarioCodigo: 'lt_sorte_09', hora: '09:00', horarioNome: 'LT SORTE 09HS' };
+      if (hh === '11') return { loteria: 'sorte', horarioCodigo: 'lt_sorte_11', hora: '11:00', horarioNome: 'LT SORTE 11HS' };
       if (hh === '14') return { loteria: 'sorte', horarioCodigo: 'lt_sorte_14', hora: '14:00', horarioNome: 'LT SORTE 14HS' };
       if (['18', '19'].includes(hh)) return { loteria: 'sorte', horarioCodigo: 'lt_sorte_18', hora: '18:00', horarioNome: 'LT SORTE 18HS' };
       return null;
@@ -200,7 +208,7 @@ function parseDeuNoPosteHtml(html, mode = 'nacional', fallbackDate = getBrasilia
   const out = [];
   const seen = new Set();
   const h3Matches = [...String(html || '').matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/gi)];
-  const ufMode = mode === 'nacional' ? 'NACIONAL' : mode === 'lotep' ? 'PB' : 'RJ';
+  const ufMode = mode === 'nacional' ? 'NACIONAL' : mode === 'lotep' ? 'PB' : mode === 'rs' ? 'RS' : 'RJ';
 
   for (let i = 0; i < h3Matches.length; i++) {
     const match = h3Matches[i];
@@ -238,6 +246,46 @@ function parseDeuNoPosteHtml(html, mode = 'nacional', fallbackDate = getBrasilia
   return out;
 }
 
+function parseBichoRsHtml(html, fallbackDate = getBrasiliaTodayIso()) {
+  const out = [];
+  const seen = new Set();
+  const plain = stripTags(html);
+  const blockMatches = [...plain.matchAll(/Resultado das (\d{1,2})h/gi)];
+
+  for (let i = 0; i < blockMatches.length; i++) {
+    const m = blockMatches[i];
+    const hh = String(Number(m[1])).padStart(2, '0');
+    const canonical = mapHeadingToCanonical('RS', `RS - ${hh}hs`);
+    if (!canonical) continue;
+
+    const nextIdx = i + 1 < blockMatches.length ? blockMatches[i + 1].index : plain.length;
+    const block = plain.slice(m.index, nextIdx);
+    const prizeMatches = [...block.matchAll(/\b([1-5])\s*[oº°]\s*:?\s*(\d{4})\b/gi)];
+    const prizesByPos = new Map();
+    for (const pm of prizeMatches) {
+      const pos = Number(pm[1]);
+      if (pos >= 1 && pos <= 5 && !prizesByPos.has(pos)) {
+        prizesByPos.set(pos, pm[2]);
+      }
+    }
+    if (prizesByPos.size < 5) continue;
+
+    const milhares = [1, 2, 3, 4, 5].map((pos) => prizesByPos.get(pos));
+    const dedupKey = `${fallbackDate}:${canonical.loteria}:${canonical.horarioCodigo}`;
+    if (seen.has(dedupKey)) continue;
+    seen.add(dedupKey);
+
+    out.push({
+      ...canonical,
+      data: fallbackDate,
+      milhares,
+      fonte: 'bichors'
+    });
+  }
+
+  return out;
+}
+
 async function fetchHtmlWithTimeout(url, fetchImpl = globalThis.fetch, timeoutMs = 6000) {
   if (typeof fetchImpl !== 'function') {
     throw new Error('fetch indisponível');
@@ -251,6 +299,30 @@ async function fetchHtmlWithTimeout(url, fetchImpl = globalThis.fetch, timeoutMs
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
         Accept: 'text/html,application/xhtml+xml'
       }
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status} em ${url}`);
+    return await res.text();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function fetchHtmlPostWithTimeout(url, formParams, fetchImpl = globalThis.fetch, timeoutMs = 6000) {
+  if (typeof fetchImpl !== 'function') {
+    throw new Error('fetch indisponível');
+  }
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetchImpl(url, {
+      method: 'POST',
+      signal: ctrl.signal,
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+        'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+        Accept: 'text/html,application/xhtml+xml'
+      },
+      body: new URLSearchParams(formParams).toString()
     });
     if (!res.ok) throw new Error(`HTTP ${res.status} em ${url}`);
     return await res.text();
@@ -304,11 +376,17 @@ async function fetchAllLiveBicho({
   const allItems = [];
   const errors = [];
   let rjCount = 0;
+  let pbCount = 0;
+  let rsCount = 0;
 
   for (const res of settled) {
     if (res.status === 'fulfilled') {
       if (res.value.provider === 'resultadofacil_RJ') {
         rjCount = res.value.items.length;
+      } else if (res.value.provider === 'resultadofacil_PB') {
+        pbCount = res.value.items.length;
+      } else if (res.value.provider === 'resultadofacil_RS') {
+        rsCount = res.value.items.length;
       }
       allItems.push(...res.value.items);
     } else {
@@ -323,6 +401,42 @@ async function fetchAllLiveBicho({
       allItems.push(...parseDeuNoPosteHtml(htmlRjBackup, 'rio', cleanDate));
     } catch (err) {
       errors.push(`deunoposte_rj_backup: ${err.message}`);
+    }
+  }
+
+  // Fallback DeuNoPoste LOTEP (PB) caso ResultadoFácil PB falhe ou retorne vazio para hoje
+  if (isToday && pbCount === 0) {
+    try {
+      const htmlPbBackup = await fetchHtmlWithTimeout('https://www.deunoposte.com.br/lotep', fetchImpl, timeoutMs);
+      allItems.push(...parseDeuNoPosteHtml(htmlPbBackup, 'lotep', cleanDate));
+    } catch (err) {
+      errors.push(`deunoposte_lotep_backup: ${err.message}`);
+    }
+  }
+
+  // Fallbacks RS (DeuNoPoste /bicho-rs hoje + BichoRS histórico/hoje) caso ResultadoFácil RS retorne vazio
+  if (rsCount === 0) {
+    if (isToday) {
+      try {
+        const htmlRsBackup = await fetchHtmlWithTimeout('https://www.deunoposte.com.br/bicho-rs', fetchImpl, timeoutMs);
+        allItems.push(...parseDeuNoPosteHtml(htmlRsBackup, 'rs', cleanDate));
+      } catch (err) {
+        errors.push(`deunoposte_rs_backup: ${err.message}`);
+      }
+    }
+    const hasSorte = allItems.some((item) => item.loteria === 'sorte' && item.data === cleanDate);
+    if (!hasSorte) {
+      try {
+        const htmlBichoRs = await fetchHtmlPostWithTimeout(
+          'https://bichors.com/resultadoscaixa/bicho/card.php',
+          { getdate: cleanDate },
+          fetchImpl,
+          timeoutMs
+        );
+        allItems.push(...parseBichoRsHtml(htmlBichoRs, cleanDate));
+      } catch (err) {
+        errors.push(`bichors_backup: ${err.message}`);
+      }
     }
   }
 
@@ -351,6 +465,7 @@ module.exports = {
   getBrasiliaNowHHMM,
   parseResultadoFacilHtml,
   parseDeuNoPosteHtml,
+  parseBichoRsHtml,
   fetchAllLiveBicho,
   clearBichoCache,
   DEFAULT_RF_STATES

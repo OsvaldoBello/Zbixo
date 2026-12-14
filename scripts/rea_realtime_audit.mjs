@@ -117,16 +117,16 @@ function main() {
       domain: "caixa_cef_draws",
       megabixo_endpoints: ["GET /lotteries/QUININHA", "GET /lotteries/SENINHA", "GET /lotteries/LOTINHA"],
       zbixo_providers: [
-        "https://servicebus2.caixa.gov.br/portaldeloterias/api/{federal|quina|megasena|lotofacil}",
-        "https://api.guidi.dev.br/loteria/{modalidade}/{concurso|ultimo}",
-        "https://loteriascaixa-api.herokuapp.com/api/{modalidade}/{concurso|latest}",
+        "https://servicebus2.caixa.gov.br/portaldeloterias/api/{federal|quina|megasena|lotofacil}[/{concurso}] (API direta do banco Caixa, retries + headers oficiais)",
+        "https://api.guidi.dev.br/loteria/{modalidade}/{concurso|ultimo} (fallback emergencial)",
+        "https://loteriascaixa-api.herokuapp.com/api/{modalidade}/{concurso|latest} (fallback emergencial)",
       ],
       zbixo_routes: [
         "GET /api/jogos/cef/:game",
         "GET /api/v1/app/lotteries/:game",
         "GET /api/resultados/caixa",
       ],
-      realtime_mechanism: "Backend sync scheduler + TTL cache (120s) + SSE draw_published",
+      realtime_mechanism: "Direct Bank API retries + probeNextContest (/{mod}/{proximoConcurso}) + backfill (count=3) + burst polling 60s (19:50-21:30 BRT) + SLA <= 10 min (maxDelaySeconds: 600) + SSE draw_published",
     },
     {
       domain: "bicho_live_results",
@@ -141,7 +141,7 @@ function main() {
         "POST /api/resultados/sync",
         "GET /api/resultados/status",
       ],
-      realtime_mechanism: "Periodic sync (120s) + SSE stream + on-demand sync + Real > Simulated precedence",
+      realtime_mechanism: "Periodic sync (120s, <=300s cap) + SSE stream + on-demand sync + Source priority precedence (caixa_oficial 100 > caixa_guidi 85 > caixa_mirror 80 > resultadofacil/deunoposte 60 > simulador 10)",
     },
     {
       domain: "overdue_animals_atrasados",

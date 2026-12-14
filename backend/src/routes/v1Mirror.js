@@ -13,6 +13,7 @@ const relatoriosRoutes = require('./relatorios');
 const jogosRoutes = require('./jogos');
 const drawSchedulerService = require('../services/drawSchedulerService');
 const caixaApiService = require('../services/caixaApiService');
+const realtimeSyncService = require('../services/realtimeSyncService');
 const { LOTERIAS_SEED, HORARIOS_SEED } = require('../seed');
 
 // ==========================================
@@ -461,7 +462,7 @@ router.post('/resultados/lotteries', async (req, res) => {
         String(r.loteria || '').toLowerCase() === target.loteriaSlug
     );
 
-    if (!match && dataISO <= drawSchedulerService.getTodayIso()) {
+    if (!match && dataISO <= drawSchedulerService.getTodayIso() && !realtimeSyncService.isLiveFeedsEnabled()) {
       const cycle = await drawSchedulerService.publishDrawRecord({
         loteria: target.loteriaSlug,
         horarioCodigo: target.code,

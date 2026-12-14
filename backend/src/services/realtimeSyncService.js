@@ -4,28 +4,75 @@ const walletService = require('./walletService');
 const caixaApiService = require('./caixaApiService');
 const bichoLiveService = require('./bichoLiveService');
 const sportsLiveService = require('./sportsLiveService');
+const zbixoOwnDrawService = require('./zbixoOwnDrawService');
 const realtimeEventBus = require('./realtimeEventBus');
 
 const REAL_SOURCES = new Set([
   'caixa_oficial',
   'caixa_guidi',
   'caixa_mirror',
+  'zbixo_oficial',
   'resultadofacil',
   'deunoposte',
+  'bichors',
   'espn_live'
 ]);
+
+const SOURCE_PRIORITY = {
+  caixa_oficial: 100,
+  zbixo_oficial: 95,
+  caixa_guidi: 85,
+  caixa_mirror: 80,
+  resultadofacil: 60,
+  deunoposte: 60,
+  bichors: 60,
+  espn_live: 60,
+  manual: 40,
+  simulador: 10
+};
+
+const MAX_SYNC_DELAY_MS = 10 * 60 * 1000;
+const DEFAULT_SYNC_INTERVAL_MS = 120 * 1000;
+const CAIXA_BURST_INTERVAL_MS = 60 * 1000;
 
 const syncState = {
   lastSyncAt: null,
   lastDateSynced: new Map(),
   inFlight: null,
   providers: {
-    caixa: { status: 'idle', lastSuccessAt: null, lastError: null, count: 0 },
+    caixa: { status: 'idle', lastSuccessAt: null, lastError: null, count: 0, directBankOnlyOk: false, modalities: {} },
     bicho: { status: 'idle', lastSuccessAt: null, lastError: null, count: 0 },
+    zbixoOwn: { status: 'idle', lastSuccessAt: null, lastError: null, count: 0 },
     sports: { status: 'idle', lastSuccessAt: null, lastError: null, count: 0 }
   },
   logs: []
 };
+
+function getSourcePriority(fonte) {
+  const key = String(fonte || '').toLowerCase();
+  return SOURCE_PRIORITY[key] ?? 0;
+}
+
+function getConfiguredSyncIntervalMs() {
+  const raw = Number(process.env.ZBIXO_SYNC_INTERVAL_MS || DEFAULT_SYNC_INTERVAL_MS);
+  if (!Number.isFinite(raw)) return DEFAULT_SYNC_INTERVAL_MS;
+  return Math.min(300000, Math.max(30000, raw));
+}
+
+function buildSlaSummary() {
+  const lastTs = syncState.lastSyncAt ? Date.parse(syncState.lastSyncAt) : null;
+  const lastSyncAgeSeconds = lastTs && !Number.isNaN(lastTs)
+    ? Math.max(0, Math.floor((Date.now() - lastTs) / 1000))
+    : null;
+  return {
+    maxDelaySeconds: Math.round(MAX_SYNC_DELAY_MS / 1000),
+    targetSyncIntervalSeconds: Math.round(getConfiguredSyncIntervalMs() / 1000),
+    caixaBurstIntervalSeconds: Math.round(CAIXA_BURST_INTERVAL_MS / 1000),
+    caixaDrawWindowActive: caixaApiService.isCaixaDrawWindowNow(),
+    lastSyncAgeSeconds,
+    slaCompliant: lastSyncAgeSeconds !== null ? lastSyncAgeSeconds <= Math.round(MAX_SYNC_DELAY_MS / 1000) : false
+  };
+}
 
 function isRealSource(fonte) {
   if (!fonte) return false;
@@ -61,10 +108,35 @@ async function recordSyncLog({ provider, category, status, itemsIngested = 0, se
   ).catch(() => {});
 }
 
-async function syncCaixaDraws({ settle = true, forceRefresh = false, fetchImpl = globalThis.fetch, timeoutMs = 6000 } = {}) {
+async function syncCaixaDraws({
+  settle = true,
+  forceRefresh = false,
+  probeNextContest = false,
+  backfillCount = 0,
+  directOnly = false,
+  fetchImpl = globalThis.fetch,
+  timeoutMs = 6000
+} = {}) {
   const start = Date.now();
   const drawSchedulerService = require('./drawSchedulerService');
-  const { items, errors } = await caixaApiService.fetchAllCaixaModalities({ forceRefresh, fetchImpl, timeoutMs });
+  const caixaRes = backfillCount > 0
+    ? await caixaApiService.fetchRecentCaixaDraws({
+        count: 1 + backfillCount,
+        forceRefresh,
+        probeNextContest,
+        directOnly,
+        fetchImpl,
+        timeoutMs
+      })
+    : await caixaApiService.fetchAllCaixaModalities({
+        forceRefresh,
+        probeNextContest,
+        directOnly,
+        fetchImpl,
+        timeoutMs
+      });
+  const { items, errors } = caixaRes;
+  const latestItems = Array.isArray(caixaRes.latest) ? caixaRes.latest : items;
 
   let newDraws = 0;
   let updatedDraws = 0;
@@ -97,12 +169,30 @@ async function syncCaixaDraws({ settle = true, forceRefresh = false, fetchImpl =
     published.push(out.resultado);
   }
 
-  const ok = items.length > 0;
+  const ok = latestItems.length > 0;
+  const modalitiesMap = { ...(syncState.providers.caixa.modalities || {}) };
+  const syncedAt = new Date().toISOString();
+  for (const item of latestItems) {
+    modalitiesMap[item.modalidade] = {
+      concurso: item.concurso,
+      dataApuracao: item.dataApuracao,
+      proximoConcurso: item.proximoConcurso,
+      dataProximoConcurso: item.dataProximoConcurso,
+      fonte: item.fonte,
+      directBankApi: Boolean(item.directBankApi),
+      latencyMs: item.latencyMs ?? null,
+      syncedAt
+    };
+  }
+  const directBankOnlyOk = latestItems.length === 4 && latestItems.every((i) => i.fonte === 'caixa_oficial');
+
   syncState.providers.caixa = {
     status: ok ? 'ok' : 'error',
-    lastSuccessAt: ok ? new Date().toISOString() : syncState.providers.caixa.lastSuccessAt,
+    lastSuccessAt: ok ? syncedAt : syncState.providers.caixa.lastSuccessAt,
     lastError: errors.length ? errors.map((e) => `${e.modalidade}: ${e.error}`).join('; ') : null,
-    count: items.length
+    count: latestItems.length,
+    directBankOnlyOk,
+    modalities: modalitiesMap
   };
 
   await recordSyncLog({
@@ -115,7 +205,7 @@ async function syncCaixaDraws({ settle = true, forceRefresh = false, fetchImpl =
     errorMessage: syncState.providers.caixa.lastError
   });
 
-  return { items: published, newDraws, updatedDraws, settledPules, winners, totalAwarded, errors };
+  return { items: published, latestCount: latestItems.length, newDraws, updatedDraws, settledPules, winners, totalAwarded, errors };
 }
 
 async function syncBichoDraws({
@@ -245,10 +335,68 @@ async function syncSportsAndSettle({ forceRefresh = false, fetchImpl = globalThi
   return { eventsCount: events.length, liveCount, settled, winners, totalAwarded };
 }
 
+async function syncZbixoOwnDraws({
+  dateISO = bichoLiveService.getBrasiliaTodayIso(),
+  settle = true
+} = {}) {
+  const start = Date.now();
+  const drawSchedulerService = require('./drawSchedulerService');
+  const cleanDate = String(dateISO || bichoLiveService.getBrasiliaTodayIso()).slice(0, 10);
+  const dueDraws = zbixoOwnDrawService.getDueOwnDraws(cleanDate);
+
+  let newDraws = 0;
+  let updatedDraws = 0;
+  let settledPules = 0;
+  let winners = 0;
+  let totalAwarded = 0;
+  const published = [];
+
+  for (const item of dueDraws) {
+    const out = await drawSchedulerService.publishDrawRecord({
+      loteria: item.loteria,
+      horarioCodigo: item.horarioCodigo,
+      horarioNome: item.horarioNome,
+      data: item.data,
+      hora: item.hora,
+      milhares: item.milhares,
+      fonte: 'zbixo_oficial',
+      settle,
+      persistPg: true
+    });
+    if (out.action === 'inserted') newDraws++;
+    else if (out.action === 'updated') updatedDraws++;
+    settledPules += out.settlement?.settledPules || 0;
+    winners += out.settlement?.winners || 0;
+    totalAwarded = walletService.round2(totalAwarded + (out.settlement?.totalAwarded || 0));
+    published.push(out.resultado);
+  }
+
+  const syncedAt = new Date().toISOString();
+  syncState.providers.zbixoOwn = {
+    status: 'ok',
+    lastSuccessAt: syncedAt,
+    lastError: null,
+    count: dueDraws.length
+  };
+
+  await recordSyncLog({
+    provider: 'zbixo_own_engine',
+    category: 'bancas_proprias',
+    status: 'ok',
+    itemsIngested: dueDraws.length,
+    settledPules,
+    durationMs: Date.now() - start
+  });
+
+  return { items: published, newDraws, updatedDraws, settledPules, winners, totalAwarded };
+}
+
 async function runFullRealtimeSync({
   dateISO = bichoLiveService.getBrasiliaTodayIso(),
   forceRefresh = false,
   settle = true,
+  backfillCaixa = 0,
+  probeNextContest = caixaApiService.isCaixaDrawWindowNow(),
   fetchImpl = globalThis.fetch
 } = {}) {
   const cleanDate = String(dateISO || bichoLiveService.getBrasiliaTodayIso()).slice(0, 10);
@@ -272,9 +420,16 @@ async function runFullRealtimeSync({
 
   syncState.inFlight = (async () => {
     try {
-      const [caixaRes, bichoRes, sportsRes] = await Promise.all([
-        syncCaixaDraws({ settle, forceRefresh, fetchImpl }),
+      const [caixaRes, bichoRes, ownRes, sportsRes] = await Promise.all([
+        syncCaixaDraws({
+          settle,
+          forceRefresh,
+          probeNextContest,
+          backfillCount: backfillCaixa,
+          fetchImpl
+        }),
         syncBichoDraws({ dateISO: cleanDate, settle, forceRefresh, fetchImpl }),
+        syncZbixoOwnDraws({ dateISO: cleanDate, settle }),
         syncSportsAndSettle({ forceRefresh, fetchImpl })
       ]);
 
@@ -287,15 +442,17 @@ async function runFullRealtimeSync({
         syncedAt: syncState.lastSyncAt,
         caixaIngested: caixaRes.items.length,
         bichoIngested: bichoRes.items.length,
+        ownIngested: ownRes.items.length,
         sportsIngested: sportsRes.eventsCount,
-        newDraws: caixaRes.newDraws + bichoRes.newDraws,
-        updatedDraws: caixaRes.updatedDraws + bichoRes.updatedDraws,
-        settledPules: caixaRes.settledPules + bichoRes.settledPules + sportsRes.settled,
-        winners: caixaRes.winners + bichoRes.winners + sportsRes.winners,
+        newDraws: caixaRes.newDraws + bichoRes.newDraws + ownRes.newDraws,
+        updatedDraws: caixaRes.updatedDraws + bichoRes.updatedDraws + ownRes.updatedDraws,
+        settledPules: caixaRes.settledPules + bichoRes.settledPules + ownRes.settledPules + sportsRes.settled,
+        winners: caixaRes.winners + bichoRes.winners + ownRes.winners + sportsRes.winners,
         totalAwarded: walletService.round2(
-          caixaRes.totalAwarded + bichoRes.totalAwarded + sportsRes.totalAwarded
+          caixaRes.totalAwarded + bichoRes.totalAwarded + ownRes.totalAwarded + sportsRes.totalAwarded
         ),
-        providers: syncState.providers
+        providers: syncState.providers,
+        sla: buildSlaSummary()
       };
 
       realtimeEventBus.broadcast('sync_completed', summary);
@@ -326,16 +483,22 @@ function getRealtimeStatus() {
     lastSyncAt: syncState.lastSyncAt,
     sseClients: realtimeEventBus.getConnectedClientsCount(),
     providers: syncState.providers,
+    sla: buildSlaSummary(),
     recentLogs: syncState.logs.slice(0, 10)
   };
 }
 
 module.exports = {
   REAL_SOURCES,
+  SOURCE_PRIORITY,
+  MAX_SYNC_DELAY_MS,
+  getSourcePriority,
+  getConfiguredSyncIntervalMs,
   isRealSource,
   isLiveFeedsEnabled,
   syncCaixaDraws,
   syncBichoDraws,
+  syncZbixoOwnDraws,
   syncSportsAndSettle,
   runFullRealtimeSync,
   syncForDateIfStale,

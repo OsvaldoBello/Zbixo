@@ -456,6 +456,11 @@ function checkPredictionHit(modSlug, colocacaoSlug, palpite, premios) {
   return res.hits;
 }
 
+function isFederalHorarioCode(code) {
+  const s = String(code || '').toLowerCase();
+  return s === 'lt_fed_19' || s === 'lt_federal_19' || s === 'lt_federal_20' || s === 'lt_federal_11' || s.startsWith('federal_cef');
+}
+
 async function settleLotteryDraw({ loteria, horarioCodigo, data, premios, dezenasSorteio = null }) {
   const mem = dataStore.getMemoryStore();
   const lotNorm = String(loteria || '').toLowerCase();
@@ -517,7 +522,8 @@ async function settleLotteryDraw({ loteria, horarioCodigo, data, premios, dezena
       targetMatch = false;
     } else {
       const lotMatch = !apostaLot || apostaLot === 'todas' || apostaLot === lotNorm;
-      const hourMatch = !hourNorm || !apostaHour || apostaHour === 'todas' || apostaHour === hourNorm;
+      const federalAliasMatch = isFederalHorarioCode(apostaHour) && isFederalHorarioCode(hourNorm);
+      const hourMatch = !hourNorm || !apostaHour || apostaHour === 'todas' || apostaHour === hourNorm || federalAliasMatch;
       const bothSpecificHours = Boolean(
         hourNorm && apostaHour && hourNorm !== 'todas' && apostaHour !== 'todas'
       );

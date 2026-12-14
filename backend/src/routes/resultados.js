@@ -8,6 +8,7 @@ const drawSchedulerService = require('../services/drawSchedulerService');
 const realtimeEventBus = require('../services/realtimeEventBus');
 const realtimeSyncService = require('../services/realtimeSyncService');
 const caixaApiService = require('../services/caixaApiService');
+const { LOTERIAS_SEED, HORARIOS_SEED } = require('../seed');
 
 const BICHOS_NOMES = [
   'Avestruz', 'Águia', 'Burro', 'Borboleta', 'Cachorro',
@@ -112,6 +113,31 @@ async function safeQuery(sql, params = []) {
   }
 }
 
+function toIsoDateStr(val) {
+  if (!val) return '';
+  if (val instanceof Date && !Number.isNaN(val.getTime())) {
+    return new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'America/Sao_Paulo',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit'
+    }).format(val);
+  }
+  const s = String(val).trim();
+  const isoMatch = /^(\d{4}-\d{2}-\d{2})/.exec(s);
+  if (isoMatch) return isoMatch[1];
+  const parsed = new Date(s);
+  if (!Number.isNaN(parsed.getTime())) {
+    return new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'America/Sao_Paulo',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit'
+    }).format(parsed);
+  }
+  return s.slice(0, 10);
+}
+
 function enrichResultRow(row) {
   const premios = settlementService.expandTo10Prizes(row.premios || row.numeros || []);
   const first = premios[0];
@@ -121,12 +147,27 @@ function enrichResultRow(row) {
       ? dezenas.join('-')
       : (first ? `${first.milhar} (G.${first.grupo} ${first.bicho})` : null)
   );
+  const lotSlug = String(row.loteria || '').toLowerCase();
+  const dataIso = toIsoDateStr(row.data);
+  const dataProxIso = row.data_proximo_concurso ? toIsoDateStr(row.data_proximo_concurso) : null;
+  const loteriaNome = row.loteriaNome || LOTERIAS_SEED.find((l) => l.slug === lotSlug)?.nome || lotSlug.toUpperCase();
+  const horarioNome = row.horarioNome
+    || HORARIOS_SEED.find((h) => h.codigo === row.horario_codigo)?.nome
+    || (row.concurso && lotSlug === 'rio_federal' ? `FEDERAL #${row.concurso}` : null)
+    || (row.concurso && lotSlug === 'quininha' ? `QUINA CEF (QUININHA) #${row.concurso}` : null)
+    || (row.concurso && lotSlug === 'seninha' ? `MEGA-SENA CEF (SENINHA) #${row.concurso}` : null)
+    || (row.concurso && lotSlug === 'lotinha' ? `LOTOFÁCIL CEF (LOTINHA) #${row.concurso}` : null)
+    || `${loteriaNome} ${row.hora || ''}`.trim();
+
   return {
     ...row,
+    data: dataIso,
+    loteriaNome,
+    horarioNome,
     fonte: row.fonte || 'simulador',
     concurso: row.concurso || null,
     proximo_concurso: row.proximo_concurso || null,
-    data_proximo_concurso: row.data_proximo_concurso || null,
+    data_proximo_concurso: dataProxIso,
     valor_estimado_proximo: row.valor_estimado_proximo || null,
     verificado_em: row.verificado_em || row.created_at || null,
     premios,
@@ -229,7 +270,7 @@ router.get('/', async (req, res) => {
     );
 
     const memResults = (dataStore.getMemoryStore().resultados || []).filter((r) => {
-      if (dataFiltro && String(r.data).slice(0, 10) !== dataFiltro) return false;
+      if (dataFiltro && toIsoDateStr(r.data) !== dataFiltro) return false;
       if (loteriaFiltro && String(r.loteria || '').toLowerCase() !== loteriaFiltro) return false;
       if (horarioFiltro && r.horario_codigo !== horarioFiltro) return false;
       if (onlyReal && !realtimeSyncService.isRealSource(r.fonte)) return false;
@@ -237,10 +278,9 @@ router.get('/', async (req, res) => {
     });
 
     if (dbRes && Array.isArray(dbRes.rows) && dbRes.rows.length > 0) {
-      const seen = new Set(dbRes.rows.map((r) => `${String(r.data).slice(0, 10)}:${r.loteria}:${r.horario_codigo || r.hora}`));
-      const extraMem = memResults.filter(
-        (m) => !seen.has(`${String(m.data).slice(0, 10)}:${m.loteria}:${m.horario_codigo || m.hora}`)
-      );
+      const makeDedupKey = (r) => `${toIsoDateStr(r.data)}:${String(r.loteria || '').toLowerCase()}:${r.horario_codigo || r.hora}`;
+      const seen = new Set(dbRes.rows.map(makeDedupKey));
+      const extraMem = memResults.filter((m) => !seen.has(makeDedupKey(m)));
       let combined = [...extraMem, ...dbRes.rows].map(enrichResultRow);
       if (onlyReal) combined = combined.filter((r) => realtimeSyncService.isRealSource(r.fonte));
       return res.json({

@@ -4,10 +4,12 @@ const walletService = require('./walletService');
 const settlementService = require('./settlementService');
 const realtimeEventBus = require('./realtimeEventBus');
 const realtimeSyncService = require('./realtimeSyncService');
+const caixaApiService = require('./caixaApiService');
 const { LOTERIAS_SEED, HORARIOS_SEED } = require('../seed');
 
 let schedulerTimer = null;
 let realtimeSyncTimer = null;
+let caixaBurstTimer = null;
 let lastCycleInfo = {
   lastRunAt: null,
   drawsGenerated: 0,
@@ -162,20 +164,26 @@ async function publishDrawRecord({
     ? dezenasSorteio.join('-')
     : `${first.milhar} (G.${first.grupo} ${first.bicho})`;
 
-  const existingIdx = mem.resultados.findIndex(
-    (r) => String(r.data).slice(0, 10) === dataISO &&
-      String(r.loteria || '').toLowerCase() === lotNorm &&
-      ((horarioCodigo && r.horario_codigo === horarioCodigo) || (!horarioCodigo && r.hora === horaStr))
-  );
+  const isCefSingleton = ['quininha', 'seninha', 'lotinha'].includes(lotNorm);
+  const existingIdx = mem.resultados.findIndex((r) => {
+    if (String(r.data).slice(0, 10) !== dataISO) return false;
+    if (String(r.loteria || '').toLowerCase() !== lotNorm) return false;
+    if (horarioCodigo && r.horario_codigo === horarioCodigo) return true;
+    if (!horarioCodigo && r.hora === horaStr) return true;
+    if (isCefSingleton) return true;
+    return false;
+  });
 
   const existing = existingIdx >= 0 ? mem.resultados[existingIdx] : null;
   const incomingIsReal = realtimeSyncService.isRealSource(fonte);
   const existingIsReal = existing && realtimeSyncService.isRealSource(existing.fonte);
+  const incomingPriority = realtimeSyncService.getSourcePriority(fonte);
+  const existingPriority = existing ? realtimeSyncService.getSourcePriority(existing.fonte) : 0;
 
-  // Precedência Real > Simulado: simulador nunca sobrescreve resultado oficial/real
-  if (existingIsReal && !incomingIsReal) {
+  // Precedência por prioridade de fonte: Caixa Oficial (100) > Mirrors (80-85) > Bicho Live (60) > Simulador (10)
+  if (existing && incomingPriority < existingPriority) {
     return {
-      action: 'skipped_real_precedence',
+      action: existingIsReal && !incomingIsReal ? 'skipped_real_precedence' : 'skipped_higher_priority_source',
       resultado: existing,
       settlement: { settledPules: 0, winners: 0, totalAwarded: 0, numeroGanhador: existing.numero_ganhador }
     };
@@ -247,7 +255,8 @@ async function publishDrawRecord({
            proximo_concurso = COALESCE(EXCLUDED.proximo_concurso, public.resultados.proximo_concurso),
            data_proximo_concurso = COALESCE(EXCLUDED.data_proximo_concurso, public.resultados.data_proximo_concurso),
            valor_estimado_proximo = COALESCE(EXCLUDED.valor_estimado_proximo, public.resultados.valor_estimado_proximo),
-           verificado_em = EXCLUDED.verificado_em`,
+           verificado_em = EXCLUDED.verificado_em
+         WHERE public.resultados.fonte <> 'caixa_oficial' OR EXCLUDED.fonte = 'caixa_oficial'`,
         [
           lotNorm,
           horarioCodigo || null,
@@ -320,23 +329,30 @@ function getDueHorariosForDate(dateISO) {
   // Always include at least the flagship daily schedules if querying today before first draw or past
   if (due.length === 0 && dateISO <= todayISO) {
     return HORARIOS_SEED.filter((h) =>
-      ['lt_ptrio_11', 'lt_ptrio_14', 'lt_nacional_15', 'lt_look_14', 'lt_bahia_15', 'lt_barao_11'].includes(h.codigo)
+      ['lt_ptrio_11', 'lt_ptrio_14', 'lt_nacional_15', 'lt_look_14', 'lt_bahia_15', 'lt_zbixo24_11'].includes(h.codigo)
     );
   }
   return due;
 }
 
-async function ensureDailyResultsPopulated(dateISO = getTodayIso(), { settle = true } = {}) {
+async function ensureDailyResultsPopulated(
+  dateISO = getTodayIso(),
+  { settle = true, allowSimulatedFallback = !realtimeSyncService.isLiveFeedsEnabled() } = {}
+) {
   const mem = dataStore.getMemoryStore();
   const cleanDate = String(dateISO || getTodayIso()).slice(0, 10);
   const todayISO = getTodayIso();
   if (cleanDate > todayISO) return [];
 
-  // Sincroniza feeds reais antes de preencher eventuais horários sem extração publicada
+  // Sincroniza feeds reais antes de consultar/popular resultados
   if (realtimeSyncService.isLiveFeedsEnabled()) {
     try {
       await realtimeSyncService.syncForDateIfStale(cleanDate, { settle });
-    } catch { /* fallback resiliente para população local */ }
+    } catch { /* fallback resiliente */ }
+  }
+
+  if (!allowSimulatedFallback) {
+    return [];
   }
 
   const existingForDate = mem.resultados.filter((r) => String(r.data).slice(0, 10) === cleanDate);
@@ -468,7 +484,11 @@ async function runPeriodicDrawCycle({
 
   // 1. Ensure clock-due draws for targetDate are populated (without settling prematurely when targeting/forcing specific draws)
   const shouldAutoSettleDuringPopulate = !forcePendingBets && !loteria && modo !== 'forcar_vitoria';
-  const autoPopulated = await ensureDailyResultsPopulated(dataISO, { settle: shouldAutoSettleDuringPopulate });
+  const allowSimulatedFallback = Boolean(forcePendingBets) || !realtimeSyncService.isLiveFeedsEnabled();
+  const autoPopulated = await ensureDailyResultsPopulated(dataISO, {
+    settle: shouldAutoSettleDuringPopulate,
+    allowSimulatedFallback
+  });
   drawsGenerated += autoPopulated.length;
   generatedResults.push(...autoPopulated);
 
@@ -628,10 +648,10 @@ function startPeriodicDrawScheduler({ intervalMs = 30000 } = {}) {
     return { stop: stopPeriodicDrawScheduler };
   }
 
-  const syncIntervalMs = Math.max(30000, Number(process.env.ZBIXO_SYNC_INTERVAL_MS || 120000));
+  const syncIntervalMs = realtimeSyncService.getConfiguredSyncIntervalMs();
 
   const initTimer = setTimeout(() => {
-    realtimeSyncService.runFullRealtimeSync({ settle: true }).catch((err) => {
+    realtimeSyncService.runFullRealtimeSync({ settle: true, forceRefresh: true, backfillCaixa: 2 }).catch((err) => {
       console.error('Erro na sincronização inicial em tempo real:', err.message);
     });
     runPeriodicDrawCycle({ forcePendingBets: false }).catch((err) => {
@@ -648,11 +668,19 @@ function startPeriodicDrawScheduler({ intervalMs = 30000 } = {}) {
   if (typeof schedulerTimer.unref === 'function') schedulerTimer.unref();
 
   realtimeSyncTimer = setInterval(() => {
-    realtimeSyncService.runFullRealtimeSync({ settle: true }).catch((err) => {
+    realtimeSyncService.runFullRealtimeSync({ settle: true, forceRefresh: true }).catch((err) => {
       console.error('Erro na sincronização periódica de APIs reais:', err.message);
     });
   }, syncIntervalMs);
   if (typeof realtimeSyncTimer.unref === 'function') realtimeSyncTimer.unref();
+
+  caixaBurstTimer = setInterval(() => {
+    if (!caixaApiService.isCaixaDrawWindowNow()) return;
+    realtimeSyncService.syncCaixaDraws({ settle: true, forceRefresh: true, probeNextContest: true }).catch((err) => {
+      console.error('Erro no burst polling da Caixa:', err.message);
+    });
+  }, 60000);
+  if (typeof caixaBurstTimer.unref === 'function') caixaBurstTimer.unref();
 
   return { stop: stopPeriodicDrawScheduler };
 }
@@ -665,6 +693,10 @@ function stopPeriodicDrawScheduler() {
   if (realtimeSyncTimer) {
     clearInterval(realtimeSyncTimer);
     realtimeSyncTimer = null;
+  }
+  if (caixaBurstTimer) {
+    clearInterval(caixaBurstTimer);
+    caixaBurstTimer = null;
   }
 }
 

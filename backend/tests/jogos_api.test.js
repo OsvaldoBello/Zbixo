@@ -388,7 +388,7 @@ test('Live MegaBixo catalog includes all 14 lotteries, live cotations, and Sorte
   const lotRes = await getJson('/api/jogos/loterias?data=2026-12-30');
   assert.equal(lotRes.status, 200);
   assert.equal(lotRes.body.loterias.length, 14);
-  for (const slug of ['rio_federal', 'nacional', 'barao', 'look', 'lotep', 'bahia', 'lotece', 'sp', 'sorte', 'mg', 'boasorte', 'capital', 'tradicional', 'trivo']) {
+  for (const slug of ['rio_federal', 'nacional', 'zbixo_24h', 'look', 'lotep', 'bahia', 'lotece', 'sp', 'sorte', 'mg', 'boasorte', 'capital', 'zbixo_prime', 'zbixo_turbo']) {
     assert.ok(lotRes.body.loterias.some((l) => l.slug === slug), `Missing lottery ${slug}`);
   }
 });

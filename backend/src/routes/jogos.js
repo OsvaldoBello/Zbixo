@@ -1191,8 +1191,32 @@ async function computeOverdueAnimals(loteriaSlug, lotIndex, colocacaoNum) {
     const dez = parseInt(String(milhar).slice(-2), 10);
     if (Number.isNaN(dez)) continue;
     const grupo = dez === 0 ? 25 : Math.ceil(dez / 4);
-    const drawISO = String(r.data || '').slice(0, 10);
-    if (!drawISO) continue;
+    let drawISO = '';
+    if (r.data instanceof Date && !Number.isNaN(r.data.getTime())) {
+      drawISO = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'America/Sao_Paulo',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+      }).format(r.data);
+    } else if (r.data) {
+      const rawDate = String(r.data).trim();
+      const isoMatch = rawDate.match(/^(\d{4}-\d{2}-\d{2})/);
+      if (isoMatch) {
+        drawISO = isoMatch[1];
+      } else {
+        const parsedDate = new Date(rawDate);
+        if (!Number.isNaN(parsedDate.getTime())) {
+          drawISO = new Intl.DateTimeFormat('en-CA', {
+            timeZone: 'America/Sao_Paulo',
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit',
+          }).format(parsedDate);
+        }
+      }
+    }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(drawISO)) continue;
 
     const existing = realAppearanceByGrupo.get(grupo);
     if (!existing || drawISO > existing.lastISO) {

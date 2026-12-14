@@ -162,7 +162,7 @@ export const COLOCACOES_LOTERIAS = [
 export const LOTERIAS = [
   { id: 'rio_federal', slug: 'rio_federal', nome: 'RIO/FEDERAL',    uf: 'RJ', tipo: 'tradicional' },
   { id: 'nacional',    slug: 'nacional',    nome: 'NACIONAL',       uf: 'BR', tipo: 'tradicional' },
-  { id: 'barao',       slug: 'barao',       nome: 'BARÃO',          uf: 'BR', tipo: 'tradicional' },
+  { id: 'zbixo_24h',   slug: 'zbixo_24h',   nome: 'ZBIXO 24H',      uf: 'BR', tipo: 'propria' },
   { id: 'look',        slug: 'look',        nome: 'LOOK/GOIAS',     uf: 'GO', tipo: 'tradicional' },
   { id: 'lotep',       slug: 'lotep',       nome: 'LOTEP',          uf: 'PB', tipo: 'tradicional' },
   { id: 'bahia',       slug: 'bahia',       nome: 'BAHIA',          uf: 'BA', tipo: 'tradicional' },
@@ -172,8 +172,8 @@ export const LOTERIAS = [
   { id: 'mg',          slug: 'mg',          nome: 'MINAS-GERAIS',   uf: 'MG', tipo: 'tradicional' },
   { id: 'boasorte',    slug: 'boasorte',    nome: 'BOASORTE/GOIAS', uf: 'GO', tipo: 'tradicional' },
   { id: 'capital',     slug: 'capital',     nome: 'CAPITAL',        uf: 'RJ', tipo: 'tradicional' },
-  { id: 'tradicional', slug: 'tradicional', nome: 'TRADICIONAL',    uf: 'BR', tipo: 'tradicional' },
-  { id: 'trivo',       slug: 'trivo',       nome: 'TRIVO',          uf: 'BR', tipo: 'tradicional' },
+  { id: 'zbixo_prime', slug: 'zbixo_prime', nome: 'ZBIXO PRIME',    uf: 'BR', tipo: 'propria' },
+  { id: 'zbixo_turbo', slug: 'zbixo_turbo', nome: 'ZBIXO TURBO',    uf: 'BR', tipo: 'propria' },
 ];
 
 // Horários de extração das 14 categorias
@@ -193,10 +193,11 @@ export const HORARIOS_EXTRACAO = [
   { id: 'lt_nacional_17',  codigo: 'lt_nacional_17',  loteriaId: 'nacional',    nome: 'LT NACIONAL 17HS',     hora: '17:00', fechamento: '16:55' },
   { id: 'lt_nacional_21',  codigo: 'lt_nacional_21',  loteriaId: 'nacional',    nome: 'LT NACIONAL 21HS',     hora: '21:00', fechamento: '20:55' },
   { id: 'lt_nacional_23',  codigo: 'lt_nacional_23',  loteriaId: 'nacional',    nome: 'LT NACIONAL 23HS',     hora: '23:00', fechamento: '22:55' },
-  { id: 'lt_barao_11',     codigo: 'lt_barao_11',     loteriaId: 'barao',       nome: 'BARÃO 11HS',           hora: '11:00', fechamento: '10:55' },
-  { id: 'lt_barao_14',     codigo: 'lt_barao_14',     loteriaId: 'barao',       nome: 'BARÃO 14HS',           hora: '14:00', fechamento: '13:55' },
-  { id: 'lt_barao_18',     codigo: 'lt_barao_18',     loteriaId: 'barao',       nome: 'BARÃO 18HS',           hora: '18:00', fechamento: '17:55' },
-  { id: 'lt_barao_21',     codigo: 'lt_barao_21',     loteriaId: 'barao',       nome: 'BARÃO 21HS',           hora: '21:00', fechamento: '20:55' },
+  { id: 'lt_zbixo24_09',   codigo: 'lt_zbixo24_09',   loteriaId: 'zbixo_24h',   nome: 'ZBIXO 24H 09HS',       hora: '09:00', fechamento: '08:55' },
+  { id: 'lt_zbixo24_11',   codigo: 'lt_zbixo24_11',   loteriaId: 'zbixo_24h',   nome: 'ZBIXO 24H 11HS',       hora: '11:00', fechamento: '10:55' },
+  { id: 'lt_zbixo24_14',   codigo: 'lt_zbixo24_14',   loteriaId: 'zbixo_24h',   nome: 'ZBIXO 24H 14HS',       hora: '14:00', fechamento: '13:55' },
+  { id: 'lt_zbixo24_18',   codigo: 'lt_zbixo24_18',   loteriaId: 'zbixo_24h',   nome: 'ZBIXO 24H 18HS',       hora: '18:00', fechamento: '17:55' },
+  { id: 'lt_zbixo24_21',   codigo: 'lt_zbixo24_21',   loteriaId: 'zbixo_24h',   nome: 'ZBIXO 24H 21HS',       hora: '21:00', fechamento: '20:55' },
   { id: 'lt_look_11',      codigo: 'lt_look_11',      loteriaId: 'look',        nome: 'LT LOOK 11HS',         hora: '11:20', fechamento: '11:15' },
   { id: 'lt_look_14',      codigo: 'lt_look_14',      loteriaId: 'look',        nome: 'LT LOOK 14HS',         hora: '14:20', fechamento: '14:15' },
   { id: 'lt_look_18',      codigo: 'lt_look_18',      loteriaId: 'look',        nome: 'LT LOOK 18HS',         hora: '18:20', fechamento: '18:15' },
@@ -220,10 +221,12 @@ export const HORARIOS_EXTRACAO = [
   { id: 'lt_boasorte_21',  codigo: 'lt_boasorte_21',  loteriaId: 'boasorte',    nome: 'LT BOASORTE 21HS',     hora: '21:10', fechamento: '21:00' },
   { id: 'lt_capital_14',   codigo: 'lt_capital_14',   loteriaId: 'capital',     nome: 'CAPITAL 14HS',         hora: '14:00', fechamento: '13:55' },
   { id: 'lt_capital_18',   codigo: 'lt_capital_18',   loteriaId: 'capital',     nome: 'CAPITAL 18HS',         hora: '18:00', fechamento: '17:55' },
-  { id: 'lt_tradicional_14', codigo: 'lt_tradicional_14', loteriaId: 'tradicional', nome: 'TRADICIONAL 14HS', hora: '14:00', fechamento: '13:55' },
-  { id: 'lt_tradicional_21', codigo: 'lt_tradicional_21', loteriaId: 'tradicional', nome: 'TRADICIONAL 21HS', hora: '21:00', fechamento: '20:55' },
-  { id: 'lt_trivo_15',     codigo: 'lt_trivo_15',     loteriaId: 'trivo',       nome: 'TRIVO 15HS',           hora: '15:00', fechamento: '14:55' },
-  { id: 'lt_trivo_20',     codigo: 'lt_trivo_20',     loteriaId: 'trivo',       nome: 'TRIVO 20HS',           hora: '20:00', fechamento: '19:55' },
+  { id: 'lt_zbixoprime_09', codigo: 'lt_zbixoprime_09', loteriaId: 'zbixo_prime', nome: 'ZBIXO PRIME 09HS', hora: '09:00', fechamento: '08:55' },
+  { id: 'lt_zbixoprime_14', codigo: 'lt_zbixoprime_14', loteriaId: 'zbixo_prime', nome: 'ZBIXO PRIME 14HS', hora: '14:00', fechamento: '13:55' },
+  { id: 'lt_zbixoprime_21', codigo: 'lt_zbixoprime_21', loteriaId: 'zbixo_prime', nome: 'ZBIXO PRIME 21HS', hora: '21:00', fechamento: '20:55' },
+  { id: 'lt_zbixoturbo_09', codigo: 'lt_zbixoturbo_09', loteriaId: 'zbixo_turbo', nome: 'ZBIXO TURBO 09HS', hora: '09:00', fechamento: '08:55' },
+  { id: 'lt_zbixoturbo_15', codigo: 'lt_zbixoturbo_15', loteriaId: 'zbixo_turbo', nome: 'ZBIXO TURBO 15HS', hora: '15:00', fechamento: '14:55' },
+  { id: 'lt_zbixoturbo_20', codigo: 'lt_zbixoturbo_20', loteriaId: 'zbixo_turbo', nome: 'ZBIXO TURBO 20HS', hora: '20:00', fechamento: '19:55' },
 ];
 
 // Limites padrão (fallback para /api/jogos/limits)
